@@ -1,0 +1,124 @@
+status: failed
+version: 0.18-1
+failed at: build
+
+[34/78] Compiling C object libratbag.a.p/src_driver-sinowealth.c.o
+[35/78] Compiling C object rbtree/librbtree.a.p/src_rbtree_shared-rbtree.c.o
+[36/78] Compiling C object libratbag.a.p/src_libratbag.c.o
+[37/78] Compiling C object libshared.a.p/tools_shared.c.o
+[38/78] Linking static target libshared.a
+[39/78] Generating '_libratbag.so.p/libratbag.c'
+Deprecated command line option: -py3. Ignored, this option is no longer supported.
+[40/78] Compiling C object hidpp10-dump-page.p/tools_hidpp10-dump-page.c.o
+[41/78] Generating symbol file liblur.so.3.0.3.p/liblur.so.3.0.3.symbols
+[42/78] Linking static target rbtree/librbtree.a
+[43/78] Compiling C object hidpp20-reset.p/tools_hidpp20-reset.c.o
+[44/78] Compiling C object lur-command.p/tools_lur-command.c.o
+[45/78] Compiling C object hidpp20-dump-page.p/tools_hidpp20-dump-page.c.o
+[46/78] Compiling C object libratbag.a.p/src_libratbag-data.c.o
+[47/78] Linking static target libratbag.a
+[48/78] Compiling C object ratbagd.p/ratbagd_ratbagd-led.c.o
+[49/78] Compiling C object ratbagd.p/ratbagd_ratbagd-button.c.o
+[50/78] Compiling C object ratbagd.p/ratbagd_ratbagd-device.c.o
+[51/78] Compiling C object ratbagd.p/ratbagd_ratbagd.c.o
+[52/78] Compiling C object ratbagd.p/ratbagd_ratbagd-test.c.o
+[53/78] Compiling C object ratbagd.p/ratbagd_ratbagd-resolution.c.o
+[54/78] Compiling C object ratbagd.p/src_libratbag-util.c.o
+[55/78] Compiling C object ratbagd.devel.p/ratbagd_ratbagd.c.o
+[56/78] Compiling C object ratbagd.devel.p/ratbagd_ratbagd-button.c.o
+[57/78] Compiling C object ratbagd.devel.p/ratbagd_ratbagd-led.c.o
+[58/78] Generating '_hidpp.so.p/hidpp.c'
+Deprecated command line option: -py3. Ignored, this option is no longer supported.
+[59/78] Compiling C object ratbagd.devel.p/ratbagd_ratbagd-device.c.o
+[60/78] Compiling C object ratbagd.p/ratbagd_ratbagd-profile.c.o
+[61/78] Compiling C object ratbagd.devel.p/ratbagd_ratbagd-resolution.c.o
+[62/78] Compiling C object ratbagd.devel.p/ratbagd_ratbagd-test.c.o
+[63/78] Compiling C object ratbagd.p/ratbagd_ratbagd-json.c.o
+[64/78] Linking target hidpp10-dump-page
+[65/78] Linking target hidpp20-dump-page
+[66/78] Linking target hidpp20-reset
+[67/78] Compiling C object ratbagd.devel.p/ratbagd_ratbagd-profile.c.o
+[68/78] Linking target lur-command
+[69/78] Linking target ratbagd
+[70/78] Compiling C object ratbagd.devel.p/src_libratbag-util.c.o
+[71/78] Generating ratbagctl with a custom command
+[72/78] Generating ratbag-command with a custom command
+[73/78] Compiling C object ratbagd.devel.p/ratbagd_ratbagd-json.c.o
+[74/78] Compiling C object _libratbag.so.p/meson-generated_libratbag.c.o
+FAILED: [code=1] _libratbag.so.p/meson-generated_libratbag.c.o 
+cc -I_libratbag.so.p -I. -I.. -I../src -I../tools -I/usr/include/libevdev-1.0 -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/usr/include/json-glib-1.0 -I/usr/include/libmount -I/usr/include/blkid -I/usr/include/python3.14 -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -std=gnu99 -O3 -Wno-unused-parameter -fvisibility=hidden -Wmissing-prototypes -Wformat -Werr
+_libratbag.so.p/libratbag.c: In function '_wrap_ratbag_device_get_vendor_id':
+_libratbag.so.p/libratbag.c:4583:17: error: implicit declaration of function 'PyInt_FromLong'; did you mean 'PyLong_FromLong'? [-Wimplicit-function-declaration]
+ 4583 |     resultobj = PyInt_FromLong((long) result);
+      |                 ^~~~~~~~~~~~~~
+      |                 PyLong_FromLong
+_libratbag.so.p/libratbag.c:4583:15: error: assignment to 'PyObject *' {aka 'struct _object *'} from 'int' makes pointer from integer without a cast [-Wint-conversion]
+ 4583 |     resultobj = PyInt_FromLong((long) result);
+      |               ^
+_libratbag.so.p/libratbag.c: In function '_wrap_ratbag_device_get_product_id':
+_libratbag.so.p/libratbag.c:4609:15: error: assignment to 'PyObject *' {aka 'struct _object *'} from 'int' makes pointer from integer without a cast [-Wint-conversion]
+ 4609 |     resultobj = PyInt_FromLong((long) result);
+      |               ^
+_libratbag.so.p/libratbag.c: In function '_wrap_ratbag_device_get_product_version':
+_libratbag.so.p/libratbag.c:4635:15: error: assignment to 'PyObject *' {aka 'struct _object *'} from 'int' makes pointer from integer without a cast [-Wint-conversion]
+ 4635 |     resultobj = PyInt_FromLong((long) result);
+      |               ^
+_libratbag.so.p/libratbag.c: In function '_wrap_ratbag_profile_get_report_rate_list':
+_libratbag.so.p/libratbag.c:5168:12: error: implicit declaration of function 'PyInt_Check'; did you mean 'PySet_Check'? [-Wimplicit-function-declaration]
+ 5168 |       if (!PyInt_Check(s)) {
+      |            ^~~~~~~~~~~
+      |            PySet_Check
+_libratbag.so.p/libratbag.c:5173:17: error: implicit declaration of function 'PyInt_AsLong'; did you mean 'PyLong_AsLong'? [-Wimplicit-function-declaration]
+ 5173 |       arg2[i] = PyInt_AsLong(s);
+      |                 ^~~~~~~~~~~~
+      |                 PyLong_AsLong
+_libratbag.so.p/libratbag.c:5182:38: error: passing argument 3 of 'PyList_SetItem' makes pointer from integer without a cast [-Wint-conversion]
+ 5182 |       PyList_SetItem(swig_obj[1], i, PyInt_FromLong(arg2[i]));
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                      |
+      |                                      int
+In file included from /usr/include/python3.14/Python.h:100,
+                 from _libratbag.so.p/libratbag.c:206:
+/usr/include/python3.14/listobject.h:35:56: note: expected 'PyObject *' {aka 'struct _object *'} but argument is of type 'int'
+   35 | PyAPI_FUNC(int) PyList_SetItem(PyObject *, Py_ssize_t, PyObject *);
+      |                                                        ^~~~~~~~~~
+_libratbag.so.p/libratbag.c: In function '_wrap_ratbag_profile_get_debounce_list':
+_libratbag.so.p/libratbag.c:5350:38: error: passing argument 3 of 'PyList_SetItem' makes pointer from integer without a cast [-Wint-conversion]
+ 5350 |       PyList_SetItem(swig_obj[1], i, PyInt_FromLong(arg2[i]));
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                      |
+      |                                      int
+/usr/include/python3.14/listobject.h:35:56: note: expected 'PyObject *' {aka 'struct _object *'} but argument is of type 'int'
+   35 | PyAPI_FUNC(int) PyList_SetItem(PyObject *, Py_ssize_t, PyObject *);
+      |                                                        ^~~~~~~~~~
+_libratbag.so.p/libratbag.c: In function '_wrap_ratbag_resolution_get_dpi_list':
+_libratbag.so.p/libratbag.c:5688:38: error: passing argument 3 of 'PyList_SetItem' makes pointer from integer without a cast [-Wint-conversion]
+ 5688 |       PyList_SetItem(swig_obj[1], i, PyInt_FromLong(arg2[i]));
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                      |
+      |                                      int
+/usr/include/python3.14/listobject.h:35:56: note: expected 'PyObject *' {aka 'struct _object *'} but argument is of type 'int'
+   35 | PyAPI_FUNC(int) PyList_SetItem(PyObject *, Py_ssize_t, PyObject *);
+      |                                                        ^~~~~~~~~~
+[75/78] Linking target ratbagd.devel
+[76/78] Compiling C object _hidpp.so.p/meson-generated_hidpp.c.o
+_hidpp.so.p/hidpp.c: In function '_wrap_hidpp20_button_binding_button_get':
+_hidpp.so.p/hidpp.c:10342:45: warning: taking address of packed member of 'union hidpp20_button_binding' may result in an unaligned pointer value [-Waddress-of-packed-member]
+10342 |   result = (hidpp20_button_binding_button *)& ((arg1)->button);
+      |                                             ^~~~~~~~~~~~~~~~~~
+_hidpp.so.p/hidpp.c: In function '_wrap_hidpp20_button_binding_consumer_control_get':
+_hidpp.so.p/hidpp.c:10390:55: warning: taking address of packed member of 'union hidpp20_button_binding' may result in an unaligned pointer value [-Waddress-of-packed-member]
+10390 |   result = (hidpp20_button_binding_consumer_control *)& ((arg1)->consumer_control);
+      |                                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+_hidpp.so.p/hidpp.c: In function '_wrap_hidpp20_internal_led_effect_get':
+_hidpp.so.p/hidpp.c:14590:43: warning: taking address of packed member of 'struct hidpp20_internal_led' may result in an unaligned pointer value [-Waddress-of-packed-member]
+14590 |   result = (hidpp20_internal_led_effect *)& ((arg1)->effect);
+      |                                           ^~~~~~~~~~~~~~~~~~
+_hidpp.so.p/hidpp.c: In function '_wrap_hidpp20_macro_data_delay_get':
+_hidpp.so.p/hidpp.c:16639:40: warning: taking address of packed member of 'union hidpp20_macro_data' may result in an unaligned pointer value [-Waddress-of-packed-member]
+16639 |   result = (hidpp20_macro_data_delay *)& ((arg1)->delay);
+      |                                        ^~~~~~~~~~~~~~~~~
+ninja: build stopped: subcommand failed.
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/libratbag/build/build
+emperor-build: libratbag: build failed

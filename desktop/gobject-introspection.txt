@@ -1,6 +1,6 @@
 status: ok
-version: 1.86.0-1
-package: gobject-introspection-1.86.0-1-x86_64.emperor.tar.zst, 450114 bytes, 162 files
+version: 1.86.0-2
+package: gobject-introspection-1.86.0-2-x86_64.emperor.tar.zst, 450121 bytes, 162 files
 program: /usr/bin/g-ir-annotation-tool --version gives 127: chroot: failed to run command '/usr/bin/g-ir-annotation-tool': No such file or directory (os error 2)
 program: /usr/bin/g-ir-compiler --version gives 0: g-ir-compiler 1.86.0
 program: /usr/bin/g-ir-generate --version gives 0: g-ir-generate 1.86.0

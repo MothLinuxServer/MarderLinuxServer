@@ -1,0 +1,4 @@
+status: ok
+version: 0.30-1
+package: power-profiles-daemon-0.30-1-x86_64.emperor.tar.zst, 61220 bytes, 10 files
+program: /usr/bin/powerprofilesctl --version gives 127: chroot: failed to run command '/usr/bin/powerprofilesctl': No such file or directory (os error 2)

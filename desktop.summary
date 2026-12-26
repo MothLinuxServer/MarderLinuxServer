@@ -1,12 +1,16 @@
-commit 951cfdd0b24d752c9e5c2b5647cf010888523ba9
-ok 217, failed 14
+commit c0da2e314373648d3a499f84aacc2683e0585119
+ok 222, failed 18
 
 failed libgtop 2.41.5-2 failed at: packages for building
+failed libratbag 0.18-1 failed at: build
 failed libxfce4ui 4.20.1-2 failed at: packages for building
 failed mesa-demos 9.0.0-4 failed at: build
+failed piper 0.8-1 failed at: packages for building
 failed python-cssselect 1.6.0-2 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed python-pyusb 1.3.1-1 failed at: check of the recipe
+failed python-xlib 0.33-1 failed at: build
+failed solaar 1.1.20-1 failed at: packages for building
 failed speech-dispatcher 0.12.1-4 failed at: packages for building
 failed vulkan-validation-layers 1.4.372-4 failed at: build
 failed xclock 1.2.1-3 failed at: packages for building
@@ -51,7 +55,7 @@ ok glib-networking 2.90.1-1
 ok glibmm 2.90.0-1 
 ok glibmm2 2.66.10-1 
 ok glu 9.0.3-3 
-ok gobject-introspection 1.86.0-1 
+ok gobject-introspection 1.86.0-2 
 ok gparted 1.8.1-1 
 ok graphene 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
@@ -140,6 +144,7 @@ ok poppler-data 0.4.12-1
 ok portaudio 19.7.0-2 
 ok portmidi 2.0.4-1 
 ok potrace 1.16-1 
+ok power-profiles-daemon 0.30-1 
 ok python-dasbus 1.7-1 
 ok python-dbus-python 1.5.1-1 
 ok python-evdev 2.0.0-1 
@@ -158,8 +163,11 @@ ok python-pyproject-metadata 0.12.1-1
 ok python-pyudev 0.24.5-1 
 ok python-pyxdg 0.28-1 
 ok python-setuptools 84.0.0-4 
+ok python-shtab 1.14.2-1 
+ok python-six 1.17.0-2 
 ok python-tomlkit 0.15.3-1 
 ok python-trove-classifiers 2026.9.21.13-2 
+ok python-typing-extensions 4.16.0-2 
 ok python-wheel 0.48.0-3 
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
@@ -177,6 +185,7 @@ ok speex 1.2.1-1
 ok speexdsp 1.2.1-1 
 ok sratom 0.6.22-1 
 ok sway 1.12-2 
+ok swig 4.5.1-1 
 ok thermald 2.5.13-4 
 ok thunar 4.20.8-2 
 ok thunar-archive-plugin 0.6.0-1 

@@ -1,0 +1,4 @@
+status: ok
+version: 1.14.2-1
+package: python-shtab-1.14.2-1-any.emperor.tar.zst, 22511 bytes, 15 files
+program: /usr/bin/shtab --version gives 0: shtab 1.14.2

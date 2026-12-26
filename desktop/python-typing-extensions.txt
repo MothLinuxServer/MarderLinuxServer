@@ -1,0 +1,3 @@
+status: ok
+version: 4.16.0-2
+package: python-typing-extensions-4.16.0-2-any.emperor.tar.zst, 43342 bytes, 8 files
