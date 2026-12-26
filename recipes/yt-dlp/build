@@ -1,0 +1,13 @@
+python3 - "$1" <<'PY'
+import pathlib, shutil, sys, sysconfig
+site = pathlib.Path(sys.argv[1] + sysconfig.get_path("purelib"))
+site.mkdir(parents=True, exist_ok=True)
+shutil.copytree("yt_dlp", site / "yt_dlp")
+PY
+mkdir -p "$1/usr/bin"
+cat > "$1/usr/bin/yt-dlp" <<'EOF'
+#!/usr/bin/python3
+from yt_dlp import main
+main()
+EOF
+chmod 755 "$1/usr/bin/yt-dlp"
