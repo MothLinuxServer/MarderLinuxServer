@@ -1,0 +1,6 @@
+python
+python-jinja2
+python-colorlog
+python-lxml
+python-pygments
+python-packaging
