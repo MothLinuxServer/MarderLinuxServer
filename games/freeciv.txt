@@ -1,0 +1,25 @@
+status: failed
+version: 3.2.6-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  icu 78.3-1
+  lua 5.5.1-1
+2 packages, 14.4 MB to fetch at most
+Fetching icu 78.3-1
+Fetching lua 5.5.1-1
+Installing icu 78.3-1
+Installing lua 5.5.1-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/freeciv/build
+Build dir: /build/work/freeciv/build/build
+Build type: native build
+
+meson.build:2:0: ERROR: Value "enabled" (of type "string") for option "syslua" is not one of the choices. Possible choices are (as string): "try", "true", "false".
+
+A full log can be found at /build/work/freeciv/build/build/meson-logs/meson-log.txt
+emperor-build: freeciv: build failed

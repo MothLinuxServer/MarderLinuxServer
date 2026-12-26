@@ -1,0 +1,4 @@
+status: ok
+version: 2.55-1
+package: dfrotz-2.55-1-x86_64.emperor.tar.zst, 91530 bytes, 3 files
+program: /usr/bin/dfrotz --version gives 1: illegal option -- -

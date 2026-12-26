@@ -1,7 +1,16 @@
 status: failed
-version: 1.0.51-1
+version: 1.0.51-2
 failed at: build
 
+checking for errno.h... yes
+checking locale.h usability... yes
+checking locale.h presence... yes
+checking for locale.h... yes
+checking termios.h usability... yes
+checking termios.h presence... yes
+checking for termios.h... yes
+checking for fd_set... yes, found in sys/select.h
+checking for an ANSI C-conforming const... yes
 checking for uid_t in sys/types.h... yes
 checking for size_t... yes
 checking return type of signal handlers... int
@@ -110,15 +119,6 @@ signal.c:121:1: note: 'tstp_handler' declared here
       | ^~~~~~~~~~~~
 make[1]: *** [Makefile:329: signal.o] Error 1
 make[1]: *** Waiting for unfinished jobs....
-keyboard.c:162:1: error: conflicting types for 'key_name'; have 'char *(int)'
-  162 | key_name (int key)
-      | ^~~~~~~~
-In file included from moon-buggy.h:20,
-                 from keyboard.c:21:
-/usr/include/curses.h:1793:44: note: previous declaration of 'key_name' with type 'const char *(wchar_t)' {aka 'const char *(int)'}
- 1793 | extern NCURSES_EXPORT(NCURSES_CONST char*) key_name (wchar_t);          /* implemented */
-      |                                            ^~~~~~~~
-make[1]: *** [Makefile:329: keyboard.o] Error 1
 make[1]: Leaving directory '/build/work/moon-buggy/build'
 make: *** [Makefile:215: all] Error 2
 emperor-build: moon-buggy: build failed

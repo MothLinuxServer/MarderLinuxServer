@@ -1,0 +1,4 @@
+status: ok
+version: 2.02.61-1
+package: tintin-2.02.61-1-x86_64.emperor.tar.zst, 1814798 bytes, 2 files
+program: /usr/bin/tt++ --version gives 255: /usr/bin/tt++: invalid option -- '-'

@@ -1,0 +1,8 @@
+status: ok
+version: 1.08.003-1
+package: gnubg-1.08.003-1-x86_64.emperor.tar.zst, 15684740 bytes, 236 files
+program: /usr/bin/bearoffdump --version gives 1: Unknown option --version
+program: /usr/bin/gnubg --version gives 0: GNU Backgammon 1.08.003 19700101
+program: /usr/bin/makebearoff --version gives 1: Unknown option --version
+program: /usr/bin/makehyper --version gives 1: Unknown option --version
+program: /usr/bin/makeweights --version gives 1: /usr/bin/makeweights: invalid weights file
