@@ -1,0 +1,7 @@
+status: ok
+version: 6.3.4-1
+package: adminer-6.3.4-1-any.emperor.tar.zst, 301756 bytes, 2 files
+package: adminer-designs-6.3.4-1-any.emperor.tar.zst, 441 bytes, 1 files
+package: adminer-drivers-6.3.4-1-any.emperor.tar.zst, 37450 bytes, 8 files
+package: adminer-editor-6.3.4-1-any.emperor.tar.zst, 163300 bytes, 1 files
+package: adminer-plugins-6.3.4-1-any.emperor.tar.zst, 65173 bytes, 52 files
