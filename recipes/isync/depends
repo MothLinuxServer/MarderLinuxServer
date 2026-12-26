@@ -1,3 +1,6 @@
 glibc
 openssl
 perl
+zlib
+bash
+coreutils

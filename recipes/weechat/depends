@@ -5,3 +5,4 @@ libgcrypt
 ncurses
 zlib
 zstd
+cjson
