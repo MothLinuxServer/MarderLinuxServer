@@ -231,6 +231,44 @@ e files whole
 ok "backslash is listed" says "odd"
 no "file is only in the part" says libhalf
 ok "remove both" e remove whole half
+# A server whose packages are in several places, only PLACE has them
+mkdir "$dir/places"
+cat > "$dir/places/curl" <<'EOF'
+#!/bin/sh
+for last; do :; done
+while [ "$1" != -o ]; do shift; done
+echo "$last" >> "$PLACES/asked"
+case $last in
+"http://places.example$PLACE/"*.zst) cp "$PLACES/../repo/${last##*/}" "$2" ;;
+*) echo "404 for $last" >&2; exit "${CODE:-22}" ;;
+esac
+EOF
+chmod 755 "$dir/places/curl"
+cp "$root/etc/emperor/emperor.conf" "$dir/emperor.conf"
+printf 'channel=rolling\nserver=http://places.example\n' > "$root/etc/emperor/emperor.conf"
+places() {
+	place=$1; shift
+	: > "$dir/places/asked"
+	rm -f "$root"/var/cache/emperor/*.zst
+	PATH=$dir/places:$PATH PLACES=$dir/places PLACE=$place e "$@"
+}
+asked() { [ "$(wc -l < "$dir/places/asked")" = "$1" ]; }
+ok "packages from the first place" places "" install whole
+ok "nothing else is asked" asked 2
+e remove whole half
+ok "packages from the third place" places -3 install whole
+ok "they are installed" [ "$(cat "$root/usr/bin/whole")" = whole ]
+ok "the next package is looked for in the same place first" asked 4
+e remove whole half
+no "a package that is nowhere" places -nowhere install whole
+ok "emperor names it" says "cannot fetch"
+ok "and the first address" says "404 for http://places.example/"
+ok "every place is asked once" asked 9
+export CODE=6
+no "without a network no other place is asked" places -3 install whole
+ok "it ends at once" asked 1
+unset CODE
+mv "$dir/emperor.conf" "$root/etc/emperor/emperor.conf"
 
 no "unknown package" e install nothing
 no "an empty name is not a package" e install ""

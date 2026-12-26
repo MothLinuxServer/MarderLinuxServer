@@ -1,6 +1,6 @@
 # Repositories
 
-A repository is a directory with packages, the file `index` and its signature `index.sig`. Any web server can offer it. emperor checks the signature of the index and the checksum of every package.
+A repository is a directory with packages, the file `index` and its signature `index.sig`. Any web server can offer it. If a package is not there, emperor looks for it in the directories with the same name and `-2` to `-9` at the end, because a release on GitHub only holds 1000 files. emperor checks the signature of the index and the checksum of every package.
 
 Each channel has its own directory. New packages go to rolling first, and stable gets a copy after they have been tested.
 

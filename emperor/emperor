@@ -86,6 +86,7 @@ load_settings() {
 	db=$root/var/lib/emperor
 	cache=$root/var/cache/emperor
 	stages=$root/usr/.emperor
+	last_place=
 	channel=$(setting channel)
 	channel=${channel:-rolling}
 	arch=$(setting arch)
@@ -236,11 +237,27 @@ resolve() {
 		}' "$tmp/index" "$tmp/installed"
 }
 
+# A release on GitHub holds 1000 files. Servers with more packages have the others in
+# places called like the first one with -2, -3 and so on at the end.
+fetch_package() {
+	asked=, message=
+	for place in "$last_place" '' -2 -3 -4 -5 -6 -7 -8 -9; do
+		case $asked in *",$place,"*) continue ;; esac
+		asked=$asked$place, result=0
+		fetch "${server%/}$place/$1" "$2" 2> "$tmp/message" || result=$?
+		if [ "$result" = 0 ]; then last_place=$place; return 0; fi
+		[ -n "$message" ] || message=$(cat "$tmp/message")
+		[ "$result" = 22 ] || break
+	done
+	printf '%s\n' "$message" >&2
+	return "$result"
+}
+
 obtain() {
 	file=$cache/$1-$2-$3.emperor.tar.zst
 	if [ -f "$file" ] && echo "$4  $file" | sha256sum -c --status -; then return; fi
 	say "Fetching $1 $2"
-	fetch "$server/$1-$2-$3.emperor.tar.zst" "$file.part" || die "cannot fetch $1"
+	fetch_package "$1-$2-$3.emperor.tar.zst" "$file.part" || die "cannot fetch $1"
 	echo "$4  $file.part" | sha256sum -c --status - || {
 		rm -f "$file.part"
 		die "wrong checksum: $1"
