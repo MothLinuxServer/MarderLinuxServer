@@ -1,0 +1,10 @@
+python3 -m zipfile -e "$SOURCES/NotoSans-v2.015.zip" .
+mkdir -p "$1/usr/share/fonts/TTF/noto-sans" "$1/usr/share/fonts/variable/noto-sans" "$1/usr/share/licenses/noto-sans" "$1/usr/share/licenses/noto-sans-variable"
+for font in NotoSans/unhinted/ttf/*.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/TTF/noto-sans/"
+done
+for font in NotoSans/unhinted/variable-ttf/*.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/variable/noto-sans/"
+done
+install -m 644 OFL.txt "$1/usr/share/licenses/noto-sans/OFL.txt"
+install -m 644 OFL.txt "$1/usr/share/licenses/noto-sans-variable/OFL.txt"

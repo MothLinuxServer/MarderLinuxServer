@@ -1,0 +1,10 @@
+python3 -m zipfile -e "$SOURCES/NotoSerif-v2.015.zip" .
+mkdir -p "$1/usr/share/fonts/TTF/noto-serif" "$1/usr/share/fonts/variable/noto-serif" "$1/usr/share/licenses/noto-serif" "$1/usr/share/licenses/noto-serif-variable"
+for font in NotoSerif/unhinted/ttf/*.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/TTF/noto-serif/"
+done
+for font in NotoSerif/unhinted/variable-ttf/*.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/variable/noto-serif/"
+done
+install -m 644 OFL.txt "$1/usr/share/licenses/noto-serif/OFL.txt"
+install -m 644 OFL.txt "$1/usr/share/licenses/noto-serif-variable/OFL.txt"

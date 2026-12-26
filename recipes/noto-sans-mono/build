@@ -1,0 +1,10 @@
+python3 -m zipfile -e "$SOURCES/NotoSansMono-v2.015.zip" .
+mkdir -p "$1/usr/share/fonts/TTF/noto-sans-mono" "$1/usr/share/fonts/variable/noto-sans-mono" "$1/usr/share/licenses/noto-sans-mono" "$1/usr/share/licenses/noto-sans-mono-variable"
+for font in NotoSansMono/unhinted/ttf/*.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/TTF/noto-sans-mono/"
+done
+for font in NotoSansMono/unhinted/variable-ttf/*.ttf; do
+    install -m 644 "$font" "$1/usr/share/fonts/variable/noto-sans-mono/"
+done
+install -m 644 OFL.txt "$1/usr/share/licenses/noto-sans-mono/OFL.txt"
+install -m 644 OFL.txt "$1/usr/share/licenses/noto-sans-mono-variable/OFL.txt"
