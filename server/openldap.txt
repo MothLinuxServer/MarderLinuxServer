@@ -1,124 +1,13 @@
-status: failed
-version: 2.6.16-2
-failed at: test in a clean system
-
-run configure with --enable-perl to make back_perl
-make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/back-perl'
-
-  cd back-relay && make -j4 --jobserver-auth=fifo:/tmp/GMfifo26613 install
-make[3]: Entering directory '/build/work/openldap/build/servers/slapd/back-relay'
-make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-make[3]: Nothing to be done for 'install'.
-make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/back-relay'
-
-  cd back-sock && make -j4 --jobserver-auth=fifo:/tmp/GMfifo26613 install
-make[3]: Entering directory '/build/work/openldap/build/servers/slapd/back-sock'
-make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-run configure with --enable-sock to make back_sock
-make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/back-sock'
-
-  cd back-sql && make -j4 --jobserver-auth=fifo:/tmp/GMfifo26613 install
-make[3]: Entering directory '/build/work/openldap/build/servers/slapd/back-sql'
-make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-run configure with --enable-sql to make back_sql
-make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/back-sql'
-
-  cd back-wt && make -j4 --jobserver-auth=fifo:/tmp/GMfifo26613 install
-make[3]: Entering directory '/build/work/openldap/build/servers/slapd/back-wt'
-make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-run configure with --enable-wt to make back_wt
-make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/back-wt'
-
-  cd slapi && make -j4 --jobserver-auth=fifo:/tmp/GMfifo26613 install
-make[3]: Entering directory '/build/work/openldap/build/servers/slapd/slapi'
-make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-if test -n "/usr/lib/systemd/system" && test ! -f /build/work/openldap/stage/usr/lib/systemd/system/slapd.service; then \
-	../../build/shtool mkdir -p /build/work/openldap/stage/usr/lib/systemd/system; \
-	echo "installing slapd.service in /usr/lib/systemd/system"; \
-	echo "../../build/shtool install -c  -m 644 slapd.service.tmp /build/work/openldap/stage/usr/lib/systemd/system/slapd.service"; \
-	../../build/shtool install -c  -m 644 slapd.service.tmp /build/work/openldap/stage/usr/lib/systemd/system/slapd.service; \
-fi
-if test "no" = "yes"; then \
-	../../../build/shtool mkdir -p /build/work/openldap/stage/usr/lib; \
-	/bin/sh ../../../libtool --mode=install ../../../build/shtool install -c   -m 644 libslapi.la /build/work/openldap/stage/usr/lib; \
-fi
-make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/slapi'
-
-  cd overlays && make -j4 --jobserver-auth=fifo:/tmp/GMfifo26613 install
-make[3]: Entering directory '/build/work/openldap/build/servers/slapd/overlays'
-make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-../../build/shtool install -c -m 444 schema/cosine.ldif /build/work/openldap/stage/etc/openldap/schema/cosine.ldif
-make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/overlays'
-
-  cd pwmods && make -j4 --jobserver-auth=fifo:/tmp/GMfifo26613 install
-make[3]: Entering directory '/build/work/openldap/build/servers/slapd/pwmods'
-make[3]: warning: -j4 forced in submake: resetting jobserver mode.
-make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/pwmods'
-installing slapd.service in /usr/lib/systemd/system
-../../build/shtool install -c  -m 644 slapd.service.tmp /build/work/openldap/stage/usr/lib/systemd/system/slapd.service
-../../build/shtool install -c -m 444 schema/dsee.ldif /build/work/openldap/stage/etc/openldap/schema/dsee.ldif
-../../build/shtool install -c -m 444 schema/duaconf.ldif /build/work/openldap/stage/etc/openldap/schema/duaconf.ldif
-../../build/shtool install -c -m 444 schema/dyngroup.ldif /build/work/openldap/stage/etc/openldap/schema/dyngroup.ldif
-../../build/shtool install -c -m 444 schema/inetorgperson.ldif /build/work/openldap/stage/etc/openldap/schema/inetorgperson.ldif
-../../build/shtool install -c -m 444 schema/java.ldif /build/work/openldap/stage/etc/openldap/schema/java.ldif
-../../build/shtool install -c -m 444 schema/misc.ldif /build/work/openldap/stage/etc/openldap/schema/misc.ldif
-../../build/shtool install -c -m 444 schema/msuser.ldif /build/work/openldap/stage/etc/openldap/schema/msuser.ldif
-../../build/shtool install -c -m 444 schema/namedobject.ldif /build/work/openldap/stage/etc/openldap/schema/namedobject.ldif
-../../build/shtool install -c -m 444 schema/nis.ldif /build/work/openldap/stage/etc/openldap/schema/nis.ldif
-../../build/shtool install -c -m 444 schema/openldap.ldif /build/work/openldap/stage/etc/openldap/schema/openldap.ldif
-../../build/shtool install -c -m 444 schema/pmi.ldif /build/work/openldap/stage/etc/openldap/schema/pmi.ldif
-../../build/shtool install -c -m 444 schema/collective.schema /build/work/openldap/stage/etc/openldap/schema/collective.schema
-../../build/shtool install -c -m 444 schema/corba.schema /build/work/openldap/stage/etc/openldap/schema/corba.schema
-../../build/shtool install -c -m 444 schema/core.schema /build/work/openldap/stage/etc/openldap/schema/core.schema
-../../build/shtool install -c -m 444 schema/cosine.schema /build/work/openldap/stage/etc/openldap/schema/cosine.schema
-../../build/shtool install -c -m 444 schema/dsee.schema /build/work/openldap/stage/etc/openldap/schema/dsee.schema
-../../build/shtool install -c -m 444 schema/duaconf.schema /build/work/openldap/stage/etc/openldap/schema/duaconf.schema
-../../build/shtool install -c -m 444 schema/dyngroup.schema /build/work/openldap/stage/etc/openldap/schema/dyngroup.schema
-../../build/shtool install -c -m 444 schema/inetorgperson.schema /build/work/openldap/stage/etc/openldap/schema/inetorgperson.schema
-../../build/shtool install -c -m 444 schema/java.schema /build/work/openldap/stage/etc/openldap/schema/java.schema
-../../build/shtool install -c -m 444 schema/misc.schema /build/work/openldap/stage/etc/openldap/schema/misc.schema
-../../build/shtool install -c -m 444 schema/msuser.schema /build/work/openldap/stage/etc/openldap/schema/msuser.schema
-../../build/shtool install -c -m 444 schema/namedobject.schema /build/work/openldap/stage/etc/openldap/schema/namedobject.schema
-../../build/shtool install -c -m 444 schema/nis.schema /build/work/openldap/stage/etc/openldap/schema/nis.schema
-../../build/shtool install -c -m 444 schema/openldap.schema /build/work/openldap/stage/etc/openldap/schema/openldap.schema
-../../build/shtool install -c -m 444 schema/pmi.schema /build/work/openldap/stage/etc/openldap/schema/pmi.schema
-make[2]: Leaving directory '/build/work/openldap/build/servers/slapd'
- 
-  Entering subdirectory lloadd
-make[2]: Entering directory '/build/work/openldap/build/servers/lloadd'
-make[2]: Nothing to be done for 'install'.
-make[2]: Leaving directory '/build/work/openldap/build/servers/lloadd'
- 
-make[1]: Leaving directory '/build/work/openldap/build/servers'
- 
-/build/output/openldap-2.6.16-2-x86_64.emperor.tar.zst
-== test in a clean system
-  openssl 3.5.10-1
-  openldap 2.6.16-2
-2 packages, 3.4 MB to fetch at most
-Installing openssl 3.5.10-1
-Installing openldap 2.6.16-2
-Installed without conflicts.
-missing library: /usr/bin/ldapcompare
-/usr/bin/ldapcompare: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldapdelete
-/usr/bin/ldapdelete: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldapexop
-/usr/bin/ldapexop: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldapmodify
-/usr/bin/ldapmodify: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldapmodrdn
-/usr/bin/ldapmodrdn: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldappasswd
-/usr/bin/ldappasswd: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldapsearch
-/usr/bin/ldapsearch: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldapurl
-/usr/bin/ldapurl: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldapvc
-/usr/bin/ldapvc: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ldapwhoami
-/usr/bin/ldapwhoami: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-missing library: /usr/lib/slapd
-/usr/lib/slapd: error while loading shared libraries: libuuid.so.1: cannot open shared object file: No such file or directory
-Add the packages with these files to depends.
+status: ok
+version: 2.6.16-3
+package: openldap-2.6.16-3-x86_64.emperor.tar.zst, 1156901 bytes, 64 files
+program: /usr/bin/ldapcompare --version gives 1: /usr/bin/ldapcompare: invalid option -- '-'
+program: /usr/bin/ldapdelete --version gives 1: /usr/bin/ldapdelete: invalid option -- '-'
+program: /usr/bin/ldapexop --version gives 1: /usr/bin/ldapexop: invalid option -- '-'
+program: /usr/bin/ldapmodify --version gives 1: /usr/bin/ldapmodify: invalid option -- '-'
+program: /usr/bin/ldapmodrdn --version gives 1: /usr/bin/ldapmodrdn: invalid option -- '-'
+program: /usr/bin/ldappasswd --version gives 1: /usr/bin/ldappasswd: invalid option -- '-'
+program: /usr/bin/ldapsearch --version gives 1: /usr/bin/ldapsearch: invalid option -- '-'
+program: /usr/bin/ldapurl --version gives 1: /usr/bin/ldapurl: invalid option -- '-'
+program: /usr/bin/ldapvc --version gives 1: /usr/bin/ldapvc: invalid option -- '-'
+program: /usr/bin/ldapwhoami --version gives 1: /usr/bin/ldapwhoami: invalid option -- '-'

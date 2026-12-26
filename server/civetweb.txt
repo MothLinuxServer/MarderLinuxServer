@@ -1,24 +1,4 @@
-status: failed
-version: 1.16-2
-failed at: build
-
-== check of the recipe
-== packages for building
-  cmake 4.5.2-1
-1 packages, 22.2 MB to fetch at most
-Fetching cmake 4.5.2-1
-Installing cmake 4.5.2-1
-== sources
-== build
-CMake Error at CMakeLists.txt:2 (cmake_minimum_required):
-  Compatibility with CMake < 3.5 has been removed from CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-
-  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
-
-
--- Configuring incomplete, errors occurred!
-emperor-build: civetweb: build failed
+status: ok
+version: 1.16-3
+package: civetweb-1.16-3-x86_64.emperor.tar.zst, 159151 bytes, 13 files
+program: /usr/bin/civetweb --version gives 1: CivetWeb v1.16, built on Jan  1 1970
