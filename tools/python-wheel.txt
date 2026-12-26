@@ -1,6 +1,4 @@
-status: failed
-version: 0.48.0-3
-failed at: check of the recipe
-
-== check of the recipe
-python-wheel: there is no recipe python-flit-core in builddepends
+status: ok
+version: 0.48.0-4
+package: python-wheel-0.48.0-4-x86_64.emperor.tar.zst, 28815 bytes, 24 files
+program: /usr/bin/wheel --version gives 2: usage: wheel [-h] {unpack,pack,convert,tags,info,version,help} ...

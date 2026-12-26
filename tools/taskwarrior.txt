@@ -1,124 +1,124 @@
 status: failed
-version: 2.6.2-1
-failed at: build
+version: 2.6.2-2
+failed at: test in a clean system
 
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-This warning is for project developers.  Use -Wno-author or -Wno-deprecated
-to suppress it.
-
-CMake Warning (deprecated) at src/columns/CMakeLists.txt:1 (cmake_minimum_required):
-  Compatibility with CMake < 3.10 will be removed from a future version of
-  CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-This warning is for project developers.  Use -Wno-author or -Wno-deprecated
-to suppress it.
-
-CMake Warning (deprecated) at doc/CMakeLists.txt:1 (cmake_minimum_required):
-  Compatibility with CMake < 3.10 will be removed from a future version of
-  CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-This warning is for project developers.  Use -Wno-author or -Wno-deprecated
-to suppress it.
-
--- Configuring man pages
-CMake Warning (deprecated) at scripts/CMakeLists.txt:1 (cmake_minimum_required):
-  Compatibility with CMake < 3.10 will be removed from a future version of
-  CMake.
-
-  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
-  to tell CMake that the project requires at least <min> but has been updated
-  to work with policies introduced by <max> or earlier.
-This warning is for project developers.  Use -Wno-author or -Wno-deprecated
-to suppress it.
-
--- Configuring done (0.6s)
--- Generating done (0.0s)
-CMake Warning (unused-cli):
-  Manually-specified variables were not used by the project:
-
-    CMAKE_INSTALL_LIBDIR
-
-
--- Build files have been written to: /build/work/taskwarrior/build/build
-[  0%] Building CXX object src/CMakeFiles/task.dir/CLI2.cpp.o
-[  0%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Color.cpp.o
-[  1%] Building CXX object src/columns/CMakeFiles/columns.dir/Column.cpp.o
-[  1%] Building CXX object src/commands/CMakeFiles/commands.dir/Command.cpp.o
-In file included from /build/work/taskwarrior/build/src/Task.h:35,
-                 from /build/work/taskwarrior/build/src/columns/Column.h:33,
-                 from /build/work/taskwarrior/build/src/columns/Column.cpp:28:
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
-  149 |       virtual void eventValueUint (uint64_t) {}
-      |                                    ^~~~~~~~
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
-   33 | #include <Pig.h>
-  +++ |+#include <cstdint>
-   34 | 
-In file included from /build/work/taskwarrior/build/src/Task.h:35,
-                 from /build/work/taskwarrior/build/src/commands/Command.h:33,
-                 from /build/work/taskwarrior/build/src/commands/Command.cpp:34:
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
-  149 |       virtual void eventValueUint (uint64_t) {}
-      |                                    ^~~~~~~~
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
-   33 | #include <Pig.h>
-  +++ |+#include <cstdint>
-   34 | 
-In file included from /build/work/taskwarrior/build/src/Task.h:35,
-                 from /build/work/taskwarrior/build/src/commands/Command.h:33,
-                 from /build/work/taskwarrior/build/src/Context.h:30,
-                 from /build/work/taskwarrior/build/src/CLI2.cpp:32:
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
-  149 |       virtual void eventValueUint (uint64_t) {}
-      |                                    ^~~~~~~~
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
-   33 | #include <Pig.h>
-  +++ |+#include <cstdint>
-   34 | 
-make[2]: *** [src/columns/CMakeFiles/columns.dir/build.make:79: src/columns/CMakeFiles/columns.dir/Column.cpp.o] Error 1
-make[1]: *** [CMakeFiles/Makefile2:477: src/columns/CMakeFiles/columns.dir/all] Error 2
-make[1]: *** Waiting for unfinished jobs....
-[  2%] Building CXX object src/commands/CMakeFiles/commands.dir/CmdAdd.cpp.o
-make[2]: *** [src/commands/CMakeFiles/commands.dir/build.make:79: src/commands/CMakeFiles/commands.dir/Command.cpp.o] Error 1
-make[2]: *** Waiting for unfinished jobs....
-[  3%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Configuration.cpp.o
-make[2]: *** [src/CMakeFiles/task.dir/build.make:79: src/CMakeFiles/task.dir/CLI2.cpp.o] Error 1
-make[1]: *** [CMakeFiles/Makefile2:276: src/CMakeFiles/task.dir/all] Error 2
-[  4%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Datetime.cpp.o
-In file included from /build/work/taskwarrior/build/src/Task.h:35,
-                 from /build/work/taskwarrior/build/src/commands/Command.h:33,
-                 from /build/work/taskwarrior/build/src/commands/CmdAdd.h:31,
-                 from /build/work/taskwarrior/build/src/commands/CmdAdd.cpp:28:
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
-  149 |       virtual void eventValueUint (uint64_t) {}
-      |                                    ^~~~~~~~
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
-   33 | #include <Pig.h>
-  +++ |+#include <cstdint>
-   34 | 
-[  5%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Duration.cpp.o
-make[2]: *** [src/commands/CMakeFiles/commands.dir/build.make:93: src/commands/CMakeFiles/commands.dir/CmdAdd.cpp.o] Error 1
-make[1]: *** [CMakeFiles/Makefile2:445: src/commands/CMakeFiles/commands.dir/all] Error 2
-[  6%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/FS.cpp.o
-[  6%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/JSON.cpp.o
-[  7%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Msg.cpp.o
-In file included from /build/work/taskwarrior/build/src/libshared/src/JSON.cpp:28:
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
-  149 |       virtual void eventValueUint (uint64_t) {}
-      |                                    ^~~~~~~~
-/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
-   33 | #include <Pig.h>
-  +++ |+#include <cstdint>
-   34 | 
-make[2]: *** [src/CMakeFiles/libshared.dir/build.make:149: src/CMakeFiles/libshared.dir/libshared/src/JSON.cpp.o] Error 1
-make[2]: *** Waiting for unfinished jobs....
-make[1]: *** [CMakeFiles/Makefile2:308: src/CMakeFiles/libshared.dir/all] Error 2
-make: *** [Makefile:156: all] Error 2
-emperor-build: taskwarrior: build failed
+-- Installing: /build/work/taskwarrior/stage/usr/share/man/man5/task-sync.5
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-yellow-green.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.de-BE.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-violets-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.fr-BE.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-green-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.es-US.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.nl-BE.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-blue-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.da-DK.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.es-CO.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.pl-PL.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.el-GR.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.it-IT.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.de-AT.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-gray-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/no-color.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.pt-BR.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.fr-CA.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.cs-CZ.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/refresh
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.por-PRT.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/light-16.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.hr-HR.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.en-US.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.fi-FI.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.es-ES.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-red-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.sv-SE.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-16.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.de-DE.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.nb-NO.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.pt-PT.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/solarized-dark-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.sv-FI.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/light-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.de-CH.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.sk-SK.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/dark-gray-blue-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.en-CA.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.en-NZ.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.fr-FR.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.ru-RU.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.nl-NL.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.en-GB.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.is-IS.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.hu-HU.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/holidays.tr-TR.rc
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/rc/solarized-light-256.theme
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/task-ref.pdf
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/bash
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/bash/task.sh
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/fish
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/fish/task.fish
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/vim
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/vim/README
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/vim/syntax
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/vim/syntax/taskrc.vim
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/vim/syntax/taskdata.vim
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/vim/syntax/taskedit.vim
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/vim/ftdetect
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/vim/ftdetect/task.vim
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/hooks
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/hooks/on-exit.shadow-file
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/hooks/README
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/hooks/on-add
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/hooks/on-add.the
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/hooks/on-exit
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/hooks/on-modify
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/hooks/on-launch
+-- Installing: /build/work/taskwarrior/stage/usr/share/zsh/site-functions/_task
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/add-ons
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/add-ons/README
+-- Installing: /build/work/taskwarrior/stage/usr/share/doc/task/scripts/add-ons/update-holidays.pl
+/build/output/taskwarrior-2.6.2-2-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  ncurses 6.6-1
+  readline 8.3-2
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  brotli 1.2.1-1
+  openssl 3.5.10-1
+  ca-certificates 20261203-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  libunistring 1.5-1
+  nettle 4.0-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  gnutls 3.8.14-1
+  taskwarrior 2.6.2-2
+19 packages, 16.8 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing brotli 1.2.1-1
+Installing openssl 3.5.10-1
+Installing ca-certificates 20261203-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing libunistring 1.5-1
+Installing nettle 4.0-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing gnutls 3.8.14-1
+Installing taskwarrior 2.6.2-2
+Installed without conflicts.
+missing program: /usr/share/doc/task/scripts/add-ons/update-holidays.pl needs /usr/bin/perl
+Add the packages with these files to depends.

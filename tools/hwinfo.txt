@@ -1,5 +1,5 @@
 status: failed
-version: 26.0-3
+version: 26.0-4
 failed at: build
 
 cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc klog.c
