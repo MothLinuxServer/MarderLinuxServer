@@ -1,0 +1,3 @@
+status: ok
+version: 9.0.3-3
+package: glu-9.0.3-3-x86_64.emperor.tar.zst, 236712 bytes, 3 files

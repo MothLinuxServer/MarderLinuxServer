@@ -1,0 +1,3 @@
+status: ok
+version: 2.5.0-1
+package: python-poetry-core-2.5.0-1-x86_64.emperor.tar.zst, 318575 bytes, 177 files

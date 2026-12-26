@@ -1,0 +1,124 @@
+status: failed
+version: 1.4.372-4
+failed at: build
+
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vk_platform.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_fuchsia.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_extension_inspection.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_vi.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_screen.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_wayland.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_video.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_raii.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan.cppm
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_enums.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_video.cppm
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_xlib_xrandr.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_ios.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vk_icd.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_structs.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_metal.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_ubm.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_core.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_handles.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_ggp.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_funcs.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_xlib.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_static_assertions.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vulkan_hpp_macros.hpp
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/include/vulkan/vk_layer.h
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/vk.xml
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/base_generator.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/spec_tools
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/spec_tools/util.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/spec_tools/conventions.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/vkconventions.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/apiconventions.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/cgenerator.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/validusage.json
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/generator.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/parse_dependency.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/reg.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/vulkan_object.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/profiles
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/profiles/VP_KHR_roadmap.json
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/video.xml
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/vulkan/registry/stripAPI.py
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/cmake/VulkanHeaders/VulkanHeadersConfig.cmake
+-- Installing: /build/work/vulkan-validation-layers/build/vkprefix/share/cmake/VulkanHeaders/VulkanHeadersConfigVersion.cmake
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using parallel_hashmap as custom hash maps
+-- Could NOT find phmap (missing: phmap_DIR)
+-- Found Python3: /usr/bin/python3.14 (found version "3.14.11") found components: Interpreter
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/vulkan-validation-layers/build/build
+[  1%] Generating gpuav_offline_spirv.stamp
+[  1%] Built target vvl_generated_setting_files
+Warning: Could not automatically determine external tools directory.
+[  1%] Built target vvl_gpu_av_shaders_spirv
+[  2%] Building CXX object layers/CMakeFiles/vvl_core.dir/cmake_pch.hxx.gch
+[  3%] Building CXX object layers/CMakeFiles/vvl_core.dir/gpuav/spirv/descriptor_indexing_oob_pass.cpp.o
+[  3%] Building CXX object layers/CMakeFiles/vvl_core.dir/gpuav/spirv/descriptor_class_texel_buffer_pass.cpp.o
+[  3%] Building CXX object layers/CMakeFiles/vvl_core.dir/gpuav/spirv/descriptor_class_general_buffer_pass.cpp.o
+[  3%] Building CXX object layers/CMakeFiles/vvl_core.dir/gpuav/spirv/descriptor_buffer_pass.cpp.o
+In file included from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/descriptor_class_general_buffer_pass.cpp:19:
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h: In function 'constexpr uint32_t OpcodeImageAccessPosition(uint32_t)':
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h:346:19: error: 'OpImageVectorWriteQCOM' is not a member of 'spv'
+  346 |         case spv::OpImageVectorWriteQCOM:
+      |                   ^~~~~~~~~~~~~~~~~~~~~~
+In file included from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/type_manager.h:25,
+                 from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/module.h:24,
+                 from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/descriptor_class_texel_buffer_pass.cpp:18:
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h: In function 'constexpr uint32_t OpcodeImageAccessPosition(uint32_t)':
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h:346:19: error: 'OpImageVectorWriteQCOM' is not a member of 'spv'
+  346 |         case spv::OpImageVectorWriteQCOM:
+      |                   ^~~~~~~~~~~~~~~~~~~~~~
+In file included from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/type_manager.h:25,
+                 from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/module.h:24,
+                 from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/descriptor_buffer_pass.cpp:20:
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h: In function 'constexpr uint32_t OpcodeImageAccessPosition(uint32_t)':
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h:346:19: error: 'OpImageVectorWriteQCOM' is not a member of 'spv'
+  346 |         case spv::OpImageVectorWriteQCOM:
+      |                   ^~~~~~~~~~~~~~~~~~~~~~
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h: In function 'constexpr SpvType GetSpvType(uint32_t)':
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h:514:19: error: 'OpTypeCooperativeVectorMatrixEXT' is not a member of 'spv'; did you mean 'OpTypeCooperativeVectorNV'?
+  514 |         case spv::OpTypeCooperativeVectorMatrixEXT:
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                   OpTypeCooperativeVectorNV
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h: In function 'constexpr SpvType GetSpvType(uint32_t)':
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h:514:19: error: 'OpTypeCooperativeVectorMatrixEXT' is not a member of 'spv'; did you mean 'OpTypeCooperativeVectorNV'?
+  514 |         case spv::OpTypeCooperativeVectorMatrixEXT:
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                   OpTypeCooperativeVectorNV
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h: In function 'constexpr SpvType GetSpvType(uint32_t)':
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h:514:19: error: 'OpTypeCooperativeVectorMatrixEXT' is not a member of 'spv'; did you mean 'OpTypeCooperativeVectorNV'?
+  514 |         case spv::OpTypeCooperativeVectorMatrixEXT:
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                   OpTypeCooperativeVectorNV
+In file included from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/type_manager.h:25,
+                 from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/module.h:24,
+                 from /build/work/vulkan-validation-layers/build/layers/gpuav/spirv/descriptor_indexing_oob_pass.cpp:19:
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h: In function 'constexpr uint32_t OpcodeImageAccessPosition(uint32_t)':
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h:346:19: error: 'OpImageVectorWriteQCOM' is not a member of 'spv'
+  346 |         case spv::OpImageVectorWriteQCOM:
+      |                   ^~~~~~~~~~~~~~~~~~~~~~
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h: In function 'constexpr SpvType GetSpvType(uint32_t)':
+/build/work/vulkan-validation-layers/build/layers/vulkan/generated/spirv_grammar_helper.h:514:19: error: 'OpTypeCooperativeVectorMatrixEXT' is not a member of 'spv'; did you mean 'OpTypeCooperativeVectorNV'?
+  514 |         case spv::OpTypeCooperativeVectorMatrixEXT:
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                   OpTypeCooperativeVectorNV
+make[2]: *** [layers/CMakeFiles/vvl_core.dir/build.make:128: layers/CMakeFiles/vvl_core.dir/gpuav/spirv/descriptor_class_texel_buffer_pass.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [layers/CMakeFiles/vvl_core.dir/build.make:112: layers/CMakeFiles/vvl_core.dir/gpuav/spirv/descriptor_class_general_buffer_pass.cpp.o] Error 1
+make[2]: *** [layers/CMakeFiles/vvl_core.dir/build.make:144: layers/CMakeFiles/vvl_core.dir/gpuav/spirv/descriptor_buffer_pass.cpp.o] Error 1
+make[2]: *** [layers/CMakeFiles/vvl_core.dir/build.make:96: layers/CMakeFiles/vvl_core.dir/gpuav/spirv/descriptor_indexing_oob_pass.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:179: layers/CMakeFiles/vvl_core.dir/all] Error 2
+make: *** [Makefile:136: all] Error 2
+emperor-build: vulkan-validation-layers: build failed

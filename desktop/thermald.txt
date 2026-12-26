@@ -1,0 +1,4 @@
+status: ok
+version: 2.5.13-4
+package: thermald-2.5.13-4-x86_64.emperor.tar.zst, 382155 bytes, 10 files
+program: /usr/bin/thermald --version gives 0: 2.5.13

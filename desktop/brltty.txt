@@ -1,0 +1,15 @@
+status: ok
+version: 6.9.1-4
+package: brltty-6.9.1-4-x86_64.emperor.tar.zst, 1863600 bytes, 752 files
+program: /usr/bin/brltty --version gives 141: brltty: directory created: /var/lib/brltty
+program: /usr/bin/brltty-atb --version gives 2: brltty-atb: unknown option: --version
+program: /usr/bin/brltty-cldr --version gives 2: brltty-cldr: unknown option: --version
+program: /usr/bin/brltty-clip --version gives 2: brltty-clip: unknown option: --version
+program: /usr/bin/brltty-cmdref --version gives 2: brltty-cmdref: unknown option: --version
+program: /usr/bin/brltty-config.sh --version gives 126: chroot: failed to run command '/usr/bin/brltty-config.sh': Permission denied (os error 13)
+program: /usr/bin/brltty-ctb --version gives 2: brltty-ctb: unknown option: --version
+program: /usr/bin/brltty-genkey --version gives 1: /usr/bin/brltty-genkey: line 23: dirname: command not found
+program: /usr/bin/brltty-hid --version gives 2: brltty-hid: unknown option: --version
+program: /usr/bin/brltty-ktb --version gives 2: brltty-ktb: unknown option: --version
+program: /usr/bin/brltty-lsinc --version gives 2: brltty-lsinc: unknown option: --version
+program: /usr/bin/brltty-mkuser --version gives 127: /usr/bin/brltty-mkuser: line 21: dirname: command not found
