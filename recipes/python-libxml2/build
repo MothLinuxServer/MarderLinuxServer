@@ -1,3 +1,4 @@
+sed -i "/^r = run_command('git', 'describe', check: false)/,/^endif/d" meson.build
 meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dpython=enabled -Ddocs=disabled -Dreadline=enabled -Dzlib=enabled
 meson compile -C build
 DESTDIR="$PWD/stage" meson install -C build --no-rebuild
