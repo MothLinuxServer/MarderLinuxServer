@@ -1,0 +1,7 @@
+mkdir caddy-source
+tar -xzf "$SOURCES/caddy_2.11.9_buildable-artifact.tar.gz" -C caddy-source
+cd caddy-source
+rm -f ./*.syso
+export GOTOOLCHAIN=local GOPROXY=off GOSUMDB=off CGO_ENABLED=0
+mkdir -p "$1/usr/bin"
+go build -mod=vendor -trimpath -o "$1/usr/bin/caddy" .
