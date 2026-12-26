@@ -1,0 +1,5 @@
+https://github.com/direnv/direnv/archive/v2.38.2.tar.gz
+https://proxy.golang.org/github.com/!burnt!sushi/toml/@v/v1.6.0.zip#/github.com+BurntSushi+toml@v1.6.0.zip
+https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.24.zip#/github.com+mattn+go-isatty@v0.0.24.zip
+https://proxy.golang.org/golang.org/x/mod/@v/v0.41.0.zip#/golang.org+x+mod@v0.41.0.zip
+https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.zip#/golang.org+x+sys@v0.48.0.zip

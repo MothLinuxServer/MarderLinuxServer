@@ -1,0 +1,4 @@
+python3 "$recipe/vendor.py" "$SOURCES" "$recipe/sources"
+export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOTOOLCHAIN=local GOPROXY=off GOSUMDB=off CGO_ENABLED=0
+mkdir -p "$1/usr/bin"
+go build -mod=vendor -trimpath -o "$1/usr/bin/restic" ./cmd/restic
