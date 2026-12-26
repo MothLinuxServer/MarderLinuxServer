@@ -1,11 +1,7 @@
 status: failed
-version: 2.3.4-1
+version: 2.3.4-2
 failed at: test in a clean system
 
-make[2]: Leaving directory '/build/work/keepalived/build/keepalived/trackers'
-Making install in etc
-make[2]: Entering directory '/build/work/keepalived/build/keepalived/etc'
-Making install in init
 make[3]: Entering directory '/build/work/keepalived/build/keepalived/etc/init'
 make[4]: Entering directory '/build/work/keepalived/build/keepalived/etc/init'
 make[4]: Nothing to be done for 'install-exec-am'.
@@ -109,16 +105,20 @@ make[3]: Nothing to be done for 'install-data-hook'.
 make[3]: Leaving directory '/build/work/keepalived/build'
 make[2]: Leaving directory '/build/work/keepalived/build'
 make[1]: Leaving directory '/build/work/keepalived/build'
-/build/output/keepalived-2.3.4-1-x86_64.emperor.tar.zst
+/build/output/keepalived-2.3.4-2-x86_64.emperor.tar.zst
 == test in a clean system
   openssl 3.5.10-1
   libnl 3.12.0-1
-  keepalived 2.3.4-1
-3 packages, 3.9 MB to fetch at most
+  zlib 1.4-1
+  file 5.48-1
+  keepalived 2.3.4-2
+5 packages, 4.4 MB to fetch at most
 Installing openssl 3.5.10-1
 Installing libnl 3.12.0-1
-Installing keepalived 2.3.4-1
+Installing zlib 1.4-1
+Installing file 5.48-1
+Installing keepalived 2.3.4-2
 Installed without conflicts.
 missing library: /usr/bin/keepalived
-/usr/bin/keepalived: error while loading shared libraries: libmagic.so.1: cannot open shared object file: No such file or directory
+/usr/bin/keepalived: error while loading shared libraries: libsystemd.so.0: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

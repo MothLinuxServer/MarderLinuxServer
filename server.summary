@@ -1,10 +1,7 @@
-commit 9d40fc351275fabbb8b43c54ba5a783fa7f5b8e9
-ok 104, failed 4
+commit 3e7a9e8f22f7c559c686d0d830c8558bd63eceb9
+ok 108, failed 1
 
-failed keepalived 2.3.4-1 failed at: test in a clean system
-failed mergerfs 2.41.1-1 failed at: build
-failed opensmtpd 7.9.0p0-1 failed at: test in a clean system
-failed snapraid 14.6-1 failed at: test in a clean system
+failed keepalived 2.3.4-2 failed at: test in a clean system
 ok acme.sh 3.1.8-1 
 ok acpica 20250807-1 
 ok apparmor 4.1.8-2 
@@ -57,10 +54,12 @@ ok libvirt-glib 5.0.0-1
 ok lighttpd 1.4.85-3 
 ok logwatch 7.15-1 
 ok lxc 7.0.0-3 
+ok mergerfs 2.41.1-2 
 ok monit 5.35.2-2 
 ok msmtp 1.8.34-1 
 ok nsd 4.15.4-3 
 ok numactl 2.0.19-1 
+ok opensmtpd 7.9.0p0-2 
 ok osinfo-db 20260812-1 
 ok osinfo-db-tools 1.12.0-1 
 ok python-acme 5.12.1-1 
@@ -98,11 +97,13 @@ ok rsnapshot 1.5.1-1
 ok runc 1.6.1-1 
 ok seabios 1.17.0-1 
 ok skopeo 1.25.2-1 
+ok snapraid 14.6-2 
 ok sslh 2.3.2-1 
 ok stunnel 5.82-1 
 ok swig 4.5.1-2 
 ok swtpm 0.10.2-4 
 ok tini 0.19.0-2 
+ok tinyproxy 1.11.3-1 
 ok tor 0.4.9.18-2 
 ok unbound 1.26.3-2 
 ok usbredir 0.14.0-1 
