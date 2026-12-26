@@ -1,3 +1,5 @@
 glibc
 libestr
 libfastjson
+libyaml
+liblognorm

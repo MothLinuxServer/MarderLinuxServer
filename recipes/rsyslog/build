@@ -1,4 +1,4 @@
-./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-testbench
+./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-testbench --enable-mmnormalize
 make -j "$JOBS"
 make DESTDIR="$1" install
 if [ -d "$1/usr/sbin" ]; then

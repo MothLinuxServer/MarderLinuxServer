@@ -1,0 +1,3 @@
+./configure $options --enable-regexp
+make -j "$JOBS"
+make DESTDIR="$1" install
