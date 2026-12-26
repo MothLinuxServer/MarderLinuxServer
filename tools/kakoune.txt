@@ -1,0 +1,13 @@
+status: failed
+version: 2026.05.21-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+make: Entering directory '/build/work/kakoune/build/src'
+make: *** No targets specified and no makefile found.  Stop.
+make: Leaving directory '/build/work/kakoune/build/src'
+emperor-build: kakoune: build failed

@@ -1,0 +1,17 @@
+status: failed
+version: 0.8.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  pcre2 10.50-1
+  zsh 5.9.3-1
+2 packages, 4.0 MB to fetch at most
+Fetching pcre2 10.50-1
+Fetching zsh 5.9.3-1
+Installing pcre2 10.50-1
+Installing zsh 5.9.3-1
+== sources
+== build
+cp: cannot stat 'themes': No such file or directory
+emperor-build: zsh-syntax-highlighting: build failed

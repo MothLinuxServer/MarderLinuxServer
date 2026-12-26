@@ -1,0 +1,4 @@
+status: ok
+version: 26.2.1-2
+package: python-pip-26.2.1-2-x86_64.emperor.tar.zst, 1248584 bytes, 458 files
+program: /usr/bin/pip --version gives 0: pip 26.2.1 from /usr/lib/python3.14/site-packages/pip (python 3.14)

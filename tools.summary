@@ -1,11 +1,10 @@
-commit 7dddcf681b7e49e2b848c99731d4b97287555464
-ok 116, failed 5
+commit 2ff9874cba9e8775b624c899d15351769a71d17d
+ok 122, failed 4
 
-failed lynx 2.9.3-1 failed at: test in a clean system
-failed neomutt 20260616-3 failed at: build
-failed python-psutil 7.2.2-2 failed at: check of the recipe
-failed ranger 1.9.4-1 failed at: test in a clean system
-failed w3m 0.5.6-2 failed at: test in a clean system
+failed fish 4.9.3-1 failed at: build
+failed kakoune 2026.05.21-1 failed at: build
+failed w3m 0.5.6-3 failed at: test in a clean system
+failed zsh-syntax-highlighting 0.8.0-1 failed at: build
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok age 1.4.0-1 
@@ -93,8 +92,12 @@ ok psmisc 23.7-1
 ok pv 1.12.7-2 
 ok pwgen 2.08-2 
 ok python-argcomplete 3.9.3-1 
+ok python-pip 26.2.1-2 
+ok python-psutil 7.2.2-2 
+ok python-setuptools 84.0.0-4 
 ok python-tomlkit 0.15.3-1 
 ok python-xmltodict 1.1.1-1 
+ok ranger 1.9.4-2 
 ok rdfind 1.8.0-2 
 ok rename 2.02-2 
 ok restic 0.20.0-1 
@@ -122,3 +125,5 @@ ok yq 4.4.5-1
 ok yt-dlp 2026.12.12-1 
 ok zopfli 1.0.3_git20260213-2 
 ok zoxide 0.9.9-1 
+ok zsh-autosuggestions 0.7.1-1 
+ok zsh-completions 0.35.0-1 

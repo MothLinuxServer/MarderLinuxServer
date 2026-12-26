@@ -1,6 +1,3 @@
-status: failed
+status: ok
 version: 7.2.2-2
-failed at: check of the recipe
-
-== check of the recipe
-python-psutil: there is no recipe python-setuptools in builddepends
+package: python-psutil-7.2.2-2-x86_64.emperor.tar.zst, 93662 bytes, 13 files
