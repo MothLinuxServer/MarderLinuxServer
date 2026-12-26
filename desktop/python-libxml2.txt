@@ -1,5 +1,5 @@
 status: failed
-version: 2.15.4-1
+version: 2.15.4-2
 failed at: build
 
 == check of the recipe
@@ -21,8 +21,45 @@ C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
 C linker for the host machine: cc ld.bfd 2.47.20260726
 Host machine cpu family: x86_64
 Host machine cpu: x86_64
+Compiler for C supports arguments -D_XOPEN_SOURCE=600: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wcast-align: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wmissing-variable-declarations: YES 
+Compiler for C supports arguments -Wno-long-long: YES 
+Compiler for C supports arguments -Wno-format-extra-args: YES 
+Compiler for C supports arguments -Wno-array-bounds: YES 
+Compiler for C supports arguments -Wshadow: YES (cached)
+Compiler for C supports arguments -Wpointer-arith: YES (cached)
+Compiler for C supports arguments -Wcast-align: YES (cached)
+Compiler for C supports arguments -Wwrite-strings: YES (cached)
+Compiler for C supports arguments -Wstrict-prototypes: YES (cached)
+Compiler for C supports arguments -Wmissing-prototypes: YES (cached)
+Compiler for C supports arguments -Wno-long-long: YES (cached)
+Compiler for C supports arguments -Wno-format-extra-args: YES (cached)
+Compiler for C supports arguments -Wno-array-bounds: YES (cached)
+Has header "stdint.h" : YES 
+Header "sys/random.h" has symbol "getentropy" : YES 
+Header "glob.h" has symbol "glob" : YES 
+Header "sys/mman.h" has symbol "mmap" : YES 
+Library m found: YES
+Compiler for C supports function attribute destructor: YES 
+Run-time dependency dl found: YES
+Run-time dependency threads found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency readline found: YES 8.3
+Run-time dependency zlib found: YES 1.4
+Dependency zlib for host machine found: YES 1.4 (cached)
+Run-time dependency iconv found: YES
+Configuring xmlversion.h using configuration
+Configuring config.h using configuration
+Program sh found: YES (/usr/bin/sh)
+Program doxygen found: NO
 
-meson.build:19:4: ERROR: Program or command 'git' not found or not executable
+doc/meson.build:3:10: ERROR: Program 'doxygen' not found or not executable
 
 A full log can be found at /build/work/python-libxml2/build/build/meson-logs/meson-log.txt
 emperor-build: python-libxml2: build failed

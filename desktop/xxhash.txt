@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.3-1
+package: xxhash-0.8.3-1-x86_64.emperor.tar.zst, 111475 bytes, 8 files
+program: /usr/bin/xxhsum --version gives 0: xxhsum 0.8.3 by Yann Collet 

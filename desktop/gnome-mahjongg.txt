@@ -1,7 +1,9 @@
 status: failed
-version: 51.2-3
+version: 51.2-4
 failed at: build
 
+Library m found: YES
+Program msgfmt found: YES (/usr/bin/msgfmt)
 Program msginit found: YES (/usr/bin/msginit)
 Program msgmerge found: YES (/usr/bin/msgmerge)
 Program xgettext found: YES (/usr/bin/xgettext)
@@ -67,10 +69,10 @@ ninja: Entering directory `/build/work/gnome-mahjongg/build/build'
 [33/110] Building translation po/fr/LC_MESSAGES/gnome-mahjongg-fr.mo
 [34/110] Building translation po/fur/LC_MESSAGES/gnome-mahjongg-fur.mo
 [35/110] Building translation po/ga/LC_MESSAGES/gnome-mahjongg-ga.mo
-[36/110] Building translation po/gl/LC_MESSAGES/gnome-mahjongg-gl.mo
-[37/110] Merging translations for data/org.gnome.Mahjongg.metainfo.xml
-[38/110] Building translation po/gu/LC_MESSAGES/gnome-mahjongg-gu.mo
-[39/110] Generating data/resources_h with a custom command
+[36/110] Merging translations for data/org.gnome.Mahjongg.metainfo.xml
+[37/110] Building translation po/gl/LC_MESSAGES/gnome-mahjongg-gl.mo
+[38/110] Generating data/resources_h with a custom command
+[39/110] Building translation po/gu/LC_MESSAGES/gnome-mahjongg-gu.mo
 [40/110] Building translation po/he/LC_MESSAGES/gnome-mahjongg-he.mo
 [41/110] Building translation po/hi/LC_MESSAGES/gnome-mahjongg-hi.mo
 [42/110] Building translation po/hr/LC_MESSAGES/gnome-mahjongg-hr.mo
@@ -108,16 +110,14 @@ ninja: Entering directory `/build/work/gnome-mahjongg/build/build'
 [74/110] Building translation po/ru/LC_MESSAGES/gnome-mahjongg-ru.mo
 [75/110] Building translation po/rw/LC_MESSAGES/gnome-mahjongg-rw.mo
 [76/110] Building translation po/si/LC_MESSAGES/gnome-mahjongg-si.mo
-[77/110] Building translation po/sk/LC_MESSAGES/gnome-mahjongg-sk.mo
-[78/110] Building translation po/sl/LC_MESSAGES/gnome-mahjongg-sl.mo
-[79/110] Generating data/resources_c with a custom command
-[80/110] Building translation po/sq/LC_MESSAGES/gnome-mahjongg-sq.mo
-[81/110] Compiling Vala source ../src/config.vapi ../src/game.vala ../src/game-save.vala ../src/game-view.vala ../src/gnome-mahjongg.vala ../src/history.vala ../src/map.vala ../src/pause-overlay.vala ../src/rules-dialog.vala ../src/score-dialog.vala ../src/window.vala
+[77/110] Generating data/resources_c with a custom command
+[78/110] Building translation po/sk/LC_MESSAGES/gnome-mahjongg-sk.mo
+[79/110] Compiling Vala source ../src/config.vapi ../src/game.vala ../src/game-save.vala ../src/game-view.vala ../src/gnome-mahjongg.vala ../src/history.vala ../src/map.vala ../src/pause-overlay.vala ../src/rules-dialog.vala ../src/score-dialog.vala ../src/window.vala
 FAILED: [code=1] src/gnome-mahjongg.p/game.c src/gnome-mahjongg.p/game-save.c src/gnome-mahjongg.p/game-view.c src/gnome-mahjongg.p/gnome-mahjongg.c src/gnome-mahjongg.p/history.c src/gnome-mahjongg.p/map.c src/gnome-mahjongg.p/pause-overlay.c src/gnome-mahjongg.p/rules-dialog.c src/gnome-mahjongg.p/score-dialog.c src/gnome-mahjongg.p/window.c 
 valac --depfile src/gnome-mahjongg.depfile -C --pkg librsvg-2.0 --pkg libadwaita-1 --pkg gtk4 --pkg glib-2.0 --target-glib 2.72.0 --color=always --directory src/gnome-mahjongg.p --basedir ../src --gresources=data/org.gnome.Mahjongg.gresource.xml --gresourcesdir=/build/work/gnome-mahjongg/build/data --gresourcesdir=data --gresourcesdir=../data --pkg=posix ../src/config.vapi ../src/game.vala ../src/
 error: Package `librsvg-2.0' not found in specified Vala API directories or GObject-Introspection GIR directories
 Compilation failed: 1 error(s), 0 warning(s)
-[82/110] Compiling C object src/gnome-mahjongg.p/meson-generated_.._.._data_resources.c.o
+[80/110] Compiling C object src/gnome-mahjongg.p/meson-generated_.._.._data_resources.c.o
 ninja: build stopped: subcommand failed.
 INFO: autodetecting backend as ninja
 INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/gnome-mahjongg/build/build -j 2

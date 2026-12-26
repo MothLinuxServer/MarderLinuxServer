@@ -1,4 +1,0 @@
-status: ok
-version: 2.015-1
-package: noto-sans-2.015-1-any.emperor.tar.zst, 10987520 bytes, 73 files
-package: noto-sans-variable-2.015-1-any.emperor.tar.zst, 1849645 bytes, 3 files

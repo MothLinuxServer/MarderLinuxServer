@@ -1,6 +1,7 @@
 status: failed
-version: 0.48.2-2
-failed at: check of the recipe
+version: 0.48.2-3
+failed at: packages for building
 
 == check of the recipe
-kitty: there is no recipe librsync in depends
+== packages for building
+python-pygments is not installed
