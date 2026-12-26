@@ -10,4 +10,7 @@ export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true
 printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "%s"\n' "$PWD/vendor" > cargo/config.toml
 cargo build --release --frozen --bin bat
 install -D -m 755 target/release/bat "$1/usr/bin/bat"
-
+mkdir -p "$1/usr/share/bash-completion/completions" "$1/usr/share/fish/vendor_completions.d" "$1/usr/share/zsh/site-functions"
+target/release/bat --completion bash > "$1/usr/share/bash-completion/completions/bat"
+target/release/bat --completion fish > "$1/usr/share/fish/vendor_completions.d/bat.fish"
+target/release/bat --completion zsh > "$1/usr/share/zsh/site-functions/_bat"
