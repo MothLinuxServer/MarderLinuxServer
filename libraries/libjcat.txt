@@ -1,0 +1,6 @@
+status: failed
+version: 0.2.3-1
+failed at: check of the recipe
+
+== check of the recipe
+libjcat: there is no recipe gobject-introspection in builddepends

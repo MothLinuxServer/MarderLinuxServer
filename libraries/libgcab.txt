@@ -1,0 +1,6 @@
+status: failed
+version: 1.6-1
+failed at: check of the recipe
+
+== check of the recipe
+libgcab: there is no recipe gobject-introspection in builddepends

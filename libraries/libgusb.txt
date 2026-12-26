@@ -1,0 +1,6 @@
+status: failed
+version: 0.4.9-1
+failed at: check of the recipe
+
+== check of the recipe
+libgusb: there is no recipe gobject-introspection in builddepends
