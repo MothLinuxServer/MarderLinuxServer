@@ -1,3 +1,4 @@
+python3 -c 'import re,pathlib; p=pathlib.Path("pyproject.toml"); s=p.read_text(); p.write_text(re.sub(r"(?ms)^\[tool\.hatch\.build\.hooks\.jupyter-builder\].*?(?=^\[|\Z)", "", s))'
 export SETUPTOOLS_SCM_PRETEND_VERSION="$version"
 python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr .
 find "$1" -name direct_url.json -delete

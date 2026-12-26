@@ -1,3 +1,7 @@
 ./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install
+for f in "$1"/usr/bin/*; do
+    [ -f "$f" ] || continue
+    sed -i '1s|^#!/bin/sh$|#!/usr/bin/bash|;1s|^#!/bin/bash$|#!/usr/bin/bash|;1s|^#!/usr/bin/python$|#!/usr/bin/python3|' "$f"
+done
