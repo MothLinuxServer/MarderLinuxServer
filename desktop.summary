@@ -1,5 +1,5 @@
-commit c0191f39bf9550d97de6707b2e16cc65af78fce8
-ok 200, failed 50
+commit 46e4f8803123de176336f8cc0fc52d02feea1f31
+ok 203, failed 50
 
 failed exo 4.20.0-2 failed at: packages for building
 failed garcon 4.20.0-2 failed at: packages for building
@@ -162,6 +162,9 @@ ok mpg123 1.33.7-1
 ok mypaint-brushes 2.0.2-1 
 ok ncmpcpp 0.10.1-2 
 ok nlohmann-json 3.12.0-1 
+ok noto-sans 2.015-1 
+ok noto-sans-mono 2.015-1 
+ok noto-serif 2.015-1 
 ok opusfile 0.12-1 
 ok pango-introspection 1.59.0-2 
 ok pangomm 2.56.2-1 

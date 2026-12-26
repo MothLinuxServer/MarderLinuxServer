@@ -1,0 +1,4 @@
+status: ok
+version: 2.015-1
+package: noto-serif-2.015-1-any.emperor.tar.zst, 12374396 bytes, 73 files
+package: noto-serif-variable-2.015-1-any.emperor.tar.zst, 1958964 bytes, 3 files
