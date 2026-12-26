@@ -8,3 +8,4 @@ util-linux
 bash
 coreutils
 ncurses
+json-c

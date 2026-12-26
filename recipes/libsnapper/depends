@@ -5,3 +5,4 @@ libxml2
 acl
 zlib
 btrfs-progs
+json-c
