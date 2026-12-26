@@ -3,3 +3,5 @@ make -j "$JOBS"
 make DESTDIR="$1" install
 install -d "$1/usr/lib/sysusers.d"
 printf 'u nsd - "NSD DNS server" /var/lib/nsd\n' > "$1/usr/lib/sysusers.d/nsd.conf"
+
+rmdir "$1/var/run" "$1/var" "$1/tmp" 2>/dev/null || true

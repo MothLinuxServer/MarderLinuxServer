@@ -1,3 +1,7 @@
 ./configure --prefix=/usr --sbindir=/usr/bin --sysconfdir=/etc --libexecdir=/usr/lib/dhcpcd
 make -j "$JOBS"
 make DESTDIR="$1" install
+
+for f in "$1/usr/lib/dhcpcd/dhcpcd-run-hooks"; do
+  if [ -f "$f" ]; then sed -i '1s|/bin/sh|/usr/bin/bash|' "$f"; fi
+done

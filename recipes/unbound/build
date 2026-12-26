@@ -5,3 +5,5 @@ mkdir -p "$1/usr/bin" "$1/usr/lib/sysusers.d"
 for f in "$1"/usr/sbin/*; do [ -f "$f" ] || continue; mv "$f" "$1/usr/bin/"; done
 rmdir "$1/usr/sbin" 2>/dev/null || true
 printf 'u unbound - "Unbound DNS resolver" /var/lib/unbound\n' > "$1/usr/lib/sysusers.d/unbound.conf"
+
+if [ -f "$1/usr/bin/unbound-control-setup" ]; then sed -i '1s|/bin/sh|/usr/bin/bash|' "$1/usr/bin/unbound-control-setup"; fi

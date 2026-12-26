@@ -1,0 +1,3 @@
+./configure $options --sysconfdir=/etc/bird
+make -j "$JOBS"
+make DESTDIR="$1" install
