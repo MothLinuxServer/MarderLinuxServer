@@ -4,3 +4,4 @@ libdotconf
 libsndfile
 libpulse
 espeak-ng
+libtool

@@ -1,0 +1,9 @@
+python
+python-pygobject
+python-pycairo
+python-dasbus
+python-babel
+python-setproctitle
+at-spi2-core
+gtk3
+speech-dispatcher

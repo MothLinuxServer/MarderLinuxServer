@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+python
+python-pygobject
+at-spi2-core
+gettext
