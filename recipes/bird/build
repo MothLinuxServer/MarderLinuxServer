@@ -1,3 +1,5 @@
 ./configure $options --sysconfdir=/etc/bird
 make -j "$JOBS"
 make DESTDIR="$1" install
+
+rmdir "$1/var/run" "$1/var" 2>/dev/null || true

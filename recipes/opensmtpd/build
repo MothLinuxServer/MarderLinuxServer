@@ -1,0 +1,5 @@
+./configure $options --with-privsep-user=smtpd --with-queue-user=smtpq
+make -j "$JOBS"
+make DESTDIR="$1" install
+mkdir -p "$1/usr/lib/sysusers.d"
+printf 'u smtpd - "SMTP daemon" /var/empty\nu smtpq - "SMTP queue" /var/empty\n' > "$1/usr/lib/sysusers.d/opensmtpd.conf"
