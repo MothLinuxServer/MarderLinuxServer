@@ -1,0 +1,7 @@
+status: failed
+version: 51.2-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libadwaita is not installed

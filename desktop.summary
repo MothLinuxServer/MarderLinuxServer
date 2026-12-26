@@ -1,9 +1,14 @@
-commit 1c1483a8fff43fdaeafcc01cba408521a66ab074
-ok 193, failed 43
+commit ed9422c298156c5ac9fe7524078a1a3a444ab6aa
+ok 193, failed 48
 
 failed exo 4.20.0-2 failed at: packages for building
 failed garcon 4.20.0-2 failed at: packages for building
 failed ghostscript 10.08.0-5 failed at: packages for building
+failed gnome-chess 50.1-1 failed at: packages for building
+failed gnome-mahjongg 51.2-1 failed at: packages for building
+failed gnome-mines 50.0-1 failed at: packages for building
+failed libadwaita 1.10.0-1 failed at: build
+failed libgee 0.20.8-1 failed at: build
 failed libgtop 2.41.5-3 failed at: packages for building
 failed libxfce4ui 4.20.1-2 failed at: packages for building
 failed mousepad 0.7.1-1 failed at: packages for building

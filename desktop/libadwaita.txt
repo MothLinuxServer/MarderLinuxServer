@@ -1,0 +1,124 @@
+status: failed
+version: 1.10.0-1
+failed at: build
+
+[87/201] Compiling C object src/libadwaita-1.so.0.p/adw-flap.c.o
+[88/201] Compiling C object src/libadwaita-1.so.0.p/adw-navigation-direction.c.o
+[89/201] Compiling C object src/libadwaita-1.so.0.p/adw-length-unit.c.o
+[90/201] Compiling C object src/libadwaita-1.so.0.p/adw-main.c.o
+[91/201] Compiling C object src/libadwaita-1.so.0.p/adw-multi-layout-view.c.o
+[92/201] Compiling C object src/libadwaita-1.so.0.p/adw-message-dialog.c.o
+[93/201] Compiling C object src/libadwaita-1.so.0.p/adw-navigation-split-view.c.o
+[94/201] Compiling C object src/libadwaita-1.so.0.p/adw-leaflet.c.o
+[95/201] Compiling C object src/libadwaita-1.so.0.p/adw-password-entry-row.c.o
+[96/201] Compiling C object src/libadwaita-1.so.0.p/adw-navigation-view.c.o
+[97/201] Compiling C object src/libadwaita-1.so.0.p/adw-preferences-dialog.c.o
+[98/201] Compiling C object src/libadwaita-1.so.0.p/adw-preferences-row.c.o
+[99/201] Compiling C object src/libadwaita-1.so.0.p/adw-preferences-group.c.o
+[100/201] Compiling C object src/libadwaita-1.so.0.p/adw-overlay-split-view.c.o
+[101/201] Compiling C object src/libadwaita-1.so.0.p/adw-preferences-page.c.o
+[102/201] Compiling C object src/libadwaita-1.so.0.p/adw-shortcuts-dialog.c.o
+[103/201] Compiling C object src/libadwaita-1.so.0.p/adw-shortcut-label.c.o
+[104/201] Compiling C object src/libadwaita-1.so.0.p/adw-shortcuts-item.c.o
+[105/201] Compiling C object src/libadwaita-1.so.0.p/adw-preferences-window.c.o
+[106/201] Compiling C object src/libadwaita-1.so.0.p/adw-shortcuts-section.c.o
+[107/201] Compiling C object src/libadwaita-1.so.0.p/adw-sidebar-item.c.o
+[108/201] Compiling C object src/libadwaita-1.so.0.p/adw-sidebar.c.o
+[109/201] Compiling C object src/libadwaita-1.so.0.p/adw-spin-row.c.o
+[110/201] Compiling C object src/libadwaita-1.so.0.p/adw-spring-params.c.o
+[111/201] Compiling C object src/libadwaita-1.so.0.p/adw-spinner.c.o
+[112/201] Compiling C object src/libadwaita-1.so.0.p/adw-sidebar-section.c.o
+[113/201] Compiling C object src/libadwaita-1.so.0.p/adw-spinner-paintable.c.o
+[114/201] Compiling C object src/libadwaita-1.so.0.p/adw-spring-animation.c.o
+[115/201] Compiling C object src/libadwaita-1.so.0.p/adw-split-button.c.o
+[116/201] Compiling C object src/libadwaita-1.so.0.p/adw-swipeable.c.o
+[117/201] Compiling C object src/libadwaita-1.so.0.p/adw-squeezer.c.o
+[118/201] Compiling C object src/libadwaita-1.so.0.p/adw-switch-row.c.o
+[119/201] Compiling C object src/libadwaita-1.so.0.p/adw-status-page.c.o
+[120/201] Compiling C object src/libadwaita-1.so.0.p/adw-style-manager.c.o
+[121/201] Compiling C object src/libadwaita-1.so.0.p/adw-swipe-tracker.c.o
+[122/201] Compiling C object src/libadwaita-1.so.0.p/adw-tab-button.c.o
+[123/201] Compiling C object src/libadwaita-1.so.0.p/adw-tab-bar.c.o
+[124/201] Compiling C object src/libadwaita-1.so.0.p/adw-toast.c.o
+[125/201] Compiling C object src/libadwaita-1.so.0.p/adw-toast-overlay.c.o
+[126/201] Compiling C object src/libadwaita-1.so.0.p/adw-timed-animation.c.o
+[127/201] Compiling C object src/libadwaita-1.so.0.p/adw-version.c.o
+[128/201] Compiling C object src/libadwaita-1.so.0.p/adw-tab-overview.c.o
+[129/201] Compiling C object src/libadwaita-1.so.0.p/adw-tab-view.c.o
+[130/201] Compiling C object src/libadwaita-1.so.0.p/adw-toggle-group.c.o
+[131/201] Compiling C object src/libadwaita-1.so.0.p/adw-view-switcher-bar.c.o
+[132/201] Compiling C object src/libadwaita-1.so.0.p/adw-toolbar-view.c.o
+[133/201] Compiling C object src/libadwaita-1.so.0.p/adw-view-switcher.c.o
+[134/201] Compiling C object src/libadwaita-1.so.0.p/adw-view-switcher-sidebar.c.o
+[135/201] Compiling C object src/libadwaita-1.so.0.p/adw-view-switcher-title.c.o
+[136/201] Compiling C object src/libadwaita-1.so.0.p/adw-window.c.o
+[137/201] Compiling C object src/libadwaita-1.so.0.p/adw-window-title.c.o
+[138/201] Compiling C object src/libadwaita-1.so.0.p/adw-view-stack.c.o
+[139/201] Compiling C object src/libadwaita-1.so.0.p/adw-bidi.c.o
+[140/201] Compiling C object src/libadwaita-1.so.0.p/adw-back-button.c.o
+[141/201] Compiling C object src/libadwaita-1.so.0.p/adw-color-utils.c.o
+[142/201] Compiling C object src/libadwaita-1.so.0.p/adw-wrap-box.c.o
+[143/201] Compiling C object src/libadwaita-1.so.0.p/adw-adaptive-preview.c.o
+[144/201] Compiling C object src/libadwaita-1.so.0.p/adw-fading-label.c.o
+[145/201] Compiling C object src/libadwaita-1.so.0.p/adw-dialog-host.c.o
+[146/201] Compiling C object src/libadwaita-1.so.0.p/adw-wrap-layout.c.o
+[147/201] Compiling C object src/libadwaita-1.so.0.p/adw-floating-sheet.c.o
+[148/201] Compiling C object src/libadwaita-1.so.0.p/adw-indicator-bin.c.o
+[149/201] Compiling C object src/libadwaita-1.so.0.p/adw-gtkbuilder-utils.c.o
+[150/201] Compiling C object src/libadwaita-1.so.0.p/adw-gizmo.c.o
+[151/201] Compiling C object src/libadwaita-1.so.0.p/adw-inspector-page.c.o
+[152/201] Compiling C object src/libadwaita-1.so.0.p/adw-link-row.c.o
+[153/201] Compiling C object src/libadwaita-1.so.0.p/adw-settings.c.o
+[154/201] Compiling C object src/libadwaita-1.so.0.p/adw-settings-impl.c.o
+[155/201] Compiling C object src/libadwaita-1.so.0.p/adw-sheet-controls.c.o
+[156/201] Compiling C object src/libadwaita-1.so.0.p/adw-settings-impl-gsettings.c.o
+[157/201] Compiling C object src/libadwaita-1.so.0.p/adw-settings-impl-legacy.c.o
+[158/201] Compiling C object src/libadwaita-1.so.0.p/adw-shadow-helper.c.o
+[159/201] Compiling C object src/libadwaita-1.so.0.p/adw-shortcut-row.c.o
+[160/201] Compiling C object src/libadwaita-1.so.0.p/adw-tab.c.o
+[161/201] Compiling C object src/libadwaita-1.so.0.p/adw-toast-widget.c.o
+[162/201] Compiling C object src/libadwaita-1.so.0.p/adw-tab-thumbnail.c.o
+[163/201] Building translation po/kab/LC_MESSAGES/libadwaita-kab.mo
+[164/201] Building translation po/kk/LC_MESSAGES/libadwaita-kk.mo
+[165/201] Building translation po/ko/LC_MESSAGES/libadwaita-ko.mo
+[166/201] Building translation po/kw/LC_MESSAGES/libadwaita-kw.mo
+[167/201] Building translation po/lt/LC_MESSAGES/libadwaita-lt.mo
+[168/201] Building translation po/lv/LC_MESSAGES/libadwaita-lv.mo
+[169/201] Building translation po/nb/LC_MESSAGES/libadwaita-nb.mo
+[170/201] Building translation po/ne/LC_MESSAGES/libadwaita-ne.mo
+[171/201] Building translation po/nl/LC_MESSAGES/libadwaita-nl.mo
+[172/201] Building translation po/nn/LC_MESSAGES/libadwaita-nn.mo
+[173/201] Building translation po/oc/LC_MESSAGES/libadwaita-oc.mo
+[174/201] Building translation po/pa/LC_MESSAGES/libadwaita-pa.mo
+[175/201] Building translation po/pl/LC_MESSAGES/libadwaita-pl.mo
+[176/201] Building translation po/pt/LC_MESSAGES/libadwaita-pt.mo
+[177/201] Building translation po/pt_BR/LC_MESSAGES/libadwaita-pt_BR.mo
+[178/201] Building translation po/ro/LC_MESSAGES/libadwaita-ro.mo
+[179/201] Building translation po/ru/LC_MESSAGES/libadwaita-ru.mo
+[180/201] Building translation po/sk/LC_MESSAGES/libadwaita-sk.mo
+[181/201] Building translation po/sl/LC_MESSAGES/libadwaita-sl.mo
+[182/201] Building translation po/sr/LC_MESSAGES/libadwaita-sr.mo
+[183/201] Building translation po/sr@latin/LC_MESSAGES/libadwaita-sr@latin.mo
+[184/201] Building translation po/sv/LC_MESSAGES/libadwaita-sv.mo
+[185/201] Building translation po/th/LC_MESSAGES/libadwaita-th.mo
+[186/201] Building translation po/tr/LC_MESSAGES/libadwaita-tr.mo
+[187/201] Building translation po/ug/LC_MESSAGES/libadwaita-ug.mo
+[188/201] Building translation po/uk/LC_MESSAGES/libadwaita-uk.mo
+[189/201] Building translation po/uz/LC_MESSAGES/libadwaita-uz.mo
+[190/201] Building translation po/vi/LC_MESSAGES/libadwaita-vi.mo
+[191/201] Building translation po/zh_CN/LC_MESSAGES/libadwaita-zh_CN.mo
+[192/201] Building translation po/zh_TW/LC_MESSAGES/libadwaita-zh_TW.mo
+[193/201] Compiling C object src/libadwaita-1.so.0.p/adw-widget-utils.c.o
+[194/201] Compiling C object src/libadwaita-1.so.0.p/adw-view-switcher-button.c.o
+[195/201] Compiling C object src/libadwaita-1.so.0.p/adw-tab-box.c.o
+[196/201] Compiling C object src/libadwaita-1.so.0.p/adw-settings-impl-portal.c.o
+[197/201] Compiling C object src/libadwaita-1.so.0.p/adw-tab-grid.c.o
+[198/201] Linking target src/libadwaita-1.so.0
+[199/201] Generating src/Adw-1.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] src/Adw-1.gir 
+env PKG_CONFIG_PATH=/build/work/libadwaita/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=Adw --nsversion=1 --warn-all --output src/Adw-1.gir --c-include=adwaita.h --quiet -DADWAITA_COMPILATION --doc-format=gi-docgen -I/build/work/libadwaita/build/src -I/build/work/libadwaita/build/build/src -I/build/work
+Couldn't find include 'Gio-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+ninja: build stopped: subcommand failed.
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/libadwaita/build/build
+emperor-build: libadwaita: build failed
