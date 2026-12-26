@@ -1,4 +1,3 @@
 status: ok
-version: 2.3.5-1
-package: miniupnpc-2.3.5-1-x86_64.emperor.tar.zst, 44793 bytes, 18 files
-program: /usr/bin/external-ip.sh --version gives 126: chroot: failed to run command '/usr/bin/external-ip.sh': Permission denied (os error 13)
+version: 2.3.5-2
+package: miniupnpc-2.3.5-2-x86_64.emperor.tar.zst, 44598 bytes, 17 files

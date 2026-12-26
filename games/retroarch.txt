@@ -1,4 +1,4 @@
 status: ok
-version: 1.22.2-3
-package: retroarch-1.22.2-3-x86_64.emperor.tar.zst, 5813224 bytes, 10 files
+version: 1.22.2-4
+package: retroarch-1.22.2-4-x86_64.emperor.tar.zst, 5819529 bytes, 10 files
 program: /usr/bin/retroarch --version gives 0: RetroArch - Frontend for libretro

@@ -1,6 +1,6 @@
 status: ok
-version: 1.8.2-3
-package: gamemode-1.8.2-3-x86_64.emperor.tar.zst, 87927 bytes, 23 files
+version: 1.8.2-4
+package: gamemode-1.8.2-4-x86_64.emperor.tar.zst, 87936 bytes, 23 files
 program: /usr/bin/gamemoded --version gives 0: gamemode version: v1.8.2
 program: /usr/bin/gamemodelist --version gives 1: $USER variable not defined.
-program: /usr/bin/gamemoderun --version gives 127: /usr/bin/gamemoderun: line 9: exec: env: not found
+program: /usr/bin/gamemoderun --version gives 127: env: '--version': No such file or directory
