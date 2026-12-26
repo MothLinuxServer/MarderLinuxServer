@@ -1,0 +1,3 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release -Ddefault_library=shared -Dgl_provider=gl
+meson compile -C build
+DESTDIR="$1" meson install -C build

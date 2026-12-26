@@ -1,0 +1,6 @@
+tar -xf "$SOURCES/Vulkan-Headers-1.4.372.tar.gz"
+cmake -S Vulkan-Headers-1.4.372 -B vkheaders -DCMAKE_INSTALL_PREFIX="$PWD/vkprefix" -DVULKAN_HEADERS_ENABLE_MODULE=OFF
+cmake --install vkheaders
+cmake -S . -B build -DCMAKE_PREFIX_PATH="$PWD/vkprefix" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DBUILD_TESTS=OFF
+cmake --build build
+DESTDIR="$1" cmake --install build

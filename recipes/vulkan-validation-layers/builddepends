@@ -1,0 +1,12 @@
+cmake
+python
+vulkan-headers
+vulkan-loader
+spirv-headers
+spirv-tools
+glslang
+vulkan-utility-libraries
+libx11
+libxcb
+wayland
+libxrandr

@@ -1,0 +1,3 @@
+meson setup build --prefix=/usr --buildtype=release -Degl=enabled -Dgles1=disabled -Dlibdrm=enabled -Dvulkan=enabled -Dwayland=disabled -Dx11=enabled
+meson compile -C build
+DESTDIR="$1" meson install -C build

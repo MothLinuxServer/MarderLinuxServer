@@ -1,0 +1,12 @@
+meson
+pkgconf
+libglvnd
+libdrm
+vulkan-headers
+vulkan-loader
+wayland
+wayland-protocols
+libx11
+libxcb
+libxkbcommon
+glu

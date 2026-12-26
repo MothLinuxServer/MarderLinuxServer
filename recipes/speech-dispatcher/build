@@ -1,0 +1,6 @@
+./configure $options --with-ibmtts=no --with-kali=no --with-baratinoo=no --with-voxin=no --without-flite --with-systemdsystemunitdir=/usr/lib/systemd/system --with-systemduserunitdir=/usr/lib/systemd/user
+make
+make DESTDIR="$1" install
+mkdir -p "$1/usr/lib/systemd/system-preset" "$1/usr/lib/systemd/user-preset"
+echo 'disable speech-dispatcher.service' > "$1/usr/lib/systemd/system-preset/80-speech-dispatcher.preset"
+echo 'disable speech-dispatcher.service' > "$1/usr/lib/systemd/user-preset/80-speech-dispatcher.preset"

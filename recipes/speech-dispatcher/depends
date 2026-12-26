@@ -1,0 +1,9 @@
+glibc
+gcc-libs
+glib
+libdotconf
+libsndfile
+libpulse
+espeak-ng
+python
+libtool

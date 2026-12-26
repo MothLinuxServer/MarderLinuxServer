@@ -1,0 +1,10 @@
+autoconf
+automake
+libtool
+pkgconf
+glib
+libxml2
+libevdev
+upower
+linux-headers
+autoconf-archive

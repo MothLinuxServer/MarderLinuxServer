@@ -1,0 +1,9 @@
+mkdir -p compat
+ln -s /usr/lib/libncursesw.so compat/libtinfo.so
+export LDFLAGS="-L$PWD/compat $LDFLAGS"
+./configure $options --with-tables-directory=/usr/share/brltty --disable-gpm
+make
+make INSTALL_ROOT="$1" install
+install -D -m 644 Documents/brltty.conf "$1/etc/brltty.conf"
+mkdir -p "$1/usr/lib/systemd/system-preset"
+echo 'disable brltty.service' > "$1/usr/lib/systemd/system-preset/80-brltty.preset"
