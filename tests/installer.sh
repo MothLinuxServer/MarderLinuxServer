@@ -358,6 +358,17 @@ refused "a wrong confirmation" "Nothing was changed" confirm=/dev/null
 refused "a missing confirmation" "Nothing was changed" confirm=
 refused "a missing disk" "answer for disk" disk= confirm=
 refused "a short password" "at least 8 characters" password=1234567
+refused "a password that is too long" "longer than 512 characters" "password=$(printf %0513d 0)"
+# A device below a driver that is a module, and one below a driver of the kernel
+eval "$(sed -n '/^built_in() {/,/^}/p' "$top/installer/marder-install")"
+if [ -s /proc/modules ]; then
+	read -r module _ < /proc/modules
+	mkdir -p "$dir/device/reader/card" "$dir/module/$module" "$dir/module/not_a_module" "$dir/device/reader/driver"
+	ln -s "$dir/module/$module" "$dir/device/reader/driver/module"
+	no "a driver that is a module is found" built_in "$dir/device/reader/card"
+	ln -sfn "$dir/module/not_a_module" "$dir/device/reader/driver/module"
+	ok "a driver of the kernel is good" built_in "$dir/device/reader/card"
+fi
 refused "a bad host name" "answer for hostname" hostname=Bad_Name
 refused "a host name with a hyphen at the end" "answer for hostname" hostname=marder-
 refused "the user name root" "answer for user" user=root
