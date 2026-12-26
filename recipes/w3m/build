@@ -1,3 +1,4 @@
-./configure --prefix=/usr --with-ssl --disable-image --with-gc
+./configure --prefix=/usr --with-ssl --disable-image --with-gc --disable-nls
+find . -name Makefile -exec sed -i 's|@mkdir_p@|mkdir -p|g' {} +
 make -j "$JOBS"
 make DESTDIR="$1" install

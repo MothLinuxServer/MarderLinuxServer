@@ -1,0 +1,12 @@
+python3 - "$1" <<'PY'
+import pathlib,shutil,sys,sysconfig
+site=pathlib.Path(sys.argv[1]+sysconfig.get_path("purelib"));site.mkdir(parents=True,exist_ok=True)
+shutil.copytree("ranger",site/"ranger")
+PY
+mkdir -p "$1/usr/bin"
+cat > "$1/usr/bin/ranger" <<'EOF'
+#!/usr/bin/python3
+from ranger.core.main import main
+raise SystemExit(main())
+EOF
+chmod 755 "$1/usr/bin/ranger"
