@@ -1,124 +1,124 @@
 status: failed
-version: 5.12.0-1
+version: 5.12.0-2
 failed at: build
 
-    openldap  . . . . . . no
-    openvpn . . . . . . . no
-    oracle  . . . . . . . no
-    ovs_events  . . . . . no
-    ovs_stats . . . . . . no
-    pcie_errors . . . . . no
-    perl  . . . . . . . . no (needs libperl)
-    pf  . . . . . . . . . no
-    pinba . . . . . . . . no
-    ping  . . . . . . . . no
-    postgresql  . . . . . no
-    powerdns  . . . . . . no
-    processes . . . . . . no
-    procevent . . . . . . no
-    protocols . . . . . . no
-    python  . . . . . . . no
-    redfish . . . . . . . no
-    redis . . . . . . . . no
-    routeros  . . . . . . no
-    rrdcached . . . . . . no
-    rrdtool . . . . . . . no
-    sensors . . . . . . . no
-    serial  . . . . . . . no
-    sigrok  . . . . . . . no
-    slurm . . . . . . . . no
-    smart . . . . . . . . no
-    snmp  . . . . . . . . no
-    snmp_agent  . . . . . no
-    statsd  . . . . . . . no
-    swap  . . . . . . . . no
-    synproxy  . . . . . . no
-    sysevent. . . . . . . no
-    syslog  . . . . . . . no
-    table . . . . . . . . no
-    tail_csv  . . . . . . no
-    tail  . . . . . . . . no
-    tape  . . . . . . . . no
-    target_notification . no
-    target_replace  . . . no
-    target_scale  . . . . no
-    target_set  . . . . . no
-    target_v5upgrade  . . no
-    tcpconns  . . . . . . no
-    teamspeak2  . . . . . no
-    ted . . . . . . . . . no
-    thermal . . . . . . . no
-    threshold . . . . . . no
-    tokyotyrant . . . . . no
-    turbostat . . . . . . no
-    ubi . . . . . . . . . no
-    unixsock  . . . . . . yes
-    uptime  . . . . . . . yes
-    users . . . . . . . . no
-    uuid  . . . . . . . . no
-    varnish . . . . . . . no
-    virt  . . . . . . . . no
-    vmem  . . . . . . . . no
-    vserver . . . . . . . no
-    wireless  . . . . . . no
-    write_graphite  . . . no
-    write_http  . . . . . no
-    write_influxdb_udp. . no
-    write_kafka . . . . . no
-    write_log . . . . . . no
-    write_mongodb . . . . no
-    write_prometheus. . . no
-    write_redis . . . . . no
-    write_riemann . . . . no
-    write_sensu . . . . . no
-    write_stackdriver . . no
-    write_syslog . .  . . no
-    write_tsdb  . . . . . no
-    xencpu  . . . . . . . no
-    xmms  . . . . . . . . no
-    zfs_arc . . . . . . . no
-    zone  . . . . . . . . no
-    zookeeper . . . . . . no
-
-make  all-am
-make[1]: Entering directory '/build/work/collectd/build'
-  CC       src/collectdctl-collectdctl.o
-  CC       src/daemon/utils_llist.lo
-  CC       src/collectdmon.o
-  CC       src/utils/metadata/meta_data.lo
-  CC       src/cpu_la-cpu.lo
-  CC       src/load_la-load.lo
-  CC       src/logfile.lo
-  CC       src/memory_la-memory.lo
-  CC       src/unixsock.lo
-  CC       src/uptime_la-uptime.lo
-echo timestamp > classnoinst.stamp
-if test ! -d buildperl; then \
-  mkdir -p buildperl/Collectd/Plugins; \
-  cp ./bindings/perl/lib/Collectd.pm buildperl/; \
-  cp ./bindings/perl/Makefile.PL buildperl/; \
-  cp ./bindings/perl/lib/Collectd/Unixsock.pm buildperl/Collectd/; \
-  cp ./bindings/perl/lib/Collectd/Plugins/OpenVZ.pm buildperl/Collectd/Plugins/; \
-fi
-touch .perl-directory-stamp
-  CC       src/collectd_nagios-collectd-nagios.o
-  CC       src/libcollectdclient/libcollectdclient_la-client.lo
-  CC       src/libcollectdclient/libcollectdclient_la-network.lo
-  CC       src/libcollectdclient/libcollectdclient_la-network_buffer.lo
-  CC       src/libcollectdclient/libcollectdclient_la-network_parse.lo
-In function 'lcc_receive',
-    inlined from 'lcc_sendreceive' at src/libcollectdclient/client.c:375:12:
-src/libcollectdclient/client.c:312:3: error: 'strncpy' specified bound 1024 equals destination size [-Werror=stringop-truncation]
-  312 |   strncpy(res.message, ptr, sizeof(res.message));
-      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-  CC       src/libcollectdclient/libcollectdclient_la-server.lo
-  CC       src/collectd_tg-collectd-tg.o
-  CC       src/utils/heap/heap.lo
-  CC       src/daemon/collectd-collectd.o
-  CC       src/daemon/collectd-configfile.o
-cc1: all warnings being treated as errors
-make[1]: *** [Makefile:8026: src/libcollectdclient/libcollectdclient_la-client.lo] Error 1
-make[1]: *** Waiting for unfinished jobs....
+  CC       src/utils/format_graphite/format_graphite.lo
+  CC       src/utils/format_json/libformat_json_la-format_json.lo
+  CC       src/utils/ignorelist/ignorelist.lo
+  CC       src/utils/latency/latency.lo
+  CC       src/utils/latency/latency_config.lo
+  CC       src/utils/lookup/vl_lookup.lo
+  CC       src/utils/mount/mount.lo
+  CCLD     cpu.la
+  CCLD     load.la
+  CCLD     logfile.la
+  CCLD     memory.la
+  CCLD     uptime.la
+cd buildperl && /usr/bin/perl Makefile.PL PREFIX=/usr
+  CCLD     libcollectdclient.la
+Warning: prerequisite YAML::Any 0 not found.
+  CCLD     libheap.la
+  CCLD     libavltree.la
+Generating a Unix-style Makefile
+Writing Makefile for Collectd
+Writing MYMETA.yml and MYMETA.json
+  CCLD     libcommon.la
+  CCLD     liboconfig.la
+  CCLD     libformat_graphite.la
+  CCLD     libformat_json.la
+  CCLD     libignorelist.la
+  CCLD     liblatency.la
+  CCLD     liblookup.la
+  CCLD     libmount.la
+cd buildperl && make
+make[2]: Entering directory '/build/work/collectd/build/buildperl'
+  CCLD     collectd-nagios
+  CCLD     collectd-tg
+  CCLD     collectdctl
+  CCLD     collectd
+  CCLD     libcmds.la
+cp Collectd/Plugins/OpenVZ.pm blib/lib/Collectd/Plugins/OpenVZ.pm
+cp Collectd.pm blib/lib/Collectd.pm
+cp Collectd/Unixsock.pm blib/lib/Collectd/Unixsock.pm
+Manifying 1 pod document
+make[2]: Leaving directory '/build/work/collectd/build/buildperl'
+  CCLD     unixsock.la
 make[1]: Leaving directory '/build/work/collectd/build'
-make: *** [Makefile:5452: all] Error 2
-emperor-build: collectd: build failed
+make  install-am
+make[1]: Entering directory '/build/work/collectd/build'
+cd buildperl && make
+make[2]: Entering directory '/build/work/collectd/build/buildperl'
+Manifying 1 pod document
+make[2]: Leaving directory '/build/work/collectd/build/buildperl'
+make[2]: Entering directory '/build/work/collectd/build'
+[ ! -f buildperl/Makefile ] || ( cd buildperl && make install )
+make[3]: Entering directory '/build/work/collectd/build/buildperl'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/share/man/man5'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 src/collectd.1 src/collectdctl.1 src/collectdmon.1 src/collectd-nagios.1 src/collectd-tg.1 '/build/work/collectd/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 src/collectd.conf.5 src/collectd-email.5 src/collectd-exec.5 src/collectd-java.5 src/collectd-lua.5 src/collectd-perl.5 src/collectd-python.5 src/collectd-snmp.5 src/collectd-threshold.5 src/collectd-unixsock.5 src/types.db.5 '/build/work/collectd/stage/usr/share/man/man5'
+ /usr/bin/install -c -m 644 src/libcollectdclient/libcollectdclient.pc '/build/work/collectd/stage/usr/lib/pkgconfig'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/include/collectd'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/lib'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libcollectdclient.la '/build/work/collectd/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/lib/collectd'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   cpu.la load.la logfile.la memory.la unixsock.la uptime.la '/build/work/collectd/stage/usr/lib/collectd'
+ /usr/bin/install -c -m 644 src/libcollectdclient/collectd/client.h src/libcollectdclient/collectd/lcc_features.h src/libcollectdclient/collectd/network_buffer.h src/libcollectdclient/collectd/network.h src/libcollectdclient/collectd/network_parse.h src/libcollectdclient/collectd/server.h src/libcollectdclient/collectd/types.h '/build/work/collectd/stage/usr/include/collectd'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/sbin'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c collectd collectdmon '/build/work/collectd/stage/usr/sbin'
+libtool: install: /usr/bin/install -c .libs/libcollectdclient.so.1.1.0 /build/work/collectd/stage/usr/lib/libcollectdclient.so.1.1.0
+libtool: install: (cd /build/work/collectd/stage/usr/lib && { ln -s -f libcollectdclient.so.1.1.0 libcollectdclient.so.1 || { rm -f libcollectdclient.so.1 && ln -s libcollectdclient.so.1.1.0 libcollectdclient.so.1; }; })
+libtool: install: (cd /build/work/collectd/stage/usr/lib && { ln -s -f libcollectdclient.so.1.1.0 libcollectdclient.so || { rm -f libcollectdclient.so && ln -s libcollectdclient.so.1.1.0 libcollectdclient.so; }; })
+libtool: install: /usr/bin/install -c .libs/libcollectdclient.lai /build/work/collectd/stage/usr/lib/libcollectdclient.la
+libtool: install: /usr/bin/install -c .libs/cpu.so /build/work/collectd/stage/usr/lib/collectd/cpu.so
+libtool: install: /usr/bin/install -c .libs/cpu.lai /build/work/collectd/stage/usr/lib/collectd/cpu.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+libtool: install: /usr/bin/install -c .libs/load.so /build/work/collectd/stage/usr/lib/collectd/load.so
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/bin'
+libtool: install: /usr/bin/install -c .libs/load.lai /build/work/collectd/stage/usr/lib/collectd/load.la
+libtool: install: /usr/bin/install -c collectd /build/work/collectd/stage/usr/sbin/collectd
+libtool: install: /usr/bin/install -c .libs/logfile.so /build/work/collectd/stage/usr/lib/collectd/logfile.so
+libtool: install: /usr/bin/install -c .libs/logfile.lai /build/work/collectd/stage/usr/lib/collectd/logfile.la
+libtool: install: /usr/bin/install -c collectdmon /build/work/collectd/stage/usr/sbin/collectdmon
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c collectd-nagios collectd-tg collectdctl '/build/work/collectd/stage/usr/bin'
+libtool: install: /usr/bin/install -c .libs/memory.so /build/work/collectd/stage/usr/lib/collectd/memory.so
+libtool: install: /usr/bin/install -c .libs/memory.lai /build/work/collectd/stage/usr/lib/collectd/memory.la
+libtool: install: /usr/bin/install -c .libs/unixsock.so /build/work/collectd/stage/usr/lib/collectd/unixsock.so
+libtool: install: /usr/bin/install -c .libs/unixsock.lai /build/work/collectd/stage/usr/lib/collectd/unixsock.la
+libtool: install: /usr/bin/install -c .libs/uptime.so /build/work/collectd/stage/usr/lib/collectd/uptime.so
+libtool: install: /usr/bin/install -c .libs/uptime.lai /build/work/collectd/stage/usr/lib/collectd/uptime.la
+Manifying 1 pod document
+libtool: warning: remember to run 'libtool --finish /usr/lib/collectd'
+Appending installation info to /build/work/collectd/stage/usr/lib/perl5/core_perl/perllocal.pod
+libtool: warning: 'libcollectdclient.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/collectd-nagios /build/work/collectd/stage/usr/bin/collectd-nagios
+libtool: warning: 'libcollectdclient.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/collectd-tg /build/work/collectd/stage/usr/bin/collectd-tg
+libtool: warning: 'libcollectdclient.la' has not been installed in '/usr/lib'
+Installing /build/work/collectd/stage/usr/lib/perl5/site_perl/Collectd.pm
+Installing /build/work/collectd/stage/usr/lib/perl5/site_perl/Collectd/Unixsock.pm
+Installing /build/work/collectd/stage/usr/lib/perl5/site_perl/Collectd/Plugins/OpenVZ.pm
+Installing /build/work/collectd/stage/usr/share/man/man3/Collectd::Unixsock.3
+libtool: install: /usr/bin/install -c .libs/collectdctl /build/work/collectd/stage/usr/bin/collectdctl
+make[3]: Leaving directory '/build/work/collectd/build/buildperl'
+make  install-exec-hook
+make[3]: Entering directory '/build/work/collectd/build'
+/bin/sh /build/work/collectd/build/build-aux/install-sh -d /build/work/collectd/stage/var/run
+/bin/sh /build/work/collectd/build/build-aux/install-sh -d /build/work/collectd/stage/var/lib/collectd
+/bin/sh /build/work/collectd/build/build-aux/install-sh -d /build/work/collectd/stage/var/log
+/bin/sh /build/work/collectd/build/build-aux/install-sh -d /build/work/collectd/stage/etc
+if test -e /build/work/collectd/stage/etc/collectd.conf; \
+then \
+	/usr/bin/install -c -m 0640 ./src/collectd.conf /build/work/collectd/stage/etc/collectd.conf.pkg-orig; \
+else \
+	/usr/bin/install -c -m 0640 ./src/collectd.conf /build/work/collectd/stage/etc/collectd.conf; \
+fi; \
+/bin/sh /build/work/collectd/build/build-aux/install-sh -d /build/work/collectd/stage/usr/share/collectd
+/usr/bin/install -c -m 0644 ./src/types.db /build/work/collectd/stage/usr/share/collectd/types.db;
+/usr/bin/install -c -m 0644 ./src/postgresql_default.conf \
+	/build/work/collectd/stage/usr/share/collectd/postgresql_default.conf;
+make[3]: Leaving directory '/build/work/collectd/build'
+make[2]: Leaving directory '/build/work/collectd/build'
+make[1]: Leaving directory '/build/work/collectd/build'
+emperor-build: collectd: files in /usr/sbin are not allowed

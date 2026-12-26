@@ -1,0 +1,3 @@
+status: ok
+version: 2.0.1-1
+package: libnsl-2.0.1-1-x86_64.emperor.tar.zst, 31934 bytes, 10 files
