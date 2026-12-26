@@ -1,0 +1,5 @@
+status: ok
+version: 7.3.11-1
+package: cpupower-7.3.11-1-x86_64.emperor.tar.zst, 41526 bytes, 12 files
+package: libcpupower-7.3.11-1-x86_64.emperor.tar.zst, 14348 bytes, 5 files
+program: /usr/bin/cpupower --version gives 0: cpupower 7.3.11

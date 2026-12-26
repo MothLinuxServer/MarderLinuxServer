@@ -1,0 +1,124 @@
+status: failed
+version: 2.6.2-1
+failed at: build
+
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at src/columns/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at doc/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Configuring man pages
+CMake Warning (deprecated) at scripts/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    CMAKE_INSTALL_LIBDIR
+
+
+-- Build files have been written to: /build/work/taskwarrior/build/build
+[  0%] Building CXX object src/CMakeFiles/task.dir/CLI2.cpp.o
+[  0%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Color.cpp.o
+[  1%] Building CXX object src/columns/CMakeFiles/columns.dir/Column.cpp.o
+[  1%] Building CXX object src/commands/CMakeFiles/commands.dir/Command.cpp.o
+In file included from /build/work/taskwarrior/build/src/Task.h:35,
+                 from /build/work/taskwarrior/build/src/columns/Column.h:33,
+                 from /build/work/taskwarrior/build/src/columns/Column.cpp:28:
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
+  149 |       virtual void eventValueUint (uint64_t) {}
+      |                                    ^~~~~~~~
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
+   33 | #include <Pig.h>
+  +++ |+#include <cstdint>
+   34 | 
+In file included from /build/work/taskwarrior/build/src/Task.h:35,
+                 from /build/work/taskwarrior/build/src/commands/Command.h:33,
+                 from /build/work/taskwarrior/build/src/commands/Command.cpp:34:
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
+  149 |       virtual void eventValueUint (uint64_t) {}
+      |                                    ^~~~~~~~
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
+   33 | #include <Pig.h>
+  +++ |+#include <cstdint>
+   34 | 
+In file included from /build/work/taskwarrior/build/src/Task.h:35,
+                 from /build/work/taskwarrior/build/src/commands/Command.h:33,
+                 from /build/work/taskwarrior/build/src/Context.h:30,
+                 from /build/work/taskwarrior/build/src/CLI2.cpp:32:
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
+  149 |       virtual void eventValueUint (uint64_t) {}
+      |                                    ^~~~~~~~
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
+   33 | #include <Pig.h>
+  +++ |+#include <cstdint>
+   34 | 
+make[2]: *** [src/columns/CMakeFiles/columns.dir/build.make:79: src/columns/CMakeFiles/columns.dir/Column.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:477: src/columns/CMakeFiles/columns.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+[  2%] Building CXX object src/commands/CMakeFiles/commands.dir/CmdAdd.cpp.o
+make[2]: *** [src/commands/CMakeFiles/commands.dir/build.make:79: src/commands/CMakeFiles/commands.dir/Command.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+[  3%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Configuration.cpp.o
+make[2]: *** [src/CMakeFiles/task.dir/build.make:79: src/CMakeFiles/task.dir/CLI2.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:276: src/CMakeFiles/task.dir/all] Error 2
+[  4%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Datetime.cpp.o
+In file included from /build/work/taskwarrior/build/src/Task.h:35,
+                 from /build/work/taskwarrior/build/src/commands/Command.h:33,
+                 from /build/work/taskwarrior/build/src/commands/CmdAdd.h:31,
+                 from /build/work/taskwarrior/build/src/commands/CmdAdd.cpp:28:
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
+  149 |       virtual void eventValueUint (uint64_t) {}
+      |                                    ^~~~~~~~
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
+   33 | #include <Pig.h>
+  +++ |+#include <cstdint>
+   34 | 
+[  5%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Duration.cpp.o
+make[2]: *** [src/commands/CMakeFiles/commands.dir/build.make:93: src/commands/CMakeFiles/commands.dir/CmdAdd.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:445: src/commands/CMakeFiles/commands.dir/all] Error 2
+[  6%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/FS.cpp.o
+[  6%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/JSON.cpp.o
+[  7%] Building CXX object src/CMakeFiles/libshared.dir/libshared/src/Msg.cpp.o
+In file included from /build/work/taskwarrior/build/src/libshared/src/JSON.cpp:28:
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:149:36: error: 'uint64_t' has not been declared
+  149 |       virtual void eventValueUint (uint64_t) {}
+      |                                    ^~~~~~~~
+/build/work/taskwarrior/build/src/libshared/src/JSON.h:34:1: note: 'uint64_t' is defined in header '<cstdint>'; this is probably fixable by adding '#include <cstdint>'
+   33 | #include <Pig.h>
+  +++ |+#include <cstdint>
+   34 | 
+make[2]: *** [src/CMakeFiles/libshared.dir/build.make:149: src/CMakeFiles/libshared.dir/libshared/src/JSON.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[1]: *** [CMakeFiles/Makefile2:308: src/CMakeFiles/libshared.dir/all] Error 2
+make: *** [Makefile:156: all] Error 2
+emperor-build: taskwarrior: build failed

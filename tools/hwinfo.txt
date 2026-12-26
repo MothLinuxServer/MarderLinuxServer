@@ -1,55 +1,124 @@
 status: failed
-version: 26.0-2
+version: 26.0-3
 failed at: build
 
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-no git repo
-cat: VERSION: No such file or directory
-cat: /build/work/hwinfo/build/VERSION: No such file or directory
-cut: /build/work/hwinfo/build/VERSION: No such file or directory
-cut: /build/work/hwinfo/build/VERSION: No such file or directory
-no git repo
-cat: VERSION: No such file or directory
-cat: /build/work/hwinfo/build/VERSION: No such file or directory
-cut: /build/work/hwinfo/build/VERSION: No such file or directory
-cut: /build/work/hwinfo/build/VERSION: No such file or directory
-make SHARED_FLAGS= LIBS="-lhd -luuid -lx86emu"
-make[1]: Entering directory '/build/work/hwinfo/build'
-no git repo
-cat: VERSION: No such file or directory
-cat: /build/work/hwinfo/build/VERSION: No such file or directory
-cut: /build/work/hwinfo/build/VERSION: No such file or directory
-cut: /build/work/hwinfo/build/VERSION: No such file or directory
-make[2]: Entering directory '/build/work/hwinfo/build/src'
-cat: ../VERSION: No such file or directory
-cut: ../VERSION: No such file or directory
-cut: ../VERSION: No such file or directory
-make[3]: Entering directory '/build/work/hwinfo/build/src/hd'
-cat: ../../VERSION: No such file or directory
-cut: ../../VERSION: No such file or directory
-cut: ../../VERSION: No such file or directory
-cat: ../../VERSION: No such file or directory
-cut: ../../VERSION: No such file or directory
-cut: ../../VERSION: No such file or directory
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc bios.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc block.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc braille.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc cpu.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc drm.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc dvd.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc edd.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc fb.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc floppy.c
-cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc hal.c
-make[3]: *** No rule to make target '../../VERSION', needed by 'version.h'.  Stop.
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc klog.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc manual.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc mdt.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc memory.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc misc.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc modem.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc monitor.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc mouse.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc net.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc parallel.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc pci.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc pcmcia.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc pppoe.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc prom.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc s390.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc sbus.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc serial.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc smbios.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc sys.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc usb.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc wlan.c
+ar r ../../src/libhd.a bios.o block.o braille.o cpu.o drm.o dvd.o edd.o fb.o floppy.o hal.o hd.o hddb.o hdp.o input.o int.o isa.o isapnp.o isdn.o kbd.o klog.o manual.o mdt.o memory.o misc.o modem.o monitor.o mouse.o net.o parallel.o pci.o pcmcia.o pppoe.o prom.o s390.o sbus.o serial.o smbios.o sys.o usb.o wlan.o
+ar: creating ../../src/libhd.a
 make[3]: Leaving directory '/build/work/hwinfo/build/src/hd'
-make[2]: *** [../Makefile.common:52: subdirs] Error 2
+make[3]: Entering directory '/build/work/hwinfo/build/src/isdn'
+make[4]: Entering directory '/build/work/hwinfo/build/src/isdn/cdb'
+lex isdn_cdb.lex
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../../src/hd  -Lsrc mk_isdnhwdb.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../../src/hd  -Lsrc cdb_read.c
+cc -Lsrc  mk_isdnhwdb.o cdb_read.o   -o mk_isdnhwdb
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../../src/hd  -Lsrc isdn_cdb.c
+cc -Lsrc  isdn_cdb.o cdb_read.o   -o isdn_cdb
+if [ -f ISDN.x86_64.txt ]; then \
+	ln -s ISDN.x86_64.txt ISDN.CDB.txt; \
+else \
+	ln -s ISDN.ppc.txt ISDN.CDB.txt; \
+fi
+rm -f isdn_cdb.h
+./isdn_cdb ISDN.CDB.txt isdn_cdb.h
+description(enter:now): under development
+del_vario: 20 FRITZ!X seriell
+new_entry:not_supported FRITZ!X seriell
+info(FRITZ!Card PCMCIA): This card has multiple drivers, some functions are only available on the binonly driver
+description(FRITZ!Card PCMCIA): OpenSource without Fax G3
+del_vario: 42 Teledat USB 2a/b
+new_entry:not_supported Teledat USB 2a/b
+del_vario: 58 Microlink ISDN USB
+new_entry:not_supported Microlink ISDN USB
+info(FRITZ!Card USB v2.0): This card is supported with binonly drivers from the manufacturer
+description(FRITZ!Card USB v2.0): binary only CAPI with FAX G3
+info(FRITZ!Card DSL v2.0): card is supported with binary only drivers from the manufacturer
+description(FRITZ!Card DSL v2.0): binary only CAPI with FAX G3 and DSL
+info(FRITZ!Card DSL SL USB): DSL only card with binonly drivers from the manufacturer
+description(FRITZ!Card DSL SL USB): binary only CAPI
+info(FRITZ!Card DSL SL): DSL only card with binonly driver from the manufacturer
+description(FRITZ!Card DSL SL): DSL only card with CAPI2.0
+used cards(104/300)
+used varios(108/1200)
+used vendors(31/300)
+used name_str(5465/76800)
+rm -f  ISDN.CDB.hwdb
+./mk_isdnhwdb ISDN.CDB.txt ISDN.CDB.hwdb
+description(enter:now): under development
+del_vario: 20 FRITZ!X seriell
+new_entry:not_supported FRITZ!X seriell
+info(FRITZ!Card PCMCIA): This card has multiple drivers, some functions are only available on the binonly driver
+description(FRITZ!Card PCMCIA): OpenSource without Fax G3
+del_vario: 42 Teledat USB 2a/b
+new_entry:not_supported Teledat USB 2a/b
+del_vario: 58 Microlink ISDN USB
+new_entry:not_supported Microlink ISDN USB
+info(FRITZ!Card USB v2.0): This card is supported with binonly drivers from the manufacturer
+description(FRITZ!Card USB v2.0): binary only CAPI with FAX G3
+info(FRITZ!Card DSL v2.0): card is supported with binary only drivers from the manufacturer
+description(FRITZ!Card DSL v2.0): binary only CAPI with FAX G3 and DSL
+info(FRITZ!Card DSL SL USB): DSL only card with binonly drivers from the manufacturer
+description(FRITZ!Card DSL SL USB): binary only CAPI
+info(FRITZ!Card DSL SL): DSL only card with binonly driver from the manufacturer
+description(FRITZ!Card DSL SL): DSL only card with CAPI2.0
+used cards(104/300)
+used varios(108/1200)
+used vendors(31/300)
+used name_str(5465/76800)
+make[4]: Leaving directory '/build/work/hwinfo/build/src/isdn/cdb'
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc cdbisdn.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc isa_probe.c
+ar r ../../src/libhd.a cdbisdn.o isa_probe.o
+make[3]: Leaving directory '/build/work/hwinfo/build/src/isdn'
+make[3]: Entering directory '/build/work/hwinfo/build/src/ids'
+cc -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd -Lsrc check_hd.c -o check_hd
+./check_hd --check --sort --cfile hd_ids.h src/bus src/class src/extra src/special src/scanner src/network src/usb src/usb2 src/isapnp src/monitor src/camera src/tv2 src/tv src/dvb2 src/dvb src/chipcard src/modem src/pcmcia src/s390 src/sdio src/sdcard src/x11.amd64 src/pci src/storage src/sound src/mouse src/braille
+data written to "hd.ids"
+log written to "hd.log"
+statistics:
+  1114 inconsistencies fixed
+  20 errors, 20 resolved
+  66558 items in
+  50561 items out
+./check_hd --mini --cfile hd_ids_tiny.h --log=hd_tiny.log --out=hd_tiny.ids hd.ids
+data written to "hd_tiny.ids"
+log written to "hd_tiny.log"
+statistics:
+  0 inconsistencies
+  0 errors
+  50561 items in
+  381 items out
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc hd_ids.c
+ar r ../../src/libhd.a hd_ids.o
+make[3]: Leaving directory '/build/work/hwinfo/build/src/ids'
 make[2]: Leaving directory '/build/work/hwinfo/build/src'
-make[1]: *** [Makefile.common:52: subdirs] Error 2
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd  -Lsrc hwinfo.c
+cc hwinfo.o -Lsrc -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -lhd -luuid -lx86emu -o hwinfo
+VERSION=`cat VERSION`; \
+sed -e "s,@VERSION@,${VERSION},g" -e 's,@LIBDIR@,/usr/lib64,g;s,@LIBS@,-lhd -luuid -lx86emu,g' hwinfo.pc.in > hwinfo.pc.tmp && mv hwinfo.pc.tmp hwinfo.pc
+./git2log --update --changelog changelog
+no git repo
+make[1]: *** [Makefile:56: changelog] Error 2
 make[1]: Leaving directory '/build/work/hwinfo/build'
 make: *** [Makefile:101: static] Error 2
 emperor-build: hwinfo: build failed

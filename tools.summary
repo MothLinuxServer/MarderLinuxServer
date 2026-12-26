@@ -1,7 +1,10 @@
-commit d5253e0229f333bdb55a6371ac60498b723ab757
-ok 137, failed 1
+commit 18db5892a1003b45d53740ef6c35a39f59cff2dc
+ok 138, failed 4
 
-failed hwinfo 26.0-2 failed at: build
+failed hwinfo 26.0-3 failed at: build
+failed python-wheel 0.48.0-3 failed at: check of the recipe
+failed speedtest-cli 2.1.3-1 failed at: packages for building
+failed taskwarrior 2.6.2-1 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -19,6 +22,7 @@ ok cmatrix 2.0-1
 ok colordiff 1.0.22-3 
 ok confuse 3.4-1 
 ok cowsay 3.04-1 
+ok cpupower 7.3.11-1 
 ok ddrescue 1.30-1 
 ok dhex 0.69-4 
 ok dialog 1.3.20260721-1 

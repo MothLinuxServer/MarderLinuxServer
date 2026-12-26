@@ -1,0 +1,6 @@
+status: failed
+version: 0.48.0-3
+failed at: check of the recipe
+
+== check of the recipe
+python-wheel: there is no recipe python-flit-core in builddepends
