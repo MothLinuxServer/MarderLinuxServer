@@ -3,3 +3,5 @@ libestr
 libfastjson
 libyaml
 liblognorm
+libgcrypt
+libgpg-error
