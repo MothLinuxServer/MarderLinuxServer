@@ -1,5 +1,5 @@
 status: failed
-version: 2026.10.23-1
+version: 2026.10.23-2
 failed at: build
 
 == check of the recipe
@@ -26,11 +26,12 @@ Run-time dependency glib-2.0 found: YES 2.90.3
 Run-time dependency gio-unix-2.0 found: YES 2.90.3
 Run-time dependency gthread-2.0 found: YES 2.90.3
 Run-time dependency gmodule-no-export-2.0 found: YES 2.90.3
+Run-time dependency gtk4 found: YES 4.24.2
 Did not find CMake 'cmake'
 Found CMake: NO
-Run-time dependency gtk4 found: NO  (tried pkg-config)
+Run-time dependency json-glib-1.0 found: NO  (tried pkg-config)
 
-meson.build:52:7: ERROR: Dependency "gtk4" not found (tried pkg-config)
+meson.build:53:12: ERROR: Dependency "json-glib-1.0" not found (tried pkg-config)
 
 A full log can be found at /build/work/zathura/build/build/meson-logs/meson-log.txt
 emperor-build: zathura: build failed

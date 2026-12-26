@@ -1,7 +1,75 @@
 status: failed
-version: 3.13.1-1
-failed at: packages for building
+version: 3.13.1-2
+failed at: build
 
 == check of the recipe
 == packages for building
-imlib2 is not installed
+Already installed.
+== sources
+== build
+make[1]: Entering directory '/build/work/feh/build/src'
+make[1]: Entering directory '/build/work/feh/build/man'
+make[1]: Entering directory '/build/work/feh/build/share/applications'
+sed \
+-e 's/\$VERSION\$/3.13.1/g' \
+-e 's/\$DATE\$/September 16, 2026/g' \
+-e 's/\$MAN_CURL\$/disabled/' \
+-e 's/\$MAN_DEBUG\$/./' \
+-e 's/\$MAN_EXIF\$/not available/' \
+-e 's/\$MAN_INOTIFY\$/disabled/' \
+-e 's/\$MAN_MAGIC\$/disabled/' \
+-e 's/\$MAN_XINERAMA\$/disabled/' \
+< feh.pre > feh.1
+sed \
+-e 's/\$VERSION\$/3.13.1/g' \
+-e 's/\$DATE\$/'"$(date '+%B %d, %Y')"/g \
+-e 's/\$MAN_CURL\$/disabled/' \
+-e 's/\$MAN_DEBUG\$/./' \
+-e 's/\$MAN_EXIF\$/not available/' \
+-e 's/\$MAN_XINERAMA\$/disabled/' \
+-e 's:\$IMAGEDIR\$:/usr/share/feh/images:' \
+< feh.pre > feh.desktop
+sed 's/^\(.*\)$/"\1\\n"/' < help.raw > help.inc
+make[1]: Leaving directory '/build/work/feh/build/man'
+make[1]: Leaving directory '/build/work/feh/build/share/applications'
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -MM event
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o e
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o f
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o f
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o g
+filelist.c: In function 'feh_http_unescape':
+filelist.c:714:31: warning: unused parameter 'url' [-Wunused-parameter]
+  714 | char *feh_http_unescape(char *url)
+      |                         ~~~~~~^~~
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o g
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o g
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o g
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o i
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o i
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o k
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o l
+keyevents.c: In function 'feh_event_handle_generic':
+keyevents.c:443:13: warning: unused variable 'curr_screen' [-Wunused-variable]
+  443 |         int curr_screen = 0;
+      |             ^~~~~~~~~~~
+cc -O2 -pipe -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\" -Wall -Wextra -pedantic -std=c11 -D_POSIX_C_SOURCE=200809L -D_XOPEN_SOURCE=700 -D_DARWIN_C_SOURCE -DHAVE_MKSTEMPS -DHAVE_STRVERSCMP -DPREFIX=\"/usr\" -DPACKAGE=\"feh\" -DVERSION=\"3.13.1\"   -c -o m
+In file included from main.c:34:
+wallpaper.h:31:10: fatal error: X11/Intrinsic.h: No such file or directory
+   31 | #include <X11/Intrinsic.h>      /* Xlib, Xutil, Xresource, Xfuncproto */
+      |          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+make[1]: *** [<builtin>: main.o] Error 1
+make[1]: *** Waiting for unfinished jobs....
+imlib.c: In function 'feh_edit_inplace_lossless':
+imlib.c:1760:40: warning: '%d' directive output may be truncated writing between 1 and 11 bytes into a region of size 4 [-Wformat-truncation=]
+ 1760 |                 snprintf(op_value, 4, "%d", 90 * op);
+      |                                        ^~
+imlib.c:1760:39: note: directive argument in the range [-2147483648, 2147483646]
+ 1760 |                 snprintf(op_value, 4, "%d", 90 * op);
+      |                                       ^~~~
+imlib.c:1760:17: note: 'snprintf' output between 2 and 12 bytes into a destination of size 4
+ 1760 |                 snprintf(op_value, 4, "%d", 90 * op);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+make[1]: Leaving directory '/build/work/feh/build/src'
+make: *** [Makefile:6: build-src] Error 2
+emperor-build: feh: build failed

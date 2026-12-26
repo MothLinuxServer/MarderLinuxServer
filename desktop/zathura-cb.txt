@@ -1,5 +1,5 @@
 status: failed
-version: 2026.07.18-1
+version: 2026.07.18-2
 failed at: packages for building
 
 == check of the recipe
