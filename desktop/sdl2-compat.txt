@@ -1,0 +1,4 @@
+status: ok
+version: 2.32.76-3
+package: sdl2-compat-2.32.76-3-x86_64.emperor.tar.zst, 554847 bytes, 109 files
+program: /usr/bin/sdl2-config --version gives 0: 2.32.76

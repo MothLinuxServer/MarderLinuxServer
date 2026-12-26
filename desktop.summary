@@ -1,6 +1,7 @@
-commit e34274bce5e3a1415ad2802643004286a07365b8
-ok 197, failed 50
+commit cd74c0cd964f0c65adbe36ac3a7b9d032ec7f0b3
+ok 199, failed 51
 
+failed antimicrox 3.5.1-1 failed at: build
 failed exo 4.20.0-2 failed at: packages for building
 failed garcon 4.20.0-2 failed at: packages for building
 failed ghostscript 10.08.0-5 failed at: packages for building
@@ -206,6 +207,8 @@ ok rofi 2.0.0-2
 ok sane-airscan 0.99.38-4 
 ok sane-backends 1.4.0-2 
 ok scdoc 1.11.5-1 
+ok sdl2-compat 2.32.76-3 
+ok sdl3 3.4.22-3 
 ok serd 0.32.10-1 
 ok simdutf 9.4.0-1 
 ok snappy 1.2.2-1 

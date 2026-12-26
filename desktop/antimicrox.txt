@@ -1,0 +1,124 @@
+status: failed
+version: 3.5.1-1
+failed at: build
+
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_pt.qm'...
+    Generated 772 translation(s) (642 finished and 130 unfinished)
+    Ignored 469 untranslated source text(s)
+[16/29] Generating antimicrox_pt_BR.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_pt_BR.qm'...
+    Generated 156 translation(s) (120 finished and 36 unfinished)
+    Ignored 1085 untranslated source text(s)
+[17/29] Generating antimicrox_it.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_it.qm'...
+    Generated 1048 translation(s) (1001 finished and 47 unfinished)
+    Ignored 193 untranslated source text(s)
+[18/29] Generating antimicrox_ja.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_ja.qm'...
+    Generated 500 translation(s) (438 finished and 62 unfinished)
+    Ignored 741 untranslated source text(s)
+[19/29] Generating antimicrox_ko.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_ko.qm'...
+    Generated 1229 translation(s) (1229 finished and 0 unfinished)
+    Ignored 12 untranslated source text(s)
+[20/29] Generating antimicrox_ru.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_ru.qm'...
+    Generated 1230 translation(s) (793 finished and 437 unfinished)
+    Ignored 11 untranslated source text(s)
+[21/29] Generating antimicrox_rue.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_rue.qm'...
+    Generated 0 translation(s) (0 finished and 0 unfinished)
+    Ignored 1241 untranslated source text(s)
+[22/29] Generating antimicrox_sr.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_sr.qm'...
+    Generated 991 translation(s) (899 finished and 92 unfinished)
+    Ignored 250 untranslated source text(s)
+[23/29] Generating antimicrox_sv.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_sv.qm'...
+    Generated 303 translation(s) (107 finished and 196 unfinished)
+    Ignored 938 untranslated source text(s)
+[24/29] Running utility command for manpage
+[25/29] Generating antimicrox_ta.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_ta.qm'...
+    Generated 1235 translation(s) (1235 finished and 0 unfinished)
+    Ignored 6 untranslated source text(s)
+[26/29] Generating antimicrox_tr.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_tr.qm'...
+    Generated 187 translation(s) (63 finished and 124 unfinished)
+    Ignored 1054 untranslated source text(s)
+[27/29] Generating antimicrox_uk.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_uk.qm'...
+    Generated 868 translation(s) (770 finished and 98 unfinished)
+    Ignored 373 untranslated source text(s)
+[28/29] Generating antimicrox_vi.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_vi.qm'...
+    Generated 168 translation(s) (5 finished and 163 unfinished)
+    Ignored 1073 untranslated source text(s)
+[29/29] Generating antimicrox_zh_CN.qm
+Updating '/build/work/antimicrox/build/build/share/antimicrox/translations/antimicrox_zh_CN.qm'...
+    Generated 1078 translation(s) (1004 finished and 74 unfinished)
+    Ignored 163 untranslated source text(s)
+-- Install configuration: "Release"
+-- Installing: /build/work/antimicrox/stage/usr/bin/antimicrox
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/hicolor/16x16/apps/io.github.antimicrox.antimicrox.png
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/hicolor/24x24/apps/io.github.antimicrox.antimicrox.png
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/hicolor/32x32/apps/io.github.antimicrox.antimicrox.png
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/hicolor/48x48/apps/io.github.antimicrox.antimicrox.png
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/hicolor/64x64/apps/io.github.antimicrox.antimicrox.png
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/hicolor/128x128/apps/io.github.antimicrox.antimicrox.png
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/hicolor/scalable/apps/io.github.antimicrox.antimicrox.svg
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/breeze/48x48/apps/antimicrox_trayicon.png
+-- Installing: /build/work/antimicrox/stage/usr/share/icons/hicolor/48x48/apps/antimicrox_trayicon.png
+-- Installing: /build/work/antimicrox/stage/usr/share/doc/antimicrox/CHANGELOG.md
+-- Installing: /build/work/antimicrox/stage/usr/share/applications/io.github.antimicrox.antimicrox.desktop
+-- Installing: /build/work/antimicrox/stage/usr/share/mime/packages/io.github.antimicrox.antimicrox.xml
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/CHANGELOG.md
+[1/1] Running utility command for manpage
+[1/1] Running utility command for appdata
+FAILED: [code=127] other/appdata/CMakeFiles/appdata.util 
+cd /build/work/antimicrox/build/build/other/appdata && msgfmt /build/work/antimicrox/build/other/appdata/PO_files/en.po -o /build/work/antimicrox/build/build/other/appdata/PO_files/en.mo && itstool -i /build/work/antimicrox/build/other/appdata/appdata.its -j /build/work/antimicrox/build/other/appdata/io.github.antimicrox.antimicrox.appdata.xml.in -o io.github.antimicrox.antimicrox.appdata.xml /bui
+/bin/sh: line 1: itstool: command not found
+ninja: build stopped: subcommand failed.
+-- Installing: /build/work/antimicrox/stage/usr/lib/udev/rules.d/60-antimicrox-uinput.rules
+ninja: no work to do.
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/gamecontrollerdb.txt
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/LICENSE_SDL_GameControllerDB
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_br.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_ca.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_de.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_en.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_es.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_fa.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_fi.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_fr.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_hr.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_id.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_it.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_ja.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_ko.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_nb_NO.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_nl.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_pl.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_pt.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_pt_BR.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_ru.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_rue.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_sr.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_sv.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_ta.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_tr.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_uk.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_vi.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox_zh_CN.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/antimicrox/translations/antimicrox.qm
+-- Installing: /build/work/antimicrox/stage/usr/share/man/man1/antimicrox.1.gz
+CMake Error at build/other/appdata/cmake_install.cmake:46 (file):
+  file INSTALL cannot find
+  "/build/work/antimicrox/build/build/other/appdata/io.github.antimicrox.antimicrox.appdata.xml":
+  No such file or directory.
+Call Stack (most recent call first):
+  build/other/cmake_install.cmake:51 (include)
+  build/cmake_install.cmake:265 (include)
+
+
+emperor-build: antimicrox: build failed
