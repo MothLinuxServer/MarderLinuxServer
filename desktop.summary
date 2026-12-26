@@ -1,5 +1,5 @@
-commit 2ea43fbe68302c4b721f19e5289653c75a319b0e
-ok 197, failed 46
+commit 1a694a9e26829156721b8a23ace74550cc5b86fe
+ok 197, failed 47
 
 failed exo 4.20.0-2 failed at: packages for building
 failed garcon 4.20.0-2 failed at: packages for building
@@ -7,6 +7,7 @@ failed ghostscript 10.08.0-5 failed at: packages for building
 failed gnome-chess 50.1-2 failed at: build
 failed gnome-mahjongg 51.2-2 failed at: build
 failed gnome-mines 50.0-2 failed at: build
+failed kitty 0.48.2-1 failed at: check of the recipe
 failed libgtop 2.41.5-3 failed at: packages for building
 failed libxfce4ui 4.20.1-2 failed at: packages for building
 failed mousepad 0.7.1-1 failed at: packages for building
