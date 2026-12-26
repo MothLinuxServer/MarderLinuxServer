@@ -1,7 +1,4 @@
-status: failed
-version: 8.3-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-python-colorlog is not installed
+status: ok
+version: 8.3-2
+package: gcovr-8.3-2-any.emperor.tar.zst, 145024 bytes, 89 files
+program: /usr/bin/gcovr --version gives 1: Traceback (most recent call last):

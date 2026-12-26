@@ -1,8 +1,6 @@
-commit de28f1460e1c2f79873053e4ac51430142274a9f
-ok 225, failed 2
+commit e71e5419a567f019ff9e118cba79deb2abacafbf
+ok 230, failed 0
 
-failed gcovr 8.3-1 failed at: packages for building
-failed python-colorlog 6.12.0-1 failed at: build
 ok astyle 3.6.30-1 
 ok ccache 4.13.6-2 
 ok cflow 1.8-1 
@@ -15,6 +13,7 @@ ok cscope 15.9-2
 ok diffstat 1.69-1 
 ok doxygen 1.18.0-1 
 ok duckdb 1.5.6-2 
+ok gcovr 8.3-2 
 ok gdb 16.3-3 
 ok global 6.6.15-2 
 ok graphviz 16.1.3-3 
@@ -54,8 +53,10 @@ ok python-click 8.4.2-2
 ok python-click-didyoumean 0.3.1-1 
 ok python-click-plugins 1.1.1.2-1 
 ok python-click-repl 0.4.1-1 
+ok python-colorlog 6.12.0-2 
 ok python-comm 0.2.3-1 
 ok python-contourpy 1.4.0-2 
+ok python-coverage 7.18.0-1 
 ok python-cppy 1.3.1-2 
 ok python-cryptography 50.0.0-3 
 ok python-cycler 0.12.1-1 
@@ -64,6 +65,7 @@ ok python-dateutil 4.0.0-1
 ok python-debugpy 1.8.23-1 
 ok python-decorator 5.3.1-1 
 ok python-defusedxml 0.7.1-1 
+ok python-distlib 0.4.5-1 
 ok python-django 5.2.20-1 
 ok python-dnspython 2.8.0-1 
 ok python-docutils 0.23.2-1 
@@ -156,6 +158,7 @@ ok python-pyproject-metadata 0.12.1-1
 ok python-pyserial 3.5-1 
 ok python-pysocks 1.7.1-1 
 ok python-pytest 9.1.1-2 
+ok python-pytest-cov 7.1.0-1 
 ok python-pyzmq 27.2.0-1 
 ok python-redis 8.2.1-1 
 ok python-referencing 0.37.0-1 

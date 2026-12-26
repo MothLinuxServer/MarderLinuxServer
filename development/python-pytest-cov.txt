@@ -1,0 +1,3 @@
+status: ok
+version: 7.1.0-1
+package: python-pytest-cov-7.1.0-1-any.emperor.tar.zst, 10357 bytes, 5 files

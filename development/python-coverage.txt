@@ -1,0 +1,3 @@
+status: ok
+version: 7.18.0-1
+package: python-coverage-7.18.0-1-any.emperor.tar.zst, 184879 bytes, 65 files
