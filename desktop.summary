@@ -1,9 +1,9 @@
-commit e423e703ea2809c4aa6b4f8ca619676eec8cbcff
-ok 189, failed 3
+commit fd342d5dc45df770744fde28754cb9e45afbf44d
+ok 191, failed 3
 
-failed ristretto 0.14.1-1 failed at: check of the recipe
-failed sane-airscan 0.99.38-2 failed at: sources
-failed xfce4-panel-profiles 1.1.2-1 failed at: check of the recipe
+failed ristretto 0.14.1-2 failed at: build
+failed xfce4-panel-profiles 1.1.2-2 failed at: build
+failed xfce4-terminal 1.2.1-1 failed at: check of the recipe
 ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
 ok autoconf-archive 2026.11.11-1 
@@ -101,6 +101,7 @@ ok libyaml 0.2.7-1
 ok lilv 0.28.0-1 
 ok lv2 1.18.10-2 
 ok meld 3.24.1-4 
+ok mousepad 0.7.1-1 
 ok mpg123 1.33.7-1 
 ok mypaint-brushes 2.0.2-1 
 ok ncmpcpp 0.10.1-2 
@@ -137,6 +138,7 @@ ok python-wheel 0.48.0-3
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
+ok sane-airscan 0.99.38-3 
 ok sane-backends 1.4.0-2 
 ok scdoc 1.11.5-1 
 ok serd 0.32.10-1 

@@ -1,0 +1,6 @@
+status: failed
+version: 1.2.1-1
+failed at: check of the recipe
+
+== check of the recipe
+xfce4-terminal: there is no recipe vte3 in depends

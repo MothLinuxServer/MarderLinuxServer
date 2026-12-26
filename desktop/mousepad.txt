@@ -1,0 +1,4 @@
+status: ok
+version: 0.7.1-1
+package: mousepad-0.7.1-1-x86_64.emperor.tar.zst, 553666 bytes, 74 files
+program: /usr/bin/mousepad --version gives 0: Mousepad 0.7.1

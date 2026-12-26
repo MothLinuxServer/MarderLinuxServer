@@ -1,6 +1,11 @@
 status: failed
-version: 0.14.1-1
-failed at: check of the recipe
+version: 0.14.1-2
+failed at: build
 
 == check of the recipe
-ristretto: there is no recipe libmagic in depends
+== packages for building
+Already installed.
+== sources
+== build
+/build/repo/recipes/ristretto/build: line 1: ./configure: No such file or directory
+emperor-build: ristretto: build failed
