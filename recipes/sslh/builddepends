@@ -3,3 +3,8 @@ automake
 libtool
 perl
 pkgconf
+libconfig
+libcap
+libev
+libbsd
+pcre2

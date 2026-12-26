@@ -2,3 +2,4 @@ glibc
 openssl
 libedit
 keyutils
+bash

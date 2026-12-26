@@ -1,1 +1,7 @@
 pkgconf
+libburn
+libisofs
+libedit
+readline
+acl
+zlib
