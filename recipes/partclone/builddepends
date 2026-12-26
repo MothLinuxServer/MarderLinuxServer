@@ -3,3 +3,4 @@ automake
 libtool
 gettext
 pkgconf
+openssl
