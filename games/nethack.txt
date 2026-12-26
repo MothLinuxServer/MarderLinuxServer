@@ -1,43 +1,4 @@
-status: failed
-version: 5.0.0-4
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-( cd doc ; make Guidebook )
-( cd dat ; make spec_levs )
-Please do 'make fetch-lua' in the top directory to obtain lua-5.4.8
-make: *** [Makefile:209: lib/lua-5.4.8/src/lua.h] Error 1
-make: *** Waiting for unfinished jobs....
-make[1]: Entering directory '/build/work/nethack/build/dat'
-touch spec_levs
-make[1]: Entering directory '/build/work/nethack/build/doc'
-( cd .. ; make makedefs )
-make[1]: Leaving directory '/build/work/nethack/build/dat'
-( cd dat ; make quest_levs )
-make[2]: Entering directory '/build/work/nethack/build'
-( cd util ; make makedefs )
-make[1]: Entering directory '/build/work/nethack/build/dat'
-touch quest_levs
-make[1]: Leaving directory '/build/work/nethack/build/dat'
-make[3]: Entering directory '/build/work/nethack/build/util'
-make[4]: Entering directory '/build/work/nethack/build'
-make[4]: Entering directory '/build/work/nethack/build/src'
-touch ../src/config.h-t
-Please do 'make fetch-lua' in the top directory to obtain lua-5.4.8
-make[4]: Leaving directory '/build/work/nethack/build/src'
-make[4]: *** [Makefile:209: lib/lua-5.4.8/src/lua.h] Error 1
-make[4]: Leaving directory '/build/work/nethack/build'
-cc -g -I../include  -c panic.c -o panic.o
-make[3]: *** [Makefile:649: ../include/nhlua.h] Error 2
-make[3]: *** Waiting for unfinished jobs....
-make[3]: Leaving directory '/build/work/nethack/build/util'
-make[2]: *** [Makefile:472: makedefs] Error 2
-make[2]: Leaving directory '/build/work/nethack/build'
-make[1]: *** [Makefile:133: ../util/makedefs] Error 2
-make[1]: Leaving directory '/build/work/nethack/build/doc'
-make: *** [Makefile:234: Guidebook] Error 2
-emperor-build: nethack: build failed
+status: ok
+version: 5.0.0-5
+package: nethack-5.0.0-5-x86_64.emperor.tar.zst, 2042885 bytes, 158 files
+program: /usr/bin/nethack --version gives 0: Unix NetHack Version 5.0.0 - last build Jan  1 1970 00:00:01.

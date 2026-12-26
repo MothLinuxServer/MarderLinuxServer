@@ -1,0 +1,15 @@
+status: ok
+version: 6.0.3-1
+package: nbsdgames-6.0.3-1-x86_64.emperor.tar.zst, 122969 bytes, 23 files
+program: /usr/bin/nbsd-battleship --version gives 124: This game doesn't take arguments                                                                                                                      
+program: /usr/bin/nbsd-checkers --version gives 0: /usr/bin/nbsd-checkers: invalid option -- '-'
+program: /usr/bin/nbsd-darrt --version gives 124: This game doesn't take arguments                                                                                                                      
+program: /usr/bin/nbsd-fifteen --version gives 139: /usr/bin/nbsd-fifteen: invalid option -- '-'
+program: /usr/bin/nbsd-fisher --version gives 124: This game doesn't take arguments                                                                                                                      
+program: /usr/bin/nbsd-jewels --version gives 0: This game doesn't take arguments                                                                                                                      
+program: /usr/bin/nbsd-memoblocks --version gives 124: This game doesn't take arguments                                                                                                                      
+program: /usr/bin/nbsd-miketron --version gives 124: This game doesn't take arguments                                                                                                                      
+program: /usr/bin/nbsd-mines --version gives 1: /usr/bin/nbsd-mines: invalid option -- '-'
+program: /usr/bin/nbsd-muncher --version gives 124:                                                                                                                                                       
+program: /usr/bin/nbsd-pipes --version gives 124:                                                                                                                                                       
+program: /usr/bin/nbsd-rabbithole --version gives 124: This game doesn't take arguments                                                                                                                      
