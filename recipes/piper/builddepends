@@ -1,0 +1,9 @@
+meson
+ninja
+pkgconf
+python
+python-lxml
+python-pygobject
+python-evdev
+python-pycairo
+libratbag

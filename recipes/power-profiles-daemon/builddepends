@@ -1,0 +1,11 @@
+meson
+ninja
+pkgconf
+glib
+libgudev
+polkit
+upower
+systemd
+python
+python-pygobject
+python-shtab

@@ -1,0 +1,10 @@
+meson
+ninja
+pkgconf
+glib
+json-glib
+libevdev
+libunistring
+systemd
+swig
+python

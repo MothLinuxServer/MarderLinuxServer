@@ -1,0 +1,6 @@
+python
+gtk3
+python-evdev
+python-pycairo
+python-pygobject
+libratbag

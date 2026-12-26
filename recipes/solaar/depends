@@ -1,0 +1,11 @@
+python
+gtk3
+python-evdev
+python-pyudev
+python-yaml
+python-xlib
+python-psutil
+python-dbus-python
+python-pygobject
+python-pycairo
+python-typing-extensions

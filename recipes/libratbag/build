@@ -1,0 +1,5 @@
+meson setup build --prefix=/usr --libdir=lib --sysconfdir=/etc --buildtype=release --wrap-mode=nodownload -Dtests=false -Ddocumentation=false -Dsystemd-unit-dir=/usr/lib/systemd/system -Dudev-dir=/usr/lib/udev
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild
+mkdir -p "$1/usr/lib/systemd/system-preset"
+echo 'disable ratbagd.service' > "$1/usr/lib/systemd/system-preset/80-ratbagd.preset"

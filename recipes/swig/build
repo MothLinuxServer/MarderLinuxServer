@@ -1,0 +1,3 @@
+./configure $options --with-pcre2
+make -j "$JOBS"
+make DESTDIR="$1" install

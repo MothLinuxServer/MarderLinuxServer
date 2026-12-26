@@ -1,0 +1,7 @@
+glib
+libgudev
+polkit
+upower
+systemd-libs
+python
+python-pygobject

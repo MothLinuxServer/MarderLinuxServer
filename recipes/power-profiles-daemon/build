@@ -1,0 +1,5 @@
+meson setup build --prefix=/usr --libdir=lib --sysconfdir=/etc --buildtype=release --wrap-mode=nodownload -Dsystemdsystemunitdir=/usr/lib/systemd/system -Dtests=false -Dpylint=disabled -Dmanpage=disabled
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild
+mkdir -p "$1/usr/lib/systemd/system-preset"
+echo 'disable power-profiles-daemon.service' > "$1/usr/lib/systemd/system-preset/80-power-profiles-daemon.preset"

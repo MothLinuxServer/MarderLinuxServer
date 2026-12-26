@@ -1,0 +1,8 @@
+glib
+json-glib
+libevdev
+libunistring
+systemd-libs
+python
+python-evdev
+python-pygobject
