@@ -1,0 +1,6 @@
+cmake
+ninja
+pkgconf
+glib
+jsoncpp
+readline

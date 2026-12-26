@@ -1,7 +1,7 @@
 import json, os, pathlib, shutil, sys, tomllib
 root = pathlib.Path.cwd()
 vendor = root / "vendor"
-vendor.mkdir()
+vendor.mkdir(exist_ok=True)
 manifests = []
 for p in (root / "git-sources").rglob("Cargo.toml"):
     try:

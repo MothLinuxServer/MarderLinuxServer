@@ -1,0 +1,6 @@
+glibc
+gcc-libs
+glib
+jsoncpp
+readline
+ncurses
