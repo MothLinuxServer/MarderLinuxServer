@@ -1,8 +1,8 @@
-commit 0070d49dc09def7b09e8694b664823be87dc933e
-ok 141, failed 2
+commit ac96f943add3dd56a1c17d1e89b23bda98364a22
+ok 142, failed 2
 
-failed hwinfo 26.0-4 failed at: build
-failed taskwarrior 2.6.2-2 failed at: test in a clean system
+failed hwinfo 26.0-5 failed at: test in a clean system
+failed snapper 0.13.1-1 failed at: build
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -123,6 +123,7 @@ ok stress-ng 0.22.03-5
 ok sysbench 1.0.20-1 
 ok sysstat 12.7.8-3 
 ok tarlz 0.33-3 
+ok taskwarrior 2.6.2-3 
 ok testdisk 7.2-1 
 ok tig 2.6.1-1 
 ok time 1.10-1 
