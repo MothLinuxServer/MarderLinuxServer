@@ -1,0 +1,3 @@
+status: ok
+version: 8.2.12-1
+package: gc-8.2.12-1-x86_64.emperor.tar.zst, 262015 bytes, 60 files

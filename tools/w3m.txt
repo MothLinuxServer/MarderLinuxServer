@@ -1,0 +1,124 @@
+status: failed
+version: 0.5.6-1
+failed at: test in a clean system
+
+mkdir -p /build/work/w3m/stage/usr/share/w3m
+mkdir -p /build/work/w3m/stage/usr/share/w3m
+mkdir -p /build/work/w3m/stage/usr/share/man/man1
+/bin/sh: line 6: @mkdir_p@: command not found
+for file in xface2xpm;     \
+do      \
+	/usr/bin/install -c $file /build/work/w3m/stage/usr/libexec/w3m;  \
+done
+mkdir -p /build/work/w3m/stage/usr/share/man/ja/man1
+mkdir -p /build/work/w3m/stage/usr/share/man/de/man1
+install: cannot create regular file '/build/work/w3m/stage/usr/share/locale/ja/LC_MESSAGES/w3m.mo': No such file or directory
+installing ja.gmo as /build/work/w3m/stage/usr/share/locale/ja/LC_MESSAGES/w3m.mo
+/usr/bin/install -c w3m /build/work/w3m/stage/usr/bin/w3m
+for file in w3mdict.cgi dirlist.cgi w3mhelp.cgi w3mmail.cgi;     \
+do      \
+	/usr/bin/install -c $file /build/work/w3m/stage/usr/libexec/w3m/cgi-bin;  \
+done
+/usr/bin/install -c -m 644 w3mhelp-w3m_en.html /build/work/w3m/stage/usr/share/w3m/w3mhelp.html
+/usr/bin/install -c -m 644 ./doc/w3m.1 /build/work/w3m/stage/usr/share/man/man1/w3m.1
+/bin/sh: line 6: @mkdir_p@: command not found
+/usr/bin/install -c -m 644 ./doc-jp/w3m.1 /build/work/w3m/stage/usr/share/man/ja/man1/w3m.1
+install: cannot create regular file '/build/work/w3m/stage/usr/share/locale/sv_SE/LC_MESSAGES/w3m.mo': No such file or directory
+/usr/bin/install -c -m 644 ./doc-de/w3m.1 /build/work/w3m/stage/usr/share/man/de/man1/w3m.1
+installing sv_SE.gmo as /build/work/w3m/stage/usr/share/locale/sv_SE/LC_MESSAGES/w3m.mo
+targets="inflate"; for file in $targets; \
+do \
+	case $file in \
+	w3mimgdisplay) /usr/bin/install -c $file \
+		/build/work/w3m/stage/usr/libexec/w3m/$file;; \
+	*) /usr/bin/install -c $file /build/work/w3m/stage/usr/libexec/w3m/$file;; \
+	esac; \
+done
+for file in w3mbookmark w3mhelperpanel; \
+do \
+	/usr/bin/install -c $file /build/work/w3m/stage/usr/libexec/w3m/cgi-bin/$file; \
+done
+for file in w3mhelp-*.pl; \
+do \
+	/usr/bin/install -c -m 644 $file /build/work/w3m/stage/usr/share/w3m; \
+done
+/bin/sh: line 6: @mkdir_p@: command not found
+install: cannot create regular file '/build/work/w3m/stage/usr/share/locale/zh_CN/LC_MESSAGES/w3m.mo': No such file or directory
+installing zh_CN.gmo as /build/work/w3m/stage/usr/share/locale/zh_CN/LC_MESSAGES/w3m.mo
+/bin/sh: line 6: @mkdir_p@: command not found
+for subdir in multipart w3mman; \
+do \
+	(cd $subdir && make install); \
+done
+install: cannot create regular file '/build/work/w3m/stage/usr/share/locale/zh_TW/LC_MESSAGES/w3m.mo': No such file or directory
+installing zh_TW.gmo as /build/work/w3m/stage/usr/share/locale/zh_TW/LC_MESSAGES/w3m.mo
+if test "w3m" = "gettext-tools"; then \
+  @mkdir_p@ /build/work/w3m/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/w3m/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/w3m/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/build/work/w3m/build/po'
+make[2]: Entering directory '/build/work/w3m/build/scripts/multipart'
+mkdir -p /build/work/w3m/stage/usr/libexec/w3m/cgi-bin
+for file in multipart.cgi;	\
+do	\
+	/usr/bin/install -c $file /build/work/w3m/stage/usr/libexec/w3m/cgi-bin;	\
+done
+make[2]: Leaving directory '/build/work/w3m/build/scripts/multipart'
+make[2]: Entering directory '/build/work/w3m/build/scripts/w3mman'
+mkdir -p /build/work/w3m/stage/usr/bin
+mkdir -p /build/work/w3m/stage/usr/libexec/w3m/cgi-bin
+mkdir -p /build/work/w3m/stage/usr/share/man/man1
+mkdir -p /build/work/w3m/stage/usr/share/man/de/man1
+for file in w3mman;     \
+do      \
+	/usr/bin/install -c $file /build/work/w3m/stage/usr/bin;	\
+done
+for file in w3mman2html.cgi;     \
+do      \
+	/usr/bin/install -c $file /build/work/w3m/stage/usr/libexec/w3m/cgi-bin;	\
+done
+for file in w3mman.1; \
+do	\
+	/usr/bin/install -c -m 644 $file /build/work/w3m/stage/usr/share/man/man1; \
+done
+for file in w3mman.de.1; \
+do	\
+	/usr/bin/install -c -m 644 $file /build/work/w3m/stage/usr/share/man/de/man1; \
+	f=`echo "$file" | sed -e 's/\.de\././'`; \
+	mv /build/work/w3m/stage/usr/share/man/de/man1/$file /build/work/w3m/stage/usr/share/man/de/man1/$f; \
+done
+make[2]: Leaving directory '/build/work/w3m/build/scripts/w3mman'
+make[1]: Leaving directory '/build/work/w3m/build/scripts'
+/build/output/w3m-0.5.6-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  gc 8.2.12-1
+  openssl 3.5.10-1
+  ncurses 6.6-1
+  zlib 1.4-1
+  w3m 0.5.6-1
+6 packages, 5.9 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing gc 8.2.12-1
+Installing openssl 3.5.10-1
+Installing ncurses 6.6-1
+Installing zlib 1.4-1
+Installing w3m 0.5.6-1
+Installed without conflicts.
+missing program: /usr/bin/w3mman needs /usr/bin/perl
+missing program: /usr/libexec/w3m/cgi-bin/dirlist.cgi needs /usr/bin/perl
+missing program: /usr/libexec/w3m/cgi-bin/multipart.cgi needs /usr/bin/perl
+missing program: /usr/libexec/w3m/cgi-bin/w3mdict.cgi needs /bin/sh
+missing program: /usr/libexec/w3m/cgi-bin/w3mhelp.cgi needs /usr/bin/perl
+missing program: /usr/libexec/w3m/cgi-bin/w3mmail.cgi needs /usr/bin/perl
+missing program: /usr/libexec/w3m/cgi-bin/w3mman2html.cgi needs /usr/bin/perl
+missing program: /usr/libexec/w3m/xface2xpm needs /usr/bin/perl
+Add the packages with these files to depends.

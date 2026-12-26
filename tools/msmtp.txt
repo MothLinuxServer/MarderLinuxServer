@@ -1,0 +1,5 @@
+status: ok
+version: 1.8.34-1
+package: msmtp-1.8.34-1-x86_64.emperor.tar.zst, 194432 bytes, 19 files
+program: /usr/bin/msmtp --version gives 0: msmtp version 1.8.34
+program: /usr/bin/msmtpd --version gives 0: msmtpd version 1.8.34

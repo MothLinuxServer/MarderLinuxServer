@@ -1,5 +1,5 @@
 status: failed
-version: 20260616-1
+version: 20260616-2
 failed at: build
 
 == check of the recipe
@@ -7,10 +7,59 @@ failed at: build
 Already installed.
 == sources
 == build
-No installed jimsh or tclsh, building local bootstrap jimsh0
-./configure: line 4: /build/work/neomutt/build/autosetup/jimsh0.c: In function 'aio_cmd_gets':
-./autosetup/jimsh0.c:2617:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+autosetup/jimsh0.c: In function 'aio_cmd_gets':
+autosetup/jimsh0.c:2617:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
  2617 |         nl = memchr(pt + offset, '\n', len - offset);
       |            ^
-/build/work/neomutt/build/jimsh0: No such file or directory
+Host System...x86_64-pc-linux-gnu
+Build System...x86_64-pc-linux-gnu
+C compiler... cc -O2 -pipe 
+C++ compiler... c++ -O2 -pipe 
+Build C compiler...cc
+Checking for stdlib.h...ok
+Checking whether the C compiler accepts -std=c11...yes
+Checking for install...ok
+Checking for sendmail...no
+Checking for minix/config.h...not found
+Checking for sys/types.h...ok
+Checking for sys/param.h...ok
+Checking endian...little
+Checking for sys/types.h...(cached) ok
+Checking if -D_FILE_OFFSET_BITS=64 is needed...no
+Checking for signal.h...ok
+Checking for sys_siglist...not found
+Checking for ioctl.h...not found
+Checking for termios.h...ok
+Checking for sys/ioctl.h...ok
+Checking for syscall.h...ok
+Checking for sys/random.h...ok
+Checking for sys/syscall.h...ok
+Checking for sysexits.h...ok
+Checking for clock_gettime...ok
+Checking for fgetc_unlocked...ok
+Checking for futimens...ok
+Checking for getaddrinfo...ok
+Checking for getrandom...ok
+Checking for getsid...ok
+Checking for iswblank...ok
+Checking for mkdtemp...ok
+Checking for qsort_s...not found
+Checking for reallocarray...ok
+Checking for strsep...ok
+Checking for strcasestr...ok
+Checking for tcgetwinsize...not found
+Checking for timegm...ok
+Checking for utimesnsat...not found
+Checking for vasprintf...ok
+Checking for wcscasecmp...ok
+Checking for qsort_r...ok
+Checking libs for gethostent...none needed
+Checking libs for setsockopt...none needed
+Checking libs for getaddrinfo_a...none needed
+Checking libs for nanosleep...none needed
+Checking for struct stat.st_atim.tv_nsec...ok
+Checking for struct tm.tm_gmtoff...ok
+Checking for xsltproc...no
+Error: Unable to find xsltproc. Install package: libxslt / xsltproc.
+Try: 'configure --help' for options
 emperor-build: neomutt: build failed
