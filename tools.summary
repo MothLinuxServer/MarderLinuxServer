@@ -1,10 +1,7 @@
-commit 2ff9874cba9e8775b624c899d15351769a71d17d
-ok 122, failed 4
+commit 4600f23d8da6a197b48a885dd71c244472b854ed
+ok 125, failed 1
 
-failed fish 4.9.3-1 failed at: build
-failed kakoune 2026.05.21-1 failed at: build
-failed w3m 0.5.6-3 failed at: test in a clean system
-failed zsh-syntax-highlighting 0.8.0-1 failed at: build
+failed fish 4.9.3-2 failed at: build
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok age 1.4.0-1 
@@ -50,6 +47,7 @@ ok irssi 1.4.5-2
 ok isync 1.5.1-2 
 ok iw 6.17-2 
 ok joe 4.8-1 
+ok kakoune 2026.05.21-2 
 ok lazygit 0.67.0-1 
 ok libtermkey 0.22-1 
 ok libvterm 0.3.3-1 
@@ -127,3 +125,5 @@ ok zopfli 1.0.3_git20260213-2
 ok zoxide 0.9.9-1 
 ok zsh-autosuggestions 0.7.1-1 
 ok zsh-completions 0.35.0-1 
+ok zsh-history-substring-search 1.1.0-1 
+ok zsh-syntax-highlighting 0.8.0-2 

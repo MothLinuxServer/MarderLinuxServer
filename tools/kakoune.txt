@@ -1,13 +1,4 @@
-status: failed
-version: 2026.05.21-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-make: Entering directory '/build/work/kakoune/build/src'
-make: *** No targets specified and no makefile found.  Stop.
-make: Leaving directory '/build/work/kakoune/build/src'
-emperor-build: kakoune: build failed
+status: ok
+version: 2026.05.21-2
+package: kakoune-2026.05.21-2-x86_64.emperor.tar.zst, 1282585 bytes, 218 files
+program: /usr/bin/kak --version gives 255: Error while parsing parameters: unknown option '--version'
