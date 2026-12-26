@@ -1,7 +1,23 @@
 status: failed
-version: 1.12.0-1
-failed at: packages for building
+version: 1.12.0-2
+failed at: build
 
 == check of the recipe
 == packages for building
-xfce4-panel is not installed
+Already installed.
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/xfce4-notes-plugin/build
+Build dir: /build/work/xfce4-notes-plugin/build/build
+Build type: native build
+Project name: xfce4-notes-plugin
+Project version: 1.12.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+
+meson.build:1:0: ERROR: Could not execute Vala compiler: valac
+
+A full log can be found at /build/work/xfce4-notes-plugin/build/build/meson-logs/meson-log.txt
+emperor-build: xfce4-notes-plugin: build failed
