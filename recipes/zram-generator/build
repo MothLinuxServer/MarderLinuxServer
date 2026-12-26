@@ -1,0 +1,18 @@
+tar -xOf "$SOURCES/zram-generator-1.2.1.crate" zram-generator-1.2.1/Cargo.lock > Cargo.lock
+mkdir vendor cargo
+while read -r url; do
+    name=${url##*/}
+    case $name in *.crate) ;; *) continue ;; esac
+    tar -xf "$SOURCES/$name" -C vendor --no-same-owner
+    printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor/${name%.crate}/.cargo-checksum.json"
+done < "$recipe/sources"
+export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true
+printf '[source.crates-io]\nreplace-with = "vendored-sources"\n[source.vendored-sources]\ndirectory = "%s"\n' "$PWD/vendor" > cargo/config.toml
+cargo build --release --frozen
+install -Dm755 target/release/zram-generator "$1/usr/lib/systemd/system-generators/zram-generator"
+mkdir -p "$1/usr/lib/systemd/system"
+sed 's|@SYSTEMD_SYSTEM_GENERATOR_DIR@|/usr/lib/systemd/system-generators|g' units/systemd-zram-setup@.service.in > "$1/usr/lib/systemd/system/systemd-zram-setup@.service"
+install -Dm644 README.md "$1/usr/share/doc/zram-generator/README.md"
+install -Dm644 zram-generator.conf.example "$1/usr/share/doc/zram-generator/zram-generator.conf.example"
+mkdir -p "$1/usr/lib/systemd"
+printf '[zram0]\n' > "$1/usr/lib/systemd/zram-generator.conf"
