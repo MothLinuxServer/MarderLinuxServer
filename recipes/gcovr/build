@@ -3,7 +3,9 @@ import pathlib, shutil, sys, sysconfig
 stage, version = sys.argv[1:]
 site = pathlib.Path(stage + sysconfig.get_path("purelib"))
 site.mkdir(parents=True, exist_ok=True)
-shutil.copytree("src/gcovr", site / "gcovr")
+source = pathlib.Path("src/gcovr")
+source = source if source.is_dir() else pathlib.Path("gcovr")
+shutil.copytree(source, site / "gcovr")
 dist = site / ("gcovr-" + version + ".dist-info")
 dist.mkdir()
 (dist / "METADATA").write_text("Metadata-Version: 2.1\nName: gcovr\nVersion: " + version + "\n")

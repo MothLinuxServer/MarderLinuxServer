@@ -1,0 +1,12 @@
+python3 - "$1" "$version" <<'PY'
+import pathlib, shutil, sys, sysconfig
+stage, version = sys.argv[1:]
+site = pathlib.Path(stage + sysconfig.get_path("purelib"))
+site.mkdir(parents=True, exist_ok=True)
+paths = [p for p in pathlib.Path(".").rglob("pytest_cov") if p.is_dir() and (p / "__init__.py").is_file()]
+source = min(paths, key=lambda p: len(p.parts))
+shutil.copytree(source, site / "pytest_cov")
+dist = site / ("pytest-cov-" + version + ".dist-info")
+dist.mkdir()
+(dist / "METADATA").write_text("Metadata-Version: 2.1\nName: pytest-cov\nVersion: " + version + "\n")
+PY
