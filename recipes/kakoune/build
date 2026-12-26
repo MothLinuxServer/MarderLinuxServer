@@ -1,2 +1,2 @@
-make -C src -j "$JOBS" PREFIX=/usr
-make -C src PREFIX=/usr DESTDIR="$1" install
+make -j "$JOBS" PREFIX=/usr
+make PREFIX=/usr DESTDIR="$1" install

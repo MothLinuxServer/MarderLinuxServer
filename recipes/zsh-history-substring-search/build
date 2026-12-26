@@ -1,0 +1,2 @@
+mkdir -p "$1/usr/share/zsh/plugins/zsh-history-substring-search"
+install -m 644 zsh-history-substring-search.zsh "$1/usr/share/zsh/plugins/zsh-history-substring-search/"

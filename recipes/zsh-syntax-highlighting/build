@@ -1,2 +1,2 @@
 mkdir -p "$1/usr/share/zsh/plugins/zsh-syntax-highlighting"
-cp -a zsh-syntax-highlighting.zsh highlighters themes "$1/usr/share/zsh/plugins/zsh-syntax-highlighting/"
+cp -a zsh-syntax-highlighting.zsh highlighters "$1/usr/share/zsh/plugins/zsh-syntax-highlighting/"

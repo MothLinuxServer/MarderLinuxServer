@@ -5,6 +5,7 @@ while read -r url; do
     tar -xf "$SOURCES/$name" -C vendor-registry --no-same-owner
     printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor-registry/${name%.crate}/.cargo-checksum.json"
 done < "$recipe/sources"
+rm -rf vendor
 mv vendor-registry vendor
 for hash in cf712bced280b217b6307edabc2089b3e57204ab 5917664c8f2e4928ef1e480ff5c13bbe1e226066 85b7afba1a9d9bd445779800e5bcafeb732e4421; do
     mkdir "git-sources/$hash"
