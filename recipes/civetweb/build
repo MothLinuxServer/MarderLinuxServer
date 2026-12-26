@@ -1,0 +1,3 @@
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCIVETWEB_BUILD_TESTING=OFF -DCIVETWEB_ENABLE_SSL=ON
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build
