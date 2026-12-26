@@ -1,0 +1,2 @@
+make CFLAGS="$CFLAGS -std=gnu99 -D_GNU_SOURCE" prefix=/usr sbindir_relative=bin
+make DESTDIR="$1" prefix=/usr sbindir_relative=bin install

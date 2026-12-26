@@ -1,0 +1,5 @@
+make -j "$JOBS"
+mkdir -p "$1/usr/bin"
+for f in atop atopsar atopacctd atopconvert; do
+    if [ -f "$f" ]; then install -m 755 "$f" "$1/usr/bin/$f"; fi
+done

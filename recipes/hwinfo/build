@@ -1,0 +1,7 @@
+make -j1 static
+cp src/libhd*.a .
+make clean
+make -j1 shared LIBDIR=/usr/lib
+make LIBDIR=/usr/lib DESTDIR="$1" install
+if [ -d "$1/sbin" ]; then mkdir -p "$1/usr/bin"; mv "$1/sbin/"* "$1/usr/bin/"; rmdir "$1/sbin"; fi
+if [ -d "$1/usr/sbin" ]; then mkdir -p "$1/usr/bin"; mv "$1/usr/sbin/"* "$1/usr/bin/"; rmdir "$1/usr/sbin"; fi

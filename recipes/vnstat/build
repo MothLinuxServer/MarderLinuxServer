@@ -1,0 +1,5 @@
+./configure $options --disable-image-output
+make -j "$JOBS"
+make DESTDIR="$1" install
+mkdir -p "$1/usr/lib/tmpfiles.d"
+echo 'd /var/lib/vnstat 0750 root root -' > "$1/usr/lib/tmpfiles.d/vnstat.conf"
