@@ -1,11 +1,10 @@
-commit d6897db642f76a0d549e66fa2bc4d8518af27879
-ok 199, failed 5
+commit e744958667d03232cba6f765d58d05be8e3977ed
+ok 200, failed 4
 
-failed feh 3.13.1-2 failed at: build
-failed imv 5.0.1-2 failed at: test in a clean system
-failed zathura 2026.10.23-2 failed at: build
-failed zathura-cb 2026.07.18-2 failed at: packages for building
-failed zathura-pdf-poppler 2026.07.18-2 failed at: packages for building
+failed imv 5.0.1-3 failed at: test in a clean system
+failed zathura 2026.10.23-3 failed at: build
+failed zathura-cb 2026.07.18-3 failed at: packages for building
+failed zathura-pdf-poppler 2026.07.18-3 failed at: packages for building
 ok alacritty 0.17.0-1 
 ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
@@ -23,6 +22,7 @@ ok enchant2 2.8.15-3
 ok espeak-ng 1.52.0-3 
 ok exo 4.20.0-2 
 ok fast-float 9.0.1-1 
+ok feh 3.13.1-3 
 ok fira-code 6.2-1 
 ok flac 1.5.0-1 
 ok flameshot 15.0.0-2 

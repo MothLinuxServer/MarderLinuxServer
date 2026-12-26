@@ -1,10 +1,13 @@
 status: failed
-version: 2026.10.23-2
+version: 2026.10.23-3
 failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  json-glib 1.10.8-1
+1 packages, 0.2 MB to fetch at most
+Fetching json-glib 1.10.8-1
+Installing json-glib 1.10.8-1
 == sources
 == build
 The Meson build system
@@ -27,11 +30,15 @@ Run-time dependency gio-unix-2.0 found: YES 2.90.3
 Run-time dependency gthread-2.0 found: YES 2.90.3
 Run-time dependency gmodule-no-export-2.0 found: YES 2.90.3
 Run-time dependency gtk4 found: YES 4.24.2
+Run-time dependency json-glib-1.0 found: YES 1.10.8
+Run-time dependency cairo found: YES 1.18.6
+Run-time dependency libmagic found: YES 5.48
+Run-time dependency sqlite3 found: YES 3.55.0
 Did not find CMake 'cmake'
 Found CMake: NO
-Run-time dependency json-glib-1.0 found: NO  (tried pkg-config)
+Run-time dependency libxxhash found: NO  (tried pkg-config)
 
-meson.build:53:12: ERROR: Dependency "json-glib-1.0" not found (tried pkg-config)
+meson.build:57:9: ERROR: Dependency "libxxhash" not found (tried pkg-config)
 
 A full log can be found at /build/work/zathura/build/build/meson-logs/meson-log.txt
 emperor-build: zathura: build failed
