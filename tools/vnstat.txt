@@ -1,0 +1,5 @@
+status: ok
+version: 2.13-1
+package: vnstat-2.13-1-x86_64.emperor.tar.zst, 131312 bytes, 9 files
+program: /usr/bin/vnstat --version gives 0: vnStat 2.13 by Teemu Toivola <tst at iki dot fi> (SQLite 3.55.0)
+program: /usr/bin/vnstatd --version gives 0: vnStat daemon 2.13 by Teemu Toivola <tst at iki dot fi> (SQLite 3.55.0)

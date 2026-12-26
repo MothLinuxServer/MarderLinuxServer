@@ -1,0 +1,7 @@
+status: ok
+version: 2.13.0-1
+package: atop-2.13.0-1-x86_64.emperor.tar.zst, 206010 bytes, 5 files
+program: /usr/bin/atop --version gives 1: /usr/bin/atop: invalid option -- '-'
+program: /usr/bin/atopacctd --version gives 1: Usage: atopacctd [-v|topdirectory]
+program: /usr/bin/atopconvert --version gives 1: /usr/bin/atopconvert: invalid option -- '-'
+program: /usr/bin/atopsar --version gives 1: /usr/bin/atopsar: invalid option -- '-'

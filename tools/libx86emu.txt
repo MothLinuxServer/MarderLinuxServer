@@ -1,0 +1,27 @@
+status: failed
+version: 3.7-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+no git repo
+cat: VERSION: No such file or directory
+no git repo
+cut: VERSION: No such file or directory
+no git repo
+cat: VERSION: No such file or directory
+no git repo
+cut: VERSION: No such file or directory
+gcc -c -O2 -pipe -fPIC -Wall api.c
+gcc -c -O2 -pipe -fPIC -Wall decode.c
+gcc -c -O2 -pipe -fPIC -Wall mem.c
+gcc -c -O2 -pipe -fPIC -Wall ops.c
+gcc -c -O2 -pipe -fPIC -Wall ops2.c
+gcc -c -O2 -pipe -fPIC -Wall prim_ops.c
+gcc -shared -Wl,-soname,libx86emu.so. api.o decode.o mem.o ops.o ops2.o prim_ops.o -o libx86emu.so. 
+ln: 'libx86emu.so.' and 'libx86emu.so.' are the same file
+make: *** [Makefile:47: libx86emu.so.] Error 1
+emperor-build: libx86emu: build failed
