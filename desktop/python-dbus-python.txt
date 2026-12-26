@@ -1,0 +1,3 @@
+status: ok
+version: 1.5.1-1
+package: python-dbus-python-1.5.1-1-x86_64.emperor.tar.zst, 104515 bytes, 34 files

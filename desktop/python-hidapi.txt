@@ -1,0 +1,3 @@
+status: ok
+version: 0.16.0-1
+package: python-hidapi-0.16.0-1-x86_64.emperor.tar.zst, 106520 bytes, 16 files
