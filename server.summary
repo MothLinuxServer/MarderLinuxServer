@@ -1,7 +1,10 @@
-commit 2268cc9a252ac022d8ab25f9c9a53a8cff297d3b
-ok 103, failed 1
+commit 9d40fc351275fabbb8b43c54ba5a783fa7f5b8e9
+ok 104, failed 4
 
-failed bird 3.1.6-1 failed at: build
+failed keepalived 2.3.4-1 failed at: test in a clean system
+failed mergerfs 2.41.1-1 failed at: build
+failed opensmtpd 7.9.0p0-1 failed at: test in a clean system
+failed snapraid 14.6-1 failed at: test in a clean system
 ok acme.sh 3.1.8-1 
 ok acpica 20250807-1 
 ok apparmor 4.1.8-2 
@@ -10,6 +13,7 @@ ok apparmor-utils 4.1.8-2
 ok audit 4.2.1-2 
 ok autoconf-archive 2026.11.11-1 
 ok autossh 1.4g-1 
+ok bird 3.1.6-2 
 ok borgbackup 1.4.5-2 
 ok buildah 1.46.1-1 
 ok capstone 5.0.9-1 

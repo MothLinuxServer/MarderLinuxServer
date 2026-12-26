@@ -1,0 +1,124 @@
+status: failed
+version: 7.9.0p0-1
+failed at: test in a clean system
+
+libtool: install: /usr/bin/install -c smtp /build/work/opensmtpd/stage/usr/bin/smtp
+make  install-exec-hook
+make[4]: Entering directory '/build/work/opensmtpd/build/mk/smtp'
+manpage=../../usr.sbin/smtpd/`echo smtp.1.out | sed 's/\.out$//'`; \
+if test "doc" = "man"; then \
+	/usr/bin/sed -e 's|/var/run/smtpd.sock|/var/run/smtpd.sock|g' -e 's|/usr/libexec|/usr/lib|g' -e 's|/etc/mail/|/etc/|g' ${manpage} | gawk -f ./../mdoc2man.awk > smtp.1.out; \
+else \
+	/usr/bin/sed -e 's|/var/run/smtpd.sock|/var/run/smtpd.sock|g' -e 's|/usr/libexec|/usr/lib|g' -e 's|/etc/mail/|/etc/|g' ${manpage} > smtp.1.out; \
+fi
+/usr/bin/mkdir -p /build/work/opensmtpd/stage/usr/share/man/man1
+/usr/bin/install -c -m 644 smtp.1.out		/build/work/opensmtpd/stage/usr/share/man/man1/smtp.1
+rm smtp.1.out
+make[4]: Leaving directory '/build/work/opensmtpd/build/mk/smtp'
+make[3]: Leaving directory '/build/work/opensmtpd/build/mk/smtp'
+make[2]: Leaving directory '/build/work/opensmtpd/build/mk/smtp'
+make[2]: Entering directory '/build/work/opensmtpd/build/mk'
+make[3]: Entering directory '/build/work/opensmtpd/build/mk'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/opensmtpd/build/mk'
+make[2]: Leaving directory '/build/work/opensmtpd/build/mk'
+make[1]: Leaving directory '/build/work/opensmtpd/build/mk'
+Making install in contrib
+make[1]: Entering directory '/build/work/opensmtpd/build/contrib'
+Making install in libexec
+make[2]: Entering directory '/build/work/opensmtpd/build/contrib/libexec'
+Making install in mail.local
+make[3]: Entering directory '/build/work/opensmtpd/build/contrib/libexec/mail.local'
+make[4]: Entering directory '/build/work/opensmtpd/build/contrib/libexec/mail.local'
+ /usr/bin/mkdir -p '/build/work/opensmtpd/stage/usr/lib/opensmtpd'
+ /usr/bin/mkdir -p '/build/work/opensmtpd/stage/usr/share/man/man8'
+  /bin/sh ../../../libtool   --mode=install /usr/bin/install -c mail.local '/build/work/opensmtpd/stage/usr/lib/opensmtpd'
+ /usr/bin/install -c -m 644 mail.local.8 '/build/work/opensmtpd/stage/usr/share/man/man8'
+libtool: install: /usr/bin/install -c mail.local /build/work/opensmtpd/stage/usr/lib/opensmtpd/mail.local
+make[4]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec/mail.local'
+make[3]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec/mail.local'
+Making install in lockspool
+make[3]: Entering directory '/build/work/opensmtpd/build/contrib/libexec/lockspool'
+make[4]: Entering directory '/build/work/opensmtpd/build/contrib/libexec/lockspool'
+ /usr/bin/mkdir -p '/build/work/opensmtpd/stage/usr/lib/opensmtpd'
+ /usr/bin/mkdir -p '/build/work/opensmtpd/stage/usr/share/man/man1'
+  /bin/sh ../../../libtool   --mode=install /usr/bin/install -c lockspool '/build/work/opensmtpd/stage/usr/lib/opensmtpd'
+ /usr/bin/install -c -m 644 lockspool.1 '/build/work/opensmtpd/stage/usr/share/man/man1'
+libtool: install: /usr/bin/install -c lockspool /build/work/opensmtpd/stage/usr/lib/opensmtpd/lockspool
+make  install-exec-hook
+make[5]: Entering directory '/build/work/opensmtpd/build/contrib/libexec/lockspool'
+chown root /build/work/opensmtpd/stage/usr/lib/opensmtpd/lockspool || true
+chmod 4555 /build/work/opensmtpd/stage/usr/lib/opensmtpd/lockspool || true
+make[5]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec/lockspool'
+make[4]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec/lockspool'
+make[3]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec/lockspool'
+Making install in encrypt
+make[3]: Entering directory '/build/work/opensmtpd/build/contrib/libexec/encrypt'
+make[4]: Entering directory '/build/work/opensmtpd/build/contrib/libexec/encrypt'
+make[4]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/opensmtpd/stage/usr/lib/opensmtpd'
+  /bin/sh ../../../libtool   --mode=install /usr/bin/install -c encrypt '/build/work/opensmtpd/stage/usr/lib/opensmtpd'
+libtool: install: /usr/bin/install -c encrypt /build/work/opensmtpd/stage/usr/lib/opensmtpd/encrypt
+make[4]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec/encrypt'
+make[3]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec/encrypt'
+make[3]: Entering directory '/build/work/opensmtpd/build/contrib/libexec'
+make[4]: Entering directory '/build/work/opensmtpd/build/contrib/libexec'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec'
+make[3]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec'
+make[2]: Leaving directory '/build/work/opensmtpd/build/contrib/libexec'
+make[2]: Entering directory '/build/work/opensmtpd/build/contrib'
+make[3]: Entering directory '/build/work/opensmtpd/build/contrib'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/opensmtpd/build/contrib'
+make[2]: Leaving directory '/build/work/opensmtpd/build/contrib'
+make[1]: Leaving directory '/build/work/opensmtpd/build/contrib'
+Making install in openbsd-compat
+make[1]: Entering directory '/build/work/opensmtpd/build/openbsd-compat'
+make[2]: Entering directory '/build/work/opensmtpd/build/openbsd-compat'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/opensmtpd/build/openbsd-compat'
+make[1]: Leaving directory '/build/work/opensmtpd/build/openbsd-compat'
+make[1]: Entering directory '/build/work/opensmtpd/build'
+make[2]: Entering directory '/build/work/opensmtpd/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/opensmtpd/build'
+make[1]: Leaving directory '/build/work/opensmtpd/build'
+/build/output/opensmtpd-7.9.0p0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  openssl 3.5.10-1
+  libevent 2.1.13-1
+  zlib 1.4-1
+  opensmtpd 7.9.0p0-1
+4 packages, 3.8 MB to fetch at most
+Installing openssl 3.5.10-1
+Installing libevent 2.1.13-1
+Installing zlib 1.4-1
+Installing opensmtpd 7.9.0p0-1
+Installed without conflicts.
+missing library: /usr/bin/smtp
+/usr/bin/smtp: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/smtpctl
+/usr/bin/smtpctl: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/bin/smtpd
+/usr/bin/smtpd: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/lib/opensmtpd/encrypt
+/usr/lib/opensmtpd/encrypt: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/lib/opensmtpd/lockspool
+/usr/lib/opensmtpd/lockspool: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/lib/opensmtpd/mail.lmtp
+/usr/lib/opensmtpd/mail.lmtp: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/lib/opensmtpd/mail.local
+/usr/lib/opensmtpd/mail.local: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/lib/opensmtpd/mail.maildir
+/usr/lib/opensmtpd/mail.maildir: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/lib/opensmtpd/mail.mboxfile
+/usr/lib/opensmtpd/mail.mboxfile: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+missing library: /usr/lib/opensmtpd/mail.mda
+/usr/lib/opensmtpd/mail.mda: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

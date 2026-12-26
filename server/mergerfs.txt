@@ -1,0 +1,124 @@
+status: failed
+version: 2.41.1-1
+failed at: build
+
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_setupmapping.cpp -o build/.objs/fuse_setupmapping.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_setxattr.cpp -o build/.objs/fuse_setxattr.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_statfs.cpp -o build/.objs/fuse_statfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_statx.cpp -o build/.objs/fuse_statx.cpp.o
+In file included from src/fuse_statfs.cpp:25:
+src/ugid.hpp:31:17: note: '#pragma message: using ugid_linux.hpp'
+   31 | #pragma message "using ugid_linux.hpp"
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+In file included from src/fuse_setxattr.cpp:29:
+src/ugid.hpp:31:17: note: '#pragma message: using ugid_linux.hpp'
+   31 | #pragma message "using ugid_linux.hpp"
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+src/fuse_statx.cpp:4:17: note: '#pragma message: statx supported'
+    4 | #pragma message "statx supported"
+      |                 ^~~~~~~~~~~~~~~~~
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_symlink.cpp -o build/.objs/fuse_symlink.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_syncfs.cpp -o build/.objs/fuse_syncfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_tmpfile.cpp -o build/.objs/fuse_tmpfile.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_truncate.cpp -o build/.objs/fuse_truncate.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_unlink.cpp -o build/.objs/fuse_unlink.cpp.o
+In file included from src/fuse_statx_supported.icpp:31,
+                 from src/fuse_statx.cpp:5:
+src/ugid.hpp:31:17: note: '#pragma message: using ugid_linux.hpp'
+   31 | #pragma message "using ugid_linux.hpp"
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+In file included from src/fuse_symlink.cpp:28:
+src/ugid.hpp:31:17: note: '#pragma message: using ugid_linux.hpp'
+   31 | #pragma message "using ugid_linux.hpp"
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+In file included from src/fuse_truncate.cpp:24:
+src/ugid.hpp:31:17: note: '#pragma message: using ugid_linux.hpp'
+   31 | #pragma message "using ugid_linux.hpp"
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_utimens.cpp -o build/.objs/fuse_utimens.cpp.o
+In file included from src/fuse_unlink.cpp:24:
+src/ugid.hpp:31:17: note: '#pragma message: using ugid_linux.hpp'
+   31 | #pragma message "using ugid_linux.hpp"
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/fuse_write.cpp -o build/.objs/fuse_write.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/gidcache.cpp -o build/.objs/gidcache.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/hw_cpu.cpp -o build/.objs/hw_cpu.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/ioprio.cpp -o build/.objs/ioprio.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/mempools.cpp -o build/.objs/mempools.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/mergerfs.cpp -o build/.objs/mergerfs.cpp.o
+In file included from src/fs_lutimens.hpp:21,
+                 from src/fuse_utimens.cpp:21:
+src/fs_utimensat.hpp:22:17: note: '#pragma message: using fs_utimensat_linux.hpp'
+   22 | #pragma message "using fs_utimensat_linux.hpp"
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from src/fuse_utimens.cpp:24:
+src/ugid.hpp:31:17: note: '#pragma message: using ugid_linux.hpp'
+   31 | #pragma message "using ugid_linux.hpp"
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/mergerfs_api.cpp -o build/.objs/mergerfs_api.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/mergerfs_collect_info.cpp -o build/.objs/mergerfs_collect_info.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/mergerfs_fsck.cpp -o build/.objs/mergerfs_fsck.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/num.cpp -o build/.objs/num.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/oom.cpp -o build/.objs/oom.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/option_parser.cpp -o build/.objs/option_parser.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policies.cpp -o build/.objs/policies.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_all.cpp -o build/.objs/policy_all.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_cache.cpp -o build/.objs/policy_cache.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_epall.cpp -o build/.objs/policy_epall.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_epff.cpp -o build/.objs/policy_epff.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_eplfs.cpp -o build/.objs/policy_eplfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_eplus.cpp -o build/.objs/policy_eplus.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_epmfs.cpp -o build/.objs/policy_epmfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_eppfrd.cpp -o build/.objs/policy_eppfrd.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_eprand.cpp -o build/.objs/policy_eprand.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_erofs.cpp -o build/.objs/policy_erofs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_ff.cpp -o build/.objs/policy_ff.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_lfs.cpp -o build/.objs/policy_lfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_lus.cpp -o build/.objs/policy_lus.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_mfs.cpp -o build/.objs/policy_mfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_msplfs.cpp -o build/.objs/policy_msplfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_msplus.cpp -o build/.objs/policy_msplus.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_mspmfs.cpp -o build/.objs/policy_mspmfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_msppfrd.cpp -o build/.objs/policy_msppfrd.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_newest.cpp -o build/.objs/policy_newest.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_pfrd.cpp -o build/.objs/policy_pfrd.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/policy_rand.cpp -o build/.objs/policy_rand.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/procfs.cpp -o build/.objs/procfs.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/resources.cpp -o build/.objs/resources.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/rnd.cpp -o build/.objs/rnd.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/state.cpp -o build/.objs/state.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/str.cpp -o build/.objs/str.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/to_string.cpp -o build/.objs/to_string.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 -c src/ugid.cpp -o build/.objs/ugid.cpp.o
+g++ -O2 -pipe -std=c++17 -MMD -MP -Isrc -Ilibfuse/include -DUSE_XATTR=1 -DUGID_USE_RWLOCK=0 -D_FILE_OFFSET_BITS=64 build/.objs/branch.cpp.o build/.objs/branches.cpp.o build/.objs/category.cpp.o build/.objs/config.cpp.o build/.objs/config_cachefiles.cpp.o build/.objs/config_flushonclose.cpp.o build/.objs/config_follow_symlinks.cpp.o build/.objs/config_gidcache.cpp.o build/.objs/config_inodecalc.cpp
+mergerfs MAKEFLAGS:  -j4 -- PREFIX=/usr DESTDIR=/build/work/mergerfs/stage
+make -C libfuse
+make[1]: Entering directory '/build/work/mergerfs/build/libfuse'
+libfuse MAKEFLAGS:  -j4 --jobserver-auth=fifo:/tmp/GMfifo16482 -- DESTDIR=/build/work/mergerfs/stage PREFIX=/usr
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/build/work/mergerfs/build/libfuse'
+cc -shared -fPIC -O2 -pipe -MMD -MP -o build/preload.so tools/preload.c
+mkdir -p "/build/work/mergerfs/stage/usr/share/man/man1"
+mkdir -p "/build/work/mergerfs/stage/usr/bin"
+install -v -m 0644 "man/mergerfs.1" "/build/work/mergerfs/stage/usr/share/man/man1/mergerfs.1"
+install -v -m 0755 "build/mergerfs" "/build/work/mergerfs/stage/usr/bin/mergerfs"
+'man/mergerfs.1' -> '/build/work/mergerfs/stage/usr/share/man/man1/mergerfs.1'
+'build/mergerfs' -> '/build/work/mergerfs/stage/usr/bin/mergerfs'
+ln -fs "mergerfs" "/build/work/mergerfs/stage/usr/bin/fsck.mergerfs"
+ln -fs "mergerfs" "/build/work/mergerfs/stage/usr/bin/mergerfs.collect-info"
+mkdir -p "/build/work/mergerfs/stage/usr/bin"
+make -C libfuse install
+make[1]: Entering directory '/build/work/mergerfs/build/libfuse'
+libfuse MAKEFLAGS:  -j4 --jobserver-auth=fifo:/tmp/GMfifo16482 -- DESTDIR=/build/work/mergerfs/stage PREFIX=/usr
+strip --strip-all build/mount.mergerfs
+strip --strip-all build/mergerfs-fusermount
+install -D build/mergerfs-fusermount "/build/work/mergerfs/stage/usr/bin/mergerfs-fusermount"
+install -D build/mount.mergerfs "/build/work/mergerfs/stage/sbin/mount.mergerfs"
+chown root:root "/build/work/mergerfs/stage/usr/bin/mergerfs-fusermount"
+chmod u+s "/build/work/mergerfs/stage/usr/bin/mergerfs-fusermount"
+make[1]: Leaving directory '/build/work/mergerfs/build/libfuse'
+mkdir -p "/build/work/mergerfs/stage/usr/lib/mergerfs"
+install -v -m 444 "build/preload.so" "/build/work/mergerfs/stage/usr/lib/mergerfs/preload.so"
+'build/preload.so' -> '/build/work/mergerfs/stage/usr/lib/mergerfs/preload.so'
+emperor-build: mergerfs: files in /sbin are not allowed

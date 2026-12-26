@@ -1,0 +1,124 @@
+status: failed
+version: 14.6-1
+failed at: test in a clean system
+
+checking for pthread_create... yes
+checking for library containing exp... -lm
+checking for eaccess... yes
+checking for faccessat... yes
+checking for sys/vfs.h... yes
+checking for sys/statfs.h... yes
+checking for gcc options needed to detect all undeclared functions... none needed
+checking whether statfs is declared... yes
+checking for statfs... yes
+checking for struct statfs.f_type... yes
+checking for struct statfs.f_fstypename... no
+checking for library containing blkid_probe_all... -lblkid
+checking for blkid/blkid.h... yes
+checking for blkid_devno_to_devname... yes
+checking for blkid_get_tag_value... yes
+checking whether byte ordering is bigendian... no
+checking whether gcc accepts -Wall... yes
+checking whether gcc accepts -Wextra... yes
+checking whether gcc accepts -Wuninitialized... yes
+checking whether gcc accepts -Wshadow... yes
+checking whether gcc accepts -Wno-zero-length-bounds... yes
+checking for sse2... yes
+checking for ssse3... yes
+checking for sse42... yes
+checking for avx2... yes
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating pkg/snapraid.info
+config.status: creating pkg/control
+config.status: creating pkg/snapraid.spec
+config.status: creating pkg/.PKGINFO
+config.status: creating pkg/PKGBUILD
+config.status: creating pkg/.SRCINFO
+config.status: creating makeslackware.sh
+config.status: creating makeslackdist.sh
+config.status: creating pkg/snapraid.SlackBuild
+config.status: creating makedeb.sh
+config.status: creating makerpm.sh
+config.status: creating makearch.sh
+config.status: creating makearchdist.sh
+config.status: creating config.h
+configure: WARNING: unrecognized options: --disable-static
+make  all-am
+make[1]: Entering directory '/build/work/snapraid/build'
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/raid.o raid/raid.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/check.o raid/check.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/module.o raid/module.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/tables.o raid/tables.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/int.o raid/int.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/x86.o raid/x86.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/intz.o raid/intz.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/x86z.o raid/x86z.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/helper.o raid/helper.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/memory.o raid/memory.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/test.o raid/test.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o raid/tag.o raid/tag.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o tommyds/tommy.o tommyds/tommy.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/main.o cmdline/main.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/snapraid.o cmdline/snapraid.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/io.o cmdline/io.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/bw.o cmdline/bw.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/util.o cmdline/util.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/stream.o cmdline/stream.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/support.o cmdline/support.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/elem.o cmdline/elem.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/state.o cmdline/state.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/scan.o cmdline/scan.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/sync.o cmdline/sync.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/check.o cmdline/check.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/dry.o cmdline/dry.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/rehash.o cmdline/rehash.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/scrub.o cmdline/scrub.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/status.o cmdline/status.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/dup.o cmdline/dup.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/list.o cmdline/list.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/pool.o cmdline/pool.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/parity.o cmdline/parity.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/locate.o cmdline/locate.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/handle.o cmdline/handle.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/touch.o cmdline/touch.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/device.o cmdline/device.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/selftest.o cmdline/selftest.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/speed.o cmdline/speed.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/import.o cmdline/import.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/search.o cmdline/search.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/thermal.o cmdline/thermal.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/mingw.o cmdline/mingw.c
+gcc -DHAVE_CONFIG_H -I.  -DSYSCONFDIR="\"/etc\""   -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds -c -o cmdline/unix.o cmdline/unix.c
+gcc  -O2 -pipe -fno-omit-frame-pointer -rdynamic -fno-common -pthread -Wall -Wextra -Wuninitialized -Wshadow -Wno-zero-length-bounds   -o snapraid raid/raid.o raid/check.o raid/module.o raid/tables.o raid/int.o raid/x86.o raid/intz.o raid/x86z.o raid/helper.o raid/memory.o raid/test.o raid/tag.o tommyds/tommy.o cmdline/main.o cmdline/snapraid.o cmdline/io.o cmdline/bw.o cmdline/util.o cmdline/stre
+make[1]: Leaving directory '/build/work/snapraid/build'
+make[1]: Entering directory '/build/work/snapraid/build'
+ /usr/bin/mkdir -p '/build/work/snapraid/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/snapraid/stage/usr/share/man/man1'
+  /usr/bin/install -c snapraid '/build/work/snapraid/stage/usr/bin'
+ /usr/bin/install -c -m 644 doc/snapraid.1 doc/snapraid_log.1 '/build/work/snapraid/stage/usr/share/man/man1'
+make  install-data-hook
+make[2]: Entering directory '/build/work/snapraid/build'
+for lang in de es fr it ja ko pl pt ro ru sv uk zh; do \
+	mkdir -p /build/work/snapraid/stage/usr/share/man/$lang/man1; \
+	/usr/bin/install -c -m 644 ./doc/snapraid-$lang.1 /build/work/snapraid/stage/usr/share/man/$lang/man1/snapraid.1; \
+done
+
+==================================================================
+ SnapRAID CLI installation complete!
+==================================================================
+
+make[2]: Leaving directory '/build/work/snapraid/build'
+make[1]: Leaving directory '/build/work/snapraid/build'
+/build/output/snapraid-14.6-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  snapraid 14.6-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing snapraid 14.6-1
+Installed without conflicts.
+missing library: /usr/bin/snapraid
+/usr/bin/snapraid: error while loading shared libraries: libblkid.so.1: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
