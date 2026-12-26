@@ -1,7 +1,8 @@
-commit a70c645e7a32e0bf56c70da6048386b9ae8da643
-ok 99, failed 1
+commit f8c1eb5cf37f466bdd12f59d0bb322be2ff322e5
+ok 101, failed 2
 
-failed the-silver-searcher 2.2.0-3 failed at: build
+failed tarlz 0.33-1 failed at: build
+failed unshield 1.6.2-1 failed at: test in a clean system
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
@@ -10,6 +11,7 @@ ok bmon 5.0-1
 ok bzip3 1.5.5-2 
 ok cabextract 1.12-2 
 ok ck 0.7.2-1 
+ok clzip 1.16-1 
 ok cmatrix 2.0-1 
 ok colordiff 1.0.22-3 
 ok confuse 3.4-1 
@@ -63,6 +65,7 @@ ok nnn 5.2-1
 ok parallel 20261022-4 
 ok partclone 0.3.56-4 
 ok pass 1.7.4-2 
+ok pdlzip 1.15-1 
 ok perl-io-tty 1.20-1 
 ok perl-ipc-run 20260402.0-1 
 ok perl-timedate 2.40-1 

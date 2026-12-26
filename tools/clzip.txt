@@ -1,0 +1,4 @@
+status: ok
+version: 1.16-1
+package: clzip-1.16-1-x86_64.emperor.tar.zst, 87832 bytes, 4 files
+program: /usr/bin/clzip --version gives 0: clzip 1.16

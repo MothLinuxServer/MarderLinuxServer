@@ -1,0 +1,4 @@
+status: ok
+version: 1.15-1
+package: pdlzip-1.15-1-x86_64.emperor.tar.zst, 44132 bytes, 3 files
+program: /usr/bin/pdlzip --version gives 0: pdlzip 1.15
