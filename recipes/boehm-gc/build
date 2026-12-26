@@ -1,0 +1,3 @@
+./configure $options --enable-cplusplus --enable-threads=posix --disable-static
+make -j "$JOBS"
+make DESTDIR="$1" install

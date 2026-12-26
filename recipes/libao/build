@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --enable-alsa --disable-pulse --disable-esd --disable-nas
+make -j "$JOBS"
+make DESTDIR="$1" install
