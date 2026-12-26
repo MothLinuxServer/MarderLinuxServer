@@ -1,2 +1,0 @@
-make -C crawl-ref/source -j "$JOBS" prefix=/usr LUA_PACKAGE=lua5.4 BUILD_LUA= CONTRIBS= USE_LUAJIT= CFOTHERS="$CXXFLAGS -DLUA_COMPAT_OPENLIB=1"
-make -C crawl-ref/source prefix=/usr LUA_PACKAGE=lua5.4 BUILD_LUA= CONTRIBS= USE_LUAJIT= DESTDIR="$1" prefix_fp= bin_prefix="$1/usr/bin" install

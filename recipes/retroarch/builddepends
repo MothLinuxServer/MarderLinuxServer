@@ -3,3 +3,4 @@ pkgconf
 sdl2-compat
 libglvnd
 libpulse
+fontconfig

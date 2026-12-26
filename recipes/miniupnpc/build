@@ -1,3 +1,5 @@
 cmake -S . -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DUPNPC_BUILD_SHARED=ON -DUPNPC_BUILD_STATIC=OFF -DUPNPC_BUILD_SAMPLE=OFF
 cmake --build build
 DESTDIR="$1" cmake --install build
+
+rm -f "$1/usr/bin/external-ip.sh"

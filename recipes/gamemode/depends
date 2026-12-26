@@ -3,3 +3,4 @@ systemd-libs
 inih
 glibc
 bash
+coreutils
