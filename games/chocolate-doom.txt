@@ -1,0 +1,6 @@
+status: failed
+version: 3.1.1-1
+failed at: check of the recipe
+
+== check of the recipe
+chocolate-doom: there is no recipe sdl2 in depends

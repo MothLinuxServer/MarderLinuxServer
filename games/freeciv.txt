@@ -1,5 +1,5 @@
 status: failed
-version: 3.2.6-1
+version: 3.2.6-2
 failed at: build
 
 == check of the recipe
@@ -19,7 +19,7 @@ Source dir: /build/work/freeciv/build
 Build dir: /build/work/freeciv/build/build
 Build type: native build
 
-meson.build:2:0: ERROR: Value "enabled" (of type "string") for option "syslua" is not one of the choices. Possible choices are (as string): "try", "true", "false".
+meson.build:2:0: ERROR: Option "nls" value disabled is not boolean (true or false).
 
 A full log can be found at /build/work/freeciv/build/build/meson-logs/meson-log.txt
 emperor-build: freeciv: build failed

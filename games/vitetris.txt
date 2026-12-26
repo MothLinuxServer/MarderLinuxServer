@@ -1,0 +1,124 @@
+status: failed
+version: 0.59.1-1
+failed at: build
+
+./src-conf.sh def NO_BLOCKSTYLES -z y
+./src-conf.sh lib netw y
+./src-conf.sh def SOCKET y
+./src-conf.sh def INET y
+./src-conf.sh obj inet y
+./src-conf.sh def TTY_SOCKET "y" -a y
+./src-conf.sh obj tty_socket "y" -a y
+./src-conf.sh set DHISCORE_FILENAME "-D'HISCORE_FILENAME=\"\"'" 
+./src-conf.sh def PCTIMER 
+./src-conf.sh obj pctimer 
+cd src; make tetris
+make[1]: Entering directory '/build/work/vitetris/build/src'
+cc -O2 -pipe  -I. -DTWOPLAYER=1 -DSOCKET=1 -DINET=1 -DTTY_SOCKET=1  -DTERM_RESIZING=1   -c main.c
+cc -O2 -pipe  -I. -DTWOPLAYER=1 -DJOYSTICK=1   -DSOCKET=1 -DINET=1 -DTTY_SOCKET=1    -c cmdline.c
+cc -O2 -pipe  -I. -DTWOPLAYER=1 -DJOYSTICK=1   -c cfgfile.c 
+cc -O2 -pipe  -c options.c
+cfgfile.c: In function 'readopt':
+cfgfile.c:89:23: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   89 |                 if (p = strchr(line, '=')) {
+      |                       ^
+cfgfile.c: In function 'read_tetrom_color':
+cfgfile.c:218:15: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  218 |         if (p = strchr(tcolor_keys, key[0]))
+      |               ^
+cc -O2 -pipe  -I.  -c hiscore.c 
+hiscore.c: In function 'encodehiscore_name':
+hiscore.c:48:28: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   48 |                 else if (p = strchr(last_chars, c))
+      |                            ^
+In function 'decodehiscore_name',
+    inlined from 'decodehiscore' at hiscore.c:183:10:
+hiscore.c:144:17: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  144 |         dest[i] = '\0';
+      |         ~~~~~~~~^~~~~~
+In file included from hiscore.c:3:
+hiscore.h: In function 'decodehiscore':
+hiscore.h:5:14: note: at offset 8 into destination object 'name' of size 8
+    5 |         char name[8];
+      |              ^~~~
+cc -O2 -pipe  -c lang.c
+cc -O2 -pipe     -c timer.c
+cc -O2 -pipe     -c focus.c
+make -Cgame
+make[2]: Entering directory '/build/work/vitetris/build/src/game'
+cc -O2 -pipe  -I..  -c tetris.c
+cc -O2 -pipe  -I.. -DSOCKET=1 -c tetris2p.c
+cc -O2 -pipe  -I.. -DTWOPLAYER=1 -DJOYSTICK=1 -DSOCKET=1  -c game.c
+cc -O2 -pipe  -c wonlost.c
+make -Cmenu
+make[2]: Entering directory '/build/work/vitetris/build/src/menu'
+cc -O2 -pipe   -c menucore.c 
+make -Cnetw
+make[2]: Entering directory '/build/work/vitetris/build/src/netw'
+cc -O2 -pipe  -I.. -c socket.c
+cc -O2 -pipe   -c dropdown.c
+cc -O2 -pipe  -I.. -c comm.c
+cc -O2 -pipe  -DTWOPLAYER=1 -DJOYSTICK=1  -c inputset.c
+cc -O2 -pipe  -I.. -c inet.c
+cc -O2 -pipe  -DTWOPLAYER=1   -c inputdev.c
+make -Cinput unixterm
+make[2]: Entering directory '/build/work/vitetris/build/src/input'
+cc -O2 -pipe  -I.. -DTWOPLAYER=1 -DJOYSTICK=1 -DSOCKET=1 -DTTY_SOCKET=1  -DTERM_RESIZING=1   -c input.c
+cc -O2 -pipe  -I.. -DTWOPLAYER=1 -DJOYSTICK=1 -DSOCKET=1 -c gamemenu.c
+cc -O2 -pipe       -c tty_socket.c
+ar rs game.a tetris.o tetris2p.o game.o wonlost.o
+ar: creating game.a
+make[2]: Leaving directory '/build/work/vitetris/build/src/game'
+cc -O2 -pipe       -c gm_2p.c
+tty_socket.c: In function 'add_2p_tty':
+tty_socket.c:128:13: error: implicit declaration of function 'time' [-Wimplicit-function-declaration]
+  128 |         if (time(NULL) - st.st_mtime > 3600) {
+      |             ^~~~
+tty_socket.c:16:1: note: 'time' is defined in header '<time.h>'; this is probably fixable by adding '#include <time.h>'
+   15 | #include "internal.h"
+  +++ |+#include <time.h>
+   16 | 
+make -Cdraw
+make[2]: *** [Makefile:26: tty_socket.o] Error 1
+make[2]: Leaving directory '/build/work/vitetris/build/src/netw'
+make[1]: *** [Makefile:62: netwa] Error 2
+make[1]: *** Waiting for unfinished jobs....
+cc -O2 -pipe  -I.. -DTWOPLAYER=1   -c keyboard.c
+make[2]: Entering directory '/build/work/vitetris/build/src/draw'
+cc -O2 -pipe  -I.. -DTWOPLAYER=1 -DSOCKET=1 -c draw.c
+cc -O2 -pipe       -c draw_menu.c
+cc -O2 -pipe  -I.. -c gm_sock.c
+cc -O2 -pipe  -I.. -c draw2p.c
+cc -O2 -pipe       -c draw2p_menu.c
+cc -O2 -pipe  -c joystick.c
+cc -O2 -pipe  -c playerin.c
+cc -O2 -pipe  -I.. -c hslist.c
+cc -O2 -pipe  -I.. -c gameover.c
+cc -O2 -pipe  -DJOYSTICK=1 -DSOCKET=1 -c inp_unixterm.c
+gameover.c: In function 'hiscore_editname':
+gameover.c:94:28: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   94 |                 else if (p = strchr(lat1_chars_small, k))
+      |                            ^
+cc -O2 -pipe  -I.. -c startup.c -DINET=1
+ar rs draw.a draw.o draw_menu.o draw2p.o draw2p_menu.o
+ar: creating draw.a
+make[2]: Leaving directory '/build/work/vitetris/build/src/draw'
+cc -O2 -pipe  -DTWOPLAYER=1 -c escseq.c
+cc -O2 -pipe   -c invit.c
+cc -O2 -pipe  -I.. -c select.c
+cc -O2 -pipe  -c joylinux.c
+cc -O2 -pipe   -c netplay.c
+cc -O2 -pipe  -DTWOPLAYER=1  -c optsmenu.c
+netplay.c:20:8: error: return type defaults to 'int' [-Wimplicit-int]
+   20 | static init_field(char *str, const char *val, int maxlen)
+      |        ^~~~~~~~~~
+make[2]: *** [Makefile:59: netplay.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: Leaving directory '/build/work/vitetris/build/src/menu'
+make[1]: *** [Makefile:60: menua] Error 2
+rm -f input.a
+ar rcs input.a input.o keyboard.o joystick.o playerin.o inp_unixterm.o escseq.o select.o joylinux.o
+make[2]: Leaving directory '/build/work/vitetris/build/src/input'
+make[1]: Leaving directory '/build/work/vitetris/build/src'
+make: *** [Makefile:18: build] Error 2
+emperor-build: vitetris: build failed

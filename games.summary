@@ -1,8 +1,10 @@
-commit 55376a18a0369be4fbd3091e0b5cc219f9e0894f
-ok 60, failed 2
+commit fa21e92220ce3b64161fa954c10cdf9d0034ea36
+ok 61, failed 4
 
-failed freeciv 3.2.6-1 failed at: build
-failed moon-buggy 1.0.51-2 failed at: build
+failed chocolate-doom 3.1.1-1 failed at: check of the recipe
+failed crawl 0.34.1-1 failed at: check of the recipe
+failed freeciv 3.2.6-2 failed at: build
+failed vitetris 0.59.1-1 failed at: build
 ok angband 4.2.5-2 
 ok bastet 0.43.2-1 
 ok bsd-games 3.3-2 
@@ -41,6 +43,7 @@ ok libxvmc 1.0.15-1
 ok mangohud 0.8.4-2 
 ok mgba 0.10.5-2 
 ok miniupnpc 2.3.5-1 
+ok moon-buggy 1.0.51-3 
 ok mpg123 1.33.7-1 
 ok nbsdgames 6.0.3-1 
 ok nethack 5.0.0-5 
