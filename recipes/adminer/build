@@ -1,0 +1,10 @@
+python3 -m zipfile -e "$SOURCES/adminer-$version.zip" unpack
+cd "unpack/adminer-$version"
+php compile.php
+php compile.php editor
+install -Dm644 "adminer-$version.php" "$1/usr/share/webapps/adminer/index.php"
+install -Dm644 "editor-$version.php" "$1/usr/share/webapps/adminer-editor/index.php"
+install -Dm644 LICENSE "$1/usr/share/licenses/adminer/LICENSE"
+for file in plugins/*.php; do install -Dm644 "$file" "$1/usr/share/adminer/$file"; done
+for file in plugins/drivers/*.php; do install -Dm644 "$file" "$1/usr/share/adminer/$file"; done
+install -Dm644 designs/adminer-dark/adminer-dark.css "$1/usr/share/adminer/designs/adminer-dark/adminer-dark.css"
