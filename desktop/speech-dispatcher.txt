@@ -1,15 +1,11 @@
 status: failed
-version: 0.12.1-4
+version: 0.12.1-5
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-  elfutils 0.197-1
-  pcre2 10.50-1
-  glib 2.90.3-1
   libdotconf 1.4.1-1
   libsndfile 1.2.2-1
-  dbus 1.16.6-2
   libpulse 17.0-1
   alsa-topology-conf 1.2.5.1-1
   alsa-ucm-conf 1.2.16.1-1
@@ -17,13 +13,9 @@ failed at: packages for building
   pcaudiolib 1.3-2
   libsonic 0.2.0_p20260314-1
   espeak-ng 1.52.0-3
-13 packages, 17.3 MB to fetch at most
-Fetching elfutils 0.197-1
-Fetching pcre2 10.50-1
-Fetching glib 2.90.3-1
+9 packages, 10.4 MB to fetch at most
 Fetching libdotconf 1.4.1-1
 Fetching libsndfile 1.2.2-1
-Fetching dbus 1.16.6-2
 Fetching libpulse 17.0-1
 Fetching alsa-topology-conf 1.2.5.1-1
 Fetching alsa-ucm-conf 1.2.16.1-1

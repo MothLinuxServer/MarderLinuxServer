@@ -1,0 +1,3 @@
+status: ok
+version: 2.19.0-1
+package: python-babel-2.19.0-1-any.emperor.tar.zst, 8374410 bytes, 1181 files

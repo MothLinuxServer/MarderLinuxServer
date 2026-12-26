@@ -1,5 +1,5 @@
-commit ed9422c298156c5ac9fe7524078a1a3a444ab6aa
-ok 193, failed 48
+commit a58e09f03bdce422562039ddb479a65aa7a47649
+ok 196, failed 49
 
 failed exo 4.20.0-2 failed at: packages for building
 failed garcon 4.20.0-2 failed at: packages for building
@@ -12,9 +12,10 @@ failed libgee 0.20.8-1 failed at: build
 failed libgtop 2.41.5-3 failed at: packages for building
 failed libxfce4ui 4.20.1-2 failed at: packages for building
 failed mousepad 0.7.1-1 failed at: packages for building
+failed orca 51.2-1 failed at: packages for building
 failed python-cssselect 1.6.0-2 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
-failed speech-dispatcher 0.12.1-4 failed at: packages for building
+failed speech-dispatcher 0.12.1-5 failed at: packages for building
 failed thunar 4.20.8-2 failed at: packages for building
 failed thunar-archive-plugin 0.6.0-1 failed at: packages for building
 failed thunar-media-tags-plugin 0.6.0-1 failed at: packages for building
@@ -171,6 +172,7 @@ ok poppler-data 0.4.12-1
 ok portaudio 19.7.0-2 
 ok portmidi 2.0.4-1 
 ok potrace 1.16-1 
+ok python-babel 2.19.0-1 
 ok python-dasbus 1.7-1 
 ok python-dbus-python 1.5.1-1 
 ok python-evdev 2.0.0-1 
@@ -183,12 +185,14 @@ ok python-pip 26.2.1-2
 ok python-pluggy 1.6.0-3 
 ok python-poetry-core 2.5.0-1 
 ok python-psutil 7.2.2-2 
+ok python-pyatspi 2.58.2-1 
 ok python-pycairo 1.28.0-1 
 ok python-pygobject 3.58.2-2 
 ok python-pyproject-metadata 0.12.1-1 
 ok python-pyudev 0.24.5-1 
 ok python-pyusb 1.3.1-2 
 ok python-pyxdg 0.28-1 
+ok python-setproctitle 1.3.8-1 
 ok python-setuptools 84.0.0-4 
 ok python-setuptools-scm 9.2.2-2 
 ok python-tomlkit 0.15.3-1 
