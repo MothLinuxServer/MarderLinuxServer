@@ -1,18 +1,15 @@
-commit a58e09f03bdce422562039ddb479a65aa7a47649
-ok 196, failed 49
+commit 2ea43fbe68302c4b721f19e5289653c75a319b0e
+ok 197, failed 46
 
 failed exo 4.20.0-2 failed at: packages for building
 failed garcon 4.20.0-2 failed at: packages for building
 failed ghostscript 10.08.0-5 failed at: packages for building
-failed gnome-chess 50.1-1 failed at: packages for building
-failed gnome-mahjongg 51.2-1 failed at: packages for building
-failed gnome-mines 50.0-1 failed at: packages for building
-failed libadwaita 1.10.0-1 failed at: build
-failed libgee 0.20.8-1 failed at: build
+failed gnome-chess 50.1-2 failed at: build
+failed gnome-mahjongg 51.2-2 failed at: build
+failed gnome-mines 50.0-2 failed at: build
 failed libgtop 2.41.5-3 failed at: packages for building
 failed libxfce4ui 4.20.1-2 failed at: packages for building
 failed mousepad 0.7.1-1 failed at: packages for building
-failed orca 51.2-1 failed at: packages for building
 failed python-cssselect 1.6.0-2 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
 failed speech-dispatcher 0.12.1-5 failed at: packages for building
@@ -86,11 +83,13 @@ ok glu 9.0.3-3
 ok gobject-introspection 1.86.0-2 
 ok gparted 1.8.1-1 
 ok graphene 1.10.8-1 
+ok graphene-introspection 1.10.8-1 
 ok graphicsmagick 1.3.50-2 
 ok gsettings-desktop-schemas 51.0-1 
 ok gspell 1.14.6-3 
 ok gtk3-introspection 3.24.52-3 
 ok gtk4 4.24.2-2 
+ok gtk4-introspection 4.24.2-1 
 ok gtkmm3 3.24.11-1 
 ok gtkmm4 4.24.0-1 
 ok gtksourceview4 4.8.4-3 
@@ -114,6 +113,7 @@ ok jetbrains-mono 2.304-1
 ok kanshi 1.9.0-1 
 ok lame 3.100-1 
 ok lib2geom 1.4-3 
+ok libadwaita 1.10.0-2 
 ok libbluray 1.5.0-1 
 ok libcdr 0.1.9-3 
 ok libdotconf 1.4.1-1 
@@ -121,6 +121,7 @@ ok libdvdnav 6.1.1-1
 ok libdvdread 6.1.3-1 
 ok liberation-fonts 2.1.5-1 
 ok libexif 0.6.26-1 
+ok libgee 0.20.8-2 
 ok libid3tag 0.16.4-1 
 ok liblouis 3.40.0-2 
 ok libmaxminddb 1.13.3-1 
@@ -172,7 +173,6 @@ ok poppler-data 0.4.12-1
 ok portaudio 19.7.0-2 
 ok portmidi 2.0.4-1 
 ok potrace 1.16-1 
-ok python-babel 2.19.0-1 
 ok python-dasbus 1.7-1 
 ok python-dbus-python 1.5.1-1 
 ok python-evdev 2.0.0-1 
@@ -185,14 +185,12 @@ ok python-pip 26.2.1-2
 ok python-pluggy 1.6.0-3 
 ok python-poetry-core 2.5.0-1 
 ok python-psutil 7.2.2-2 
-ok python-pyatspi 2.58.2-1 
 ok python-pycairo 1.28.0-1 
 ok python-pygobject 3.58.2-2 
 ok python-pyproject-metadata 0.12.1-1 
 ok python-pyudev 0.24.5-1 
 ok python-pyusb 1.3.1-2 
 ok python-pyxdg 0.28-1 
-ok python-setproctitle 1.3.8-1 
 ok python-setuptools 84.0.0-4 
 ok python-setuptools-scm 9.2.2-2 
 ok python-tomlkit 0.15.3-1 

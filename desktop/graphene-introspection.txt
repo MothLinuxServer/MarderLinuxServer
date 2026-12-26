@@ -1,0 +1,3 @@
+status: ok
+version: 1.10.8-1
+package: graphene-introspection-1.10.8-1-x86_64.emperor.tar.zst, 47411 bytes, 3 files

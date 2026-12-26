@@ -1,3 +1,0 @@
-status: ok
-version: 2.58.2-1
-package: python-pyatspi-2.58.2-1-x86_64.emperor.tar.zst, 92788 bytes, 50 files

@@ -1,7 +1,59 @@
 status: failed
-version: 50.0-1
-failed at: packages for building
+version: 50.0-2
+failed at: build
 
 == check of the recipe
 == packages for building
-libadwaita is not installed
+  librsvg 2.63.5-1
+1 packages, 2.2 MB to fetch at most
+Fetching librsvg 2.63.5-1
+Installing librsvg 2.63.5-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/gnome-mines/build
+Build dir: /build/work/gnome-mines/build/build
+Build type: native build
+Project name: gnome-mines
+Project version: 50.0
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Vala compiler for the host machine: valac (valac 0.56.19)
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gee-0.8 found: YES 0.20.8
+Run-time dependency gtk4 found: YES 4.24.2
+Run-time dependency libadwaita-1 found: YES 1.10.0
+Run-time dependency librsvg-2.0 found: YES 2.63.5
+
+Executing subproject libgnome-games-support for machine: host 
+
+libgnome-games-support| Project name: libgnome-games-support
+libgnome-games-support| Project version: 3.0.0
+libgnome-games-support| C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+libgnome-games-support| C linker for the host machine: cc ld.bfd 2.47.20260726
+libgnome-games-support| Vala compiler for the host machine: valac (valac 0.56.19)
+libgnome-games-support| Dependency libadwaita-1 for host machine found: YES 1.10.0 (cached)
+libgnome-games-support| Run-time dependency gio-2.0 found: YES 2.90.3
+libgnome-games-support| Dependency glib-2.0 for host machine found: YES 2.90.3 (cached)
+libgnome-games-support| Dependency gtk4 for host machine found: YES 4.24.2 (cached)
+libgnome-games-support| Program msgfmt found: YES (/usr/bin/msgfmt)
+libgnome-games-support| Program msginit found: YES (/usr/bin/msginit)
+libgnome-games-support| Program msgmerge found: YES (/usr/bin/msgmerge)
+libgnome-games-support| Program xgettext found: YES (/usr/bin/xgettext)
+libgnome-games-support| Build targets in project: 62
+libgnome-games-support| Subproject libgnome-games-support finished.
+
+Library m found: YES
+Configuring org.gnome.Mines.service using configuration
+Program desktop-file-validate found: NO
+Program appstreamcli found: NO
+Program itstool found: NO
+
+help/meson.build:1:6: ERROR: Program 'itstool' not found or not executable
+
+A full log can be found at /build/work/gnome-mines/build/build/meson-logs/meson-log.txt
+emperor-build: gnome-mines: build failed

@@ -1,7 +1,56 @@
 status: failed
-version: 50.1-1
-failed at: packages for building
+version: 50.1-2
+failed at: build
 
 == check of the recipe
 == packages for building
-libadwaita is not installed
+  librsvg 2.63.5-1
+1 packages, 2.2 MB to fetch at most
+Fetching librsvg 2.63.5-1
+Installing librsvg 2.63.5-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/gnome-chess/build
+Build dir: /build/work/gnome-chess/build/build
+Build type: native build
+Project name: gnome-chess
+Project version: 50.1
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Vala compiler for the host machine: valac (valac 0.56.19)
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gio-unix-2.0 found: YES 2.90.3
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gmodule-2.0 found: YES 2.90.3
+Run-time dependency gtk4 found: YES 4.24.2
+Run-time dependency libadwaita-1 found: YES 1.10.0
+Run-time dependency librsvg-2.0 found: YES 2.63.5
+Run-time dependency pangocairo found: YES 1.59.0
+Library m found: YES
+Library posix found: YES
+Configuring config.h using configuration
+Run-time dependency gio-2.0 found: YES 2.90.3
+Program /usr/bin/glib-compile-schemas found: YES (/usr/bin/glib-compile-schemas)
+Program gtk4-update-icon-cache found: YES (/usr/bin/gtk4-update-icon-cache)
+Program update-desktop-database found: NO
+WARNING: Program update-desktop-database was not found, installation without DESTDIR will fail
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program desktop-file-validate found: NO
+Configuring org.gnome.Chess.service using configuration
+Program appstreamcli found: NO
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Program itstool found: NO
+
+help/meson.build:22:6: ERROR: Program 'itstool' not found or not executable
+
+A full log can be found at /build/work/gnome-chess/build/build/meson-logs/meson-log.txt
+emperor-build: gnome-chess: build failed

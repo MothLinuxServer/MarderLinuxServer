@@ -1,7 +1,124 @@
 status: failed
-version: 51.2-1
-failed at: packages for building
+version: 51.2-2
+failed at: build
 
-== check of the recipe
-== packages for building
-libadwaita is not installed
+ 2398 |         Match** _tmp2_;
+      |                 ^~~~~~
+tests/test-game.p/game.c:2396:14: warning: variable '_matches_size_' set but not used [-Wunused-but-set-variable=]
+ 2396 |         gint _matches_size_;
+      |              ^~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_find_matches':
+tests/test-game.p/game.c:2603:46: warning: unused variable '_match_collection_size_' [-Wunused-variable]
+ 2603 |                                         gint _match_collection_size_ = 0;
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c:2589:41: warning: variable '_tmp10_' set but not used [-Wunused-but-set-variable=]
+ 2589 |                                 Match** _tmp10_;
+      |                                         ^~~~~~~
+tests/test-game.p/game.c:2586:38: warning: variable '_submatches_size_' set but not used [-Wunused-but-set-variable=]
+ 2586 |                                 gint _submatches_size_;
+      |                                      ^~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c:2571:22: warning: unused variable '_t_collection_size_' [-Wunused-variable]
+ 2571 |                 gint _t_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_find_matches_for_tile':
+tests/test-game.p/game.c:2735:22: warning: unused variable '_t_collection_size_' [-Wunused-variable]
+ 2735 |                 gint _t_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_redraw_all_tiles':
+tests/test-game.p/game.c:2814:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 2814 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_complete':
+tests/test-game.p/game.c:3308:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 3308 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_can_shuffle':
+tests/test-game.p/game.c:3356:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 3356 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_can_redo':
+tests/test-game.p/game.c:3407:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 3407 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_all_tiles_unblocked':
+tests/test-game.p/game.c:3473:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
+ 3473 |                 gint _tile_collection_size_ = 0;
+      |                      ^~~~~~~~~~~~~~~~~~~~~~
+tests/test-game.p/game.c: In function 'game_get_n_tiles':
+tests/test-game.p/game.c:3510:16: warning: variable '_tmp0_' set but not used [-Wunused-but-set-variable=]
+ 3510 |         Tile** _tmp0_;
+      |                ^~~~~~
+tests/test-game.p/game.c: In function 'game_iterator_next':
+tests/test-game.p/game.c:3610:16: warning: variable '_tmp1_' set but not used [-Wunused-but-set-variable=]
+ 3610 |         Tile** _tmp1_;
+      |                ^~~~~~
+tests/test-game.p/game.c: In function 'game_iterator_get':
+tests/test-game.p/game.c:3626:14: warning: variable '_tmp1__length1' set but not used [-Wunused-but-set-variable=]
+ 3626 |         gint _tmp1__length1;
+      |              ^~~~~~~~~~~~~~
+[108/124] Compiling C object tests/test-map.p/meson-generated_test-map.c.o
+tests/test-map.p/test-map.c: In function 'test_load_maps':
+tests/test-map.p/test-map.c:470:14: warning: variable '_tmp175__length2' set but not used [-Wunused-but-set-variable=]
+  470 |         gint _tmp175__length2;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:469:14: warning: variable '_tmp175__length1' set but not used [-Wunused-but-set-variable=]
+  469 |         gint _tmp175__length1;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:451:14: warning: variable '_tmp158__length2' set but not used [-Wunused-but-set-variable=]
+  451 |         gint _tmp158__length2;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:450:14: warning: variable '_tmp158__length1' set but not used [-Wunused-but-set-variable=]
+  450 |         gint _tmp158__length1;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:432:14: warning: variable '_tmp141__length2' set but not used [-Wunused-but-set-variable=]
+  432 |         gint _tmp141__length2;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:431:14: warning: variable '_tmp141__length1' set but not used [-Wunused-but-set-variable=]
+  431 |         gint _tmp141__length1;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:413:14: warning: variable '_tmp124__length2' set but not used [-Wunused-but-set-variable=]
+  413 |         gint _tmp124__length2;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:412:14: warning: variable '_tmp124__length1' set but not used [-Wunused-but-set-variable=]
+  412 |         gint _tmp124__length1;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:394:14: warning: variable '_tmp107__length2' set but not used [-Wunused-but-set-variable=]
+  394 |         gint _tmp107__length2;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:393:14: warning: variable '_tmp107__length1' set but not used [-Wunused-but-set-variable=]
+  393 |         gint _tmp107__length1;
+      |              ^~~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:375:14: warning: variable '_tmp90__length2' set but not used [-Wunused-but-set-variable=]
+  375 |         gint _tmp90__length2;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:374:14: warning: variable '_tmp90__length1' set but not used [-Wunused-but-set-variable=]
+  374 |         gint _tmp90__length1;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:356:14: warning: variable '_tmp73__length2' set but not used [-Wunused-but-set-variable=]
+  356 |         gint _tmp73__length2;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:355:14: warning: variable '_tmp73__length1' set but not used [-Wunused-but-set-variable=]
+  355 |         gint _tmp73__length1;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:337:14: warning: variable '_tmp56__length2' set but not used [-Wunused-but-set-variable=]
+  337 |         gint _tmp56__length2;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:336:14: warning: variable '_tmp56__length1' set but not used [-Wunused-but-set-variable=]
+  336 |         gint _tmp56__length1;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:318:14: warning: variable '_tmp39__length2' set but not used [-Wunused-but-set-variable=]
+  318 |         gint _tmp39__length2;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:317:14: warning: variable '_tmp39__length1' set but not used [-Wunused-but-set-variable=]
+  317 |         gint _tmp39__length1;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:299:14: warning: variable '_tmp22__length2' set but not used [-Wunused-but-set-variable=]
+  299 |         gint _tmp22__length2;
+      |              ^~~~~~~~~~~~~~~
+tests/test-map.p/test-map.c:298:14: warning: variable '_tmp22__length1' set but not used [-Wunused-but-set-variable=]
+  298 |         gint _tmp22__length1;
+      |              ^~~~~~~~~~~~~~~
+ninja: build stopped: subcommand failed.
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/gnome-mahjongg/build/build
+emperor-build: gnome-mahjongg: build failed
