@@ -1,4 +1,4 @@
 autoreconf -fi
 ./configure $options --disable-xxhash --enable-extfs --enable-fat --enable-exfat --enable-ntfs
 make -j "$JOBS"
-make DESTDIR="$1" install
+make DESTDIR="$1" install-exec
