@@ -1,6 +1,6 @@
 glibc
 gcc-libs
 ncurses
-lua
+lua54
 sqlite
 zlib

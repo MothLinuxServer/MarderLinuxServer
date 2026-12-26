@@ -1,0 +1,3 @@
+cp "$SOURCES/nn-1a298aa575a0.nnue" src/
+make -C src -j "$JOBS" build ARCH=x86-64
+install -D -m 755 src/stockfish "$1/usr/bin/stockfish"
