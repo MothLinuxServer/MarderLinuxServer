@@ -1,6 +1,124 @@
 status: failed
-version: 1.6-1
-failed at: check of the recipe
+version: 1.6-2
+failed at: build
 
-== check of the recipe
-libgcab: there is no recipe gobject-introspection in builddepends
+Compiler for C supports arguments -Wno-discarded-qualifiers: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wno-strict-aliasing: YES 
+Compiler for C supports arguments -Wno-suggest-attribute=format: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wnull-dereference: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Woverride-init: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wreturn-type: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wsign-compare: YES 
+Compiler for C supports arguments -Wstrict-aliasing: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wswitch-default: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wunused-but-set-variable: YES 
+Compiler for C supports arguments -Wunused-variable: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency zlib found: YES 1.4
+Configuring config.h using configuration
+Run-time dependency glib-2.0 found: YES 2.90.3
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Dependency glib-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-mkenums found: YES (/usr/bin/glib-mkenums)
+Compiler for C supports link arguments -Wl,--version-script,/build/work/libgcab/build/libgcab/libgcab.syms: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Configuring gcab.1 using configuration
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Build targets in project: 46
+
+gcab 1.6
+
+  User defined options
+    buildtype    : release
+    docs         : false
+    introspection: true
+    libdir       : lib
+    libexecdir   : lib
+    prefix       : /usr
+    tests        : false
+    vapi         : false
+    wrap_mode    : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `/build/work/libgcab/build/build'
+[1/53] Building translation po/bs/LC_MESSAGES/gcab-bs.mo
+[2/53] Building translation po/cs/LC_MESSAGES/gcab-cs.mo
+[3/53] Building translation po/da/LC_MESSAGES/gcab-da.mo
+[4/53] Building translation po/el/LC_MESSAGES/gcab-el.mo
+[5/53] Building translation po/de/LC_MESSAGES/gcab-de.mo
+[6/53] Building translation po/en_GB/LC_MESSAGES/gcab-en_GB.mo
+[7/53] Building translation po/es/LC_MESSAGES/gcab-es.mo
+[8/53] Building translation po/eu/LC_MESSAGES/gcab-eu.mo
+[9/53] Building translation po/fr/LC_MESSAGES/gcab-fr.mo
+[10/53] Building translation po/fi/LC_MESSAGES/gcab-fi.mo
+[11/53] Building translation po/fur/LC_MESSAGES/gcab-fur.mo
+[12/53] Building translation po/gl/LC_MESSAGES/gcab-gl.mo
+[13/53] Building translation po/hr/LC_MESSAGES/gcab-hr.mo
+[14/53] Building translation po/hu/LC_MESSAGES/gcab-hu.mo
+[15/53] Building translation po/id/LC_MESSAGES/gcab-id.mo
+[16/53] Building translation po/ja/LC_MESSAGES/gcab-ja.mo
+[17/53] Building translation po/ka/LC_MESSAGES/gcab-ka.mo
+[18/53] Building translation po/lt/LC_MESSAGES/gcab-lt.mo
+[19/53] Building translation po/lv/LC_MESSAGES/gcab-lv.mo
+[20/53] Building translation po/nb/LC_MESSAGES/gcab-nb.mo
+[21/53] Building translation po/oc/LC_MESSAGES/gcab-oc.mo
+[22/53] Building translation po/nl/LC_MESSAGES/gcab-nl.mo
+[23/53] Building translation po/pt/LC_MESSAGES/gcab-pt.mo
+[24/53] Building translation po/pl/LC_MESSAGES/gcab-pl.mo
+[25/53] Building translation po/pt_BR/LC_MESSAGES/gcab-pt_BR.mo
+[26/53] Building translation po/ro/LC_MESSAGES/gcab-ro.mo
+[27/53] Building translation po/ru/LC_MESSAGES/gcab-ru.mo
+[28/53] Building translation po/sl/LC_MESSAGES/gcab-sl.mo
+[29/53] Building translation po/sr/LC_MESSAGES/gcab-sr.mo
+[30/53] Building translation po/sr@latin/LC_MESSAGES/gcab-sr@latin.mo
+[31/53] Building translation po/sv/LC_MESSAGES/gcab-sv.mo
+[32/53] Building translation po/tg/LC_MESSAGES/gcab-tg.mo
+[33/53] Building translation po/tr/LC_MESSAGES/gcab-tr.mo
+[34/53] Building translation po/uk/LC_MESSAGES/gcab-uk.mo
+[35/53] Building translation po/zh_CN/LC_MESSAGES/gcab-zh_CN.mo
+[36/53] Compiling C object src/gcab-bzero.p/gcab-bzero.c.o
+[37/53] Compiling C object src/gcab-fuzz.p/gcab-fuzz.c.o
+[38/53] Generating GObject enum file libgcab/gcab-enums.h (wrapped by meson to capture output)
+[39/53] Compiling C object src/gcab.p/gcab.c.o
+[40/53] Compiling C object libgcab/libgcab-1.0.so.0.3.0.p/gcab-folder.c.o
+[41/53] Generating GObject enum file libgcab/gcab-enums.c (wrapped by meson to capture output)
+[42/53] Compiling C object libgcab/libgcab-1.0.so.0.3.0.p/gcab-cabinet.c.o
+[43/53] Compiling C object libgcab/libgcab-1.0.so.0.3.0.p/gcab-file.c.o
+[44/53] Compiling C object libgcab/libgcab-1.0.so.0.3.0.p/meson-generated_.._gcab-enums.c.o
+[45/53] Compiling C object libgcab/libgcab-1.0.so.0.3.0.p/cabinet.c.o
+[46/53] Compiling C object libgcab/libgcab-1.0.so.0.3.0.p/decomp.c.o
+[47/53] Linking target libgcab/libgcab-1.0.so.0.3.0
+[48/53] Generating symbol file libgcab/libgcab-1.0.so.0.3.0.p/libgcab-1.0.so.0.3.0.symbols
+[49/53] Linking target src/gcab-fuzz
+[50/53] Linking target src/gcab
+[51/53] Linking target src/gcab-bzero
+[52/53] Generating libgcab/GCab-1.0.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] libgcab/GCab-1.0.gir 
+env PKG_CONFIG_PATH=/build/work/libgcab/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=GCab --nsversion=1.0 --warn-all --output libgcab/GCab-1.0.gir --c-include=libgcab.h -I/build/work/libgcab/build/libgcab -I/build/work/libgcab/build/build/libgcab -I/build/work/libgcab/build/libgcab/. -I/build/work/libgc
+Couldn't find include 'GLib-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+ninja: build stopped: subcommand failed.
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/libgcab/build/build
+emperor-build: libgcab: build failed

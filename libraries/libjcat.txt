@@ -1,6 +1,124 @@
 status: failed
-version: 0.2.3-1
-failed at: check of the recipe
+version: 0.2.3-2
+failed at: build
 
-== check of the recipe
-libjcat: there is no recipe gobject-introspection in builddepends
+Compiler for C supports arguments -Warray-bounds: YES 
+Compiler for C supports arguments -Wcast-align: YES 
+Compiler for C supports arguments -Wclobbered: YES 
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -Wduplicated-branches: YES 
+Compiler for C supports arguments -Wduplicated-cond: YES 
+Compiler for C supports arguments -Wempty-body: YES 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wformat-nonliteral: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wformat-signedness: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wimplicit-function-declaration: YES 
+Compiler for C supports arguments -Wincompatible-pointer-types-discards-qualifiers: NO 
+Compiler for C supports arguments -Winit-self: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Wmaybe-uninitialized: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wmissing-include-dirs: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wmissing-parameter-type: YES 
+Compiler for C supports arguments -Wmissing-prototypes: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wno-cast-function-type: YES 
+Compiler for C supports arguments -Wno-error=cpp: YES 
+Compiler for C supports arguments -Wno-unknown-pragmas: YES 
+Compiler for C supports arguments -Wno-discarded-qualifiers: YES 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wno-strict-aliasing: YES 
+Compiler for C supports arguments -Wno-suggest-attribute=format: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wnull-dereference: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Woverride-init: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wreturn-type: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wsign-compare: YES 
+Compiler for C supports arguments -Wstrict-aliasing: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wswitch-default: YES 
+Compiler for C supports arguments -Wtype-limits: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wunused-but-set-variable: YES 
+Compiler for C supports arguments -Wunused-variable: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Program diff found: YES (/usr/bin/diff)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gio-2.0 found: YES 2.90.3
+Run-time dependency gio-unix-2.0 found: YES 2.90.3
+Run-time dependency json-glib-1.0 found: YES 1.10.8
+Run-time dependency gnutls found: YES 3.8.14
+Dependency gnutls for host machine found: YES 3.8.14 (cached)
+Library gpgme found: YES
+Library gpg-error found: YES
+Configuring config.h using configuration
+Configuring jcat-version.h using configuration
+Compiler for C supports link arguments -Wl,--version-script,/build/work/libjcat/build/libjcat/jcat.map: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gobject-introspection-1.0 found: YES 1.86.0
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-scanner found: YES (/usr/bin/g-ir-scanner)
+Dependency gobject-introspection-1.0 for host machine found: YES 1.86.0 (cached)
+Program /usr/bin/g-ir-compiler found: YES (/usr/bin/g-ir-compiler)
+Program python3 found: YES (/usr/bin/python3)
+Build targets in project: 5
+
+libjcat 0.2.3
+
+  User defined options
+    buildtype    : release
+    ed25519      : true
+    gpg          : true
+    gtkdoc       : false
+    introspection: true
+    libdir       : lib
+    libexecdir   : lib
+    man          : false
+    pkcs7        : true
+    prefix       : /usr
+    tests        : false
+    vapi         : false
+    wrap_mode    : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `/build/work/libjcat/build/build'
+[1/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-engine.c.o
+[2/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-common.c.o
+[3/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha1-engine.c.o
+[4/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-blob.c.o
+[5/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha256-engine.c.o
+[6/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-result.c.o
+[7/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-context.c.o
+[8/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-bt-checkpoint.c.o
+[9/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-sha512-engine.c.o
+[10/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-version.c.o
+[11/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-bt-verifier.c.o
+[12/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-item.c.o
+[13/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-file.c.o
+[14/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-gpg-engine.c.o
+[15/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-ed25519-engine.c.o
+[16/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-pkcs7-common.c.o
+[17/24] Compiling C object libjcat/libjcat.so.1.0.0.p/jcat-pkcs7-engine.c.o
+[18/24] Compiling C object libjcat/jcat-tool.p/jcat-common.c.o
+[19/24] Linking target libjcat/libjcat.so.1.0.0
+[20/24] Generating symbol file libjcat/libjcat.so.1.0.0.p/libjcat.so.1.0.0.symbols
+[21/24] Generating libjcat/Jcat-1.0.gir with a custom command (wrapped by meson to set env)
+FAILED: [code=1] libjcat/Jcat-1.0.gir 
+env PKG_CONFIG_PATH=/build/work/libjcat/build/build/meson-uninstalled PKG_CONFIG=/usr/bin/pkg-config CC=cc 'CFLAGS=-O2 -pipe' /usr/bin/g-ir-scanner --quiet --no-libtool --namespace=Jcat --nsversion=1.0 --warn-all --output libjcat/Jcat-1.0.gir --c-include=jcat.h -I/build/work/libjcat/build/libjcat -I/build/work/libjcat/build/build/libjcat -I/build/work/libjcat/build/. -I/build/work/libjcat/build/bu
+Couldn't find include 'Gio-2.0.gir' (search path: '['/usr/share/gir-1.0', '/root/.local/share/gir-1.0', 'gir-1.0', '/usr/local/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0', '/usr/share/gir-1.0']')
+[22/24] Compiling C object libjcat/jcat-tool.p/jcat-tool.c.o
+ninja: build stopped: subcommand failed.
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/libjcat/build/build
+emperor-build: libjcat: build failed

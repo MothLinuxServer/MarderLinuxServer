@@ -1,5 +1,5 @@
 status: failed
-version: 39-1
+version: 39-2
 failed at: build
 
 == check of the recipe
@@ -10,113 +10,8 @@ Fetching popt 1.19-1
 Installing popt 1.19-1
 == sources
 == build
-make[1]: Entering directory '/build/work/efivar/build/src'
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants   -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -DEFIVAR_BUILD_ENVIRONMENT  -c -
-cp util.c util-makeguids.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants   -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -DEFIVAR_BUILD_ENVIRONMENT  -c -
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants   -L.   -Wl,--build-id -Wl,--no-allow-shlib-undefined -Wl,-z,now -Wl,-z,muldefs -Wl,--no-undefined-version    -DLIBEFIVAR_VERSION=39 -D_GNU_S
-./makeguids guids.txt guid-symbols.c include/efivar/efivar-guids.h
-./makeguids guids.txt guid-symbols.c include/efivar/efivar-guids.h
-make[2]: Entering directory '/build/work/efivar/build/src'
-make[2]: Leaving directory '/build/work/efivar/build/src'
-make[1]: Nothing to be done for 'prep'.
-make[1]: Leaving directory '/build/work/efivar/build/src'
-make[1]: Entering directory '/build/work/efivar/build/docs'
-make[1]: Nothing to be done for 'prep'.
-make[1]: Leaving directory '/build/work/efivar/build/docs'
-make[1]: Entering directory '/build/work/efivar/build/src'
-make[2]: Entering directory '/build/work/efivar/build/src'
-make[2]: Nothing to be done for 'deps'.
-make[2]: Leaving directory '/build/work/efivar/build/src'
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o crc32.o crc32.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o dp.o dp.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o dp-acpi.o dp-acpi.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o dp-hw.o dp-hw.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o dp-media.o dp-media.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o dp-message.o dp-message.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o efivarfs.o efivarfs.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o error.o error.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o export.o export.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o guid.o guid.c
-guid.c: In function '_get_common_guidname':
-guid.c:88:13: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-   88 |         tmp = bsearch(&key,
-      |             ^
-guid.c: In function 'efi_name_to_guid':
-guid.c:205:16: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  205 |         result = bsearch(&key,
-      |                ^
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o guid-symbols.o guid-symbols
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o lib.o lib.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o vars.o vars.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o time.o time.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o creator.o creator.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o disk.o disk.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o gpt.o gpt.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o loadopt.o loadopt.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o path-helpers.o path-helpers
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux.o linux.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-acpi-root.o linux-acp
-linux.c: In function 'find_parent_devpath':
-linux.c:41:14: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-   41 |         node = strrchr(child, '/');
-      |              ^
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-acpi.o linux-acpi.c
-linux-acpi-root.c: In function 'parse_acpi_root':
-linux-acpi-root.c:64:15: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-   64 |         colon = strchr(current, ':');
-      |               ^
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-ata.o linux-ata.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-emmc.o linux-emmc.c
-linux-ata.c: In function 'parse_ata':
-linux-ata.c:98:22: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-   98 |         char *host = strstr(path, "/host");
-      |                      ^~~~~~
-linux-ata.c:116:23: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  116 |         char *block = strstr(current, "/block/");
-      |                       ^~~~~~
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-i2o.o linux-i2o.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-md.o linux-md.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-nvme.o linux-nvme.c
-linux-i2o.c: In function 'parse_i2o':
-linux-i2o.c:35:23: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-   35 |         char *block = strstr(current, "/block/");
-      |                       ^~~~~~
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-pci-root.o linux-pci-
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-pci.o linux-pci.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-pmem.o linux-pmem.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-sas.o linux-sas.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-sata.o linux-sata.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-scsi.o linux-scsi.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-soc-root.o linux-soc-
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-virtblk.o linux-virtb
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o linux-virtual-root.o linux-
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o sec.o sec.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o secdb.o secdb.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o esl-iter.o esl-iter.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o util.o util.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o efivar.o efivar.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o efisecdb.o efisecdb.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build/src/include/ -c -o secdb-dump.o secdb-dump.c
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants   -I/build/work/efivar/build/src/include/efivar -fPIC  -DLIBEFIVAR_VERSION=39 -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -I/build/work/efivar/build
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -L.   -Wl,--build-id -Wl,--no-allow-shlib-undefined -Wl,--no-undefined-version -Wl,-z,now -Wl,-z,muldefs -Wl,-z,relro -Wl,--fatal-warnings  
-ln -vfs libefivar.so libefivar.so.1
-'libefivar.so.1' -> 'libefivar.so'
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -L.   -Wl,--build-id -Wl,--no-allow-shlib-undefined -Wl,--no-undefined-version -Wl,-z,now -Wl,-z,muldefs -Wl,-z,relro -Wl,--fatal-warnings  
-ln -vfs libefisec.so libefisec.so.1
-'libefisec.so.1' -> 'libefisec.so'
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -L.   -Wl,--build-id -Wl,--no-allow-shlib-undefined -Wl,--no-undefined-version -Wl,-z,now -Wl,-z,muldefs -Wl,-z,relro -Wl,--fatal-warnings  
-ln -vfs libefiboot.so libefiboot.so.1
-'libefiboot.so.1' -> 'libefiboot.so'
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -L.   -Wl,--build-id -Wl,--no-allow-shlib-undefined -Wl,--no-undefined-version -Wl,-z,now -Wl,-z,muldefs -Wl,-z,relro -Wl,--fatal-warnings  
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -L.   -Wl,--build-id -Wl,--no-allow-shlib-undefined -Wl,--no-undefined-version -Wl,-z,now -Wl,-z,muldefs -Wl,-z,relro -Wl,--fatal-warnings  
-gcc -O2 -pipe -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -std=gnu11 -funsigned-char -fvisibility=hidden -specs=/build/work/efivar/build/src/include/gcc.specs -fno-merge-constants  -L.   -Wl,--build-id -Wl,--no-allow-shlib-undefined -Wl,--no-undefined-version -Wl,-z,now -Wl,-z,muldefs -Wl,-z,relro -Wl,--fatal-warnings  
-rm thread-test.o
-make[1]: Leaving directory '/build/work/efivar/build/src'
-make[1]: Entering directory '/build/work/efivar/build/docs'
-mandoc -mdoc -Tman -Ios=Linux efisecdb.1.mdoc > efisecdb.1
-/bin/sh: line 1: mandoc: command not found
-make[1]: *** [/build/work/efivar/build/src/include/rules.mk:23: efisecdb.1] Error 127
-make[1]: Leaving directory '/build/work/efivar/build/docs'
-make: *** [Makefile:17: all] Error 2
+make: Entering directory '/build/work/efivar/build/src'
+Makefile:3: /src/include/deprecated.mk: No such file or directory
+make: *** No rule to make target '/src/include/deprecated.mk'.  Stop.
+make: Leaving directory '/build/work/efivar/build/src'
 emperor-build: efivar: build failed
