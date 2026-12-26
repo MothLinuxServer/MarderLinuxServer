@@ -1,0 +1,4 @@
+status: ok
+version: 2.0.2-1
+package: python-smartypants-2.0.2-1-any.emperor.tar.zst, 10094 bytes, 11 files
+program: /usr/bin/smartypants --version gives 0: 2.0.2

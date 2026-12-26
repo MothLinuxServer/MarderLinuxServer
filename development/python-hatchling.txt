@@ -1,4 +1,14 @@
-status: ok
+status: failed
 version: 1.33.0-1
-package: python-hatchling-1.33.0-1-any.emperor.tar.zst, 55721 bytes, 77 files
-program: /usr/bin/hatchling --version gives 2: usage: hatchling [-h] {build,dep,metadata,version} ...
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+  python-pathspec 1.1.1-2
+  python-pluggy 1.6.0-3
+  python-trove-classifiers 2026.9.21.13-2
+  python-tomlkit 0.15.3-1
+4 packages, 0.1 MB to fetch at most
+Fetching python-pathspec 1.1.1-2
+curl: (22) The requested URL returned error: 404
+emperor: cannot fetch python-pathspec

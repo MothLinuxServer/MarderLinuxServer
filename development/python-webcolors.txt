@@ -1,0 +1,3 @@
+status: ok
+version: 25.10.0-1
+package: python-webcolors-25.10.0-1-any.emperor.tar.zst, 13259 bytes, 15 files

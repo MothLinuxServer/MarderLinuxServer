@@ -1,0 +1,3 @@
+status: ok
+version: 0.7.2-1
+package: python-isodate-0.7.2-1-any.emperor.tar.zst, 18783 bytes, 20 files
