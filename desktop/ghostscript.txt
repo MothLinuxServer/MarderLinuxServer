@@ -1,15 +1,27 @@
-status: ok
-version: 10.08.0-4
-package: ghostscript-10.08.0-4-x86_64.emperor.tar.zst, 23214698 bytes, 201 files
-program: /usr/bin/dvipdf --version gives 1: /usr/bin/dvipdf: line 27: basename: command not found
-program: /usr/bin/eps2eps --version gives 1: /usr/bin/eps2eps: line 7: dirname: command not found
-program: /usr/bin/gs --version gives 0: 10.08.0
-program: /usr/bin/gsbj --version gives 141: /usr/bin/gsbj: line 6: dirname: command not found
-program: /usr/bin/gsdj --version gives 141: /usr/bin/gsdj: line 6: dirname: command not found
-program: /usr/bin/gsdj500 --version gives 141: /usr/bin/gsdj500: line 6: dirname: command not found
-program: /usr/bin/gslj --version gives 141: /usr/bin/gslj: line 6: dirname: command not found
-program: /usr/bin/gslp --version gives 141: /usr/bin/gslp: line 6: dirname: command not found
-program: /usr/bin/gsnd --version gives 0: /usr/bin/gsnd: line 6: dirname: command not found
-program: /usr/bin/lprsetup.sh --version gives 1: usage: /usr/bin/lprsetup.sh [-p <gs install prefix>]
-program: /usr/bin/pdf2dsc --version gives 141: /usr/bin/pdf2dsc: line 11: dirname: command not found
-program: /usr/bin/pdf2ps --version gives 1: /usr/bin/pdf2ps: line 7: dirname: command not found
+status: failed
+version: 10.08.0-5
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+  libpng 1.6.59-2
+  libjpeg-turbo 3.2.2-1
+  libtiff 4.7.2-1
+  freetype 2.15.0-1
+  fontconfig 2.18.4-1
+  lcms2 2.20-1
+  jbig2dec 0.20-1
+  openjpeg2 2.5.4-1
+  libpaper 2.2.8-1
+  dbus 1.16.6-2
+  brotli 1.2.1-1
+11 packages, 3.9 MB to fetch at most
+Fetching libpng 1.6.59-2
+Fetching libjpeg-turbo 3.2.2-1
+Fetching libtiff 4.7.2-1
+Fetching freetype 2.15.0-1
+Fetching fontconfig 2.18.4-1
+Fetching lcms2 2.20-1
+Fetching jbig2dec 0.20-1
+curl: (22) The requested URL returned error: 404
+emperor: cannot fetch jbig2dec

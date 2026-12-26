@@ -1,69 +1,15 @@
-status: failed
-version: 9.0.0-4
-failed at: build
-
-== check of the recipe
-== packages for building
-  vulkan-loader 1.4.370.0-1
-  xkeyboard-config 2.49-1
-  libxkbcommon 1.13.3-2
-  vulkan-headers 1.4.370.0-1
-  wayland-protocols 1.50-1
-5 packages, 4.0 MB to fetch at most
-Fetching vulkan-loader 1.4.370.0-1
-Fetching xkeyboard-config 2.49-1
-Fetching libxkbcommon 1.13.3-2
-Fetching vulkan-headers 1.4.370.0-1
-Fetching wayland-protocols 1.50-1
-Installing vulkan-loader 1.4.370.0-1
-Installing xkeyboard-config 2.49-1
-Installing libxkbcommon 1.13.3-2
-Installing vulkan-headers 1.4.370.0-1
-Installing wayland-protocols 1.50-1
-== sources
-== build
-The Meson build system
-Version: 1.13.1
-Source dir: /build/work/mesa-demos/build
-Build dir: /build/work/mesa-demos/build/build
-Build type: native build
-Project name: mesa-demos
-Project version: 9.0.0
-C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
-C linker for the host machine: cc ld.bfd 2.47.20260726
-C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (GCC) 16.2.0")
-C++ linker for the host machine: c++ ld.bfd 2.47.20260726
-Host machine cpu family: x86_64
-Host machine cpu: x86_64
-Library m found: YES
-Library winmm found: NO
-Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
-Run-time dependency gl found: YES 1.2
-Did not find CMake 'cmake'
-Found CMake: NO
-Run-time dependency epoll-shim found: NO  (tried pkg-config and cmake)
-Dependency glesv1_cm for host machine skipped: feature gles1 disabled
-Run-time dependency glesv2 found: YES 3.2
-Run-time dependency osmesa found: NO  (tried pkg-config and cmake)
-Run-time dependency egl found: YES 1.5
-Run-time dependency vulkan found: YES 1.4.370
-Run-time dependency libdrm found: YES 2.4.134
-Run-time dependency x11, xext found: YES 1.8.14
-1.3.7
-Dependency wayland-client, wayland-egl, xkbcommon for host machine skipped: feature wayland disabled
-Run-time dependency xcb, xkbcommon, xkbcommon-x11 found: YES 1.17.0
-1.13.3
-1.13.3
-Run-time dependency threads found: YES
-Run-time dependency glu found: YES 9.0.3
-Run-time dependency glx found: YES 1.4
-Run-time dependency gbm found: YES 26.3.3
-Checking for function "dlopen" : YES 
-Run-time dependency glut found: NO  (tried pkg-config and cmake)
-Has header "GL/glut.h" : NO 
-Program glslangValidator found: NO
-
-meson.build:154:17: ERROR: Program 'glslangValidator' not found or not executable
-
-A full log can be found at /build/work/mesa-demos/build/build/meson-logs/meson-log.txt
-emperor-build: mesa-demos: build failed
+status: ok
+version: 9.0.0-5
+package: mesa-demos-9.0.0-5-x86_64.emperor.tar.zst, 1385599 bytes, 50 files
+program: /usr/bin/eglgears_x11 --version gives 1: EGLUT: failed to initialize native display
+program: /usr/bin/eglinfo --version gives 1: Unknown option: --version
+program: /usr/bin/eglkms --version gives 255: couldn't open /dev/dri/card0, skipping
+program: /usr/bin/egltri_x11 --version gives 1: EGLUT: failed to initialize native display
+program: /usr/bin/es2_info --version gives 255: Usage:
+program: /usr/bin/es2gears_x11 --version gives 1: EGLUT: failed to initialize native display
+program: /usr/bin/es2tri --version gives 255: Usage:
+program: /usr/bin/glsync --version gives 255: usage: /usr/bin/glsync [-w <width>] [-h <height>] [-s<sync method>] [-v]
+program: /usr/bin/glthreads --version gives 1: glthreads: test of GL thread safety (any key = exit)
+program: /usr/bin/glxcontexts --version gives 255: Error: couldn't open display 
+program: /usr/bin/glxdemo --version gives 139: 
+program: /usr/bin/glxgears --version gives 255: Usage:

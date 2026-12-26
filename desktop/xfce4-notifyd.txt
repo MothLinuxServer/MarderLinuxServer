@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 0.9.7-1
-package: xfce4-notifyd-0.9.7-1-x86_64.emperor.tar.zst, 277285 bytes, 82 files
-program: /usr/bin/xfce4-notifyd-config --version gives 1: xfce4-notifyd-config: Cannot open display: .
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

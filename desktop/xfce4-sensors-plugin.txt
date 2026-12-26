@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 1.5.0-1
-package: xfce4-sensors-plugin-1.5.0-1-x86_64.emperor.tar.zst, 246716 bytes, 66 files
-program: /usr/bin/xfce4-sensors --version gives 0: Xfce4 Sensors 1.5.0
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

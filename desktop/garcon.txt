@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 4.20.0-2
-package: garcon-4.20.0-2-x86_64.emperor.tar.zst, 181173 bytes, 143 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

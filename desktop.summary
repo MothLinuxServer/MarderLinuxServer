@@ -1,21 +1,46 @@
-commit c0da2e314373648d3a499f84aacc2683e0585119
-ok 222, failed 18
+commit 1c1483a8fff43fdaeafcc01cba408521a66ab074
+ok 193, failed 43
 
-failed libgtop 2.41.5-2 failed at: packages for building
-failed libratbag 0.18-1 failed at: build
+failed exo 4.20.0-2 failed at: packages for building
+failed garcon 4.20.0-2 failed at: packages for building
+failed ghostscript 10.08.0-5 failed at: packages for building
+failed libgtop 2.41.5-3 failed at: packages for building
 failed libxfce4ui 4.20.1-2 failed at: packages for building
-failed mesa-demos 9.0.0-4 failed at: build
-failed piper 0.8-1 failed at: packages for building
+failed mousepad 0.7.1-1 failed at: packages for building
 failed python-cssselect 1.6.0-2 failed at: packages for building
 failed python-hatchling 1.33.0-1 failed at: packages for building
-failed python-pyusb 1.3.1-1 failed at: check of the recipe
-failed python-xlib 0.33-1 failed at: build
-failed solaar 1.1.20-1 failed at: packages for building
 failed speech-dispatcher 0.12.1-4 failed at: packages for building
+failed thunar 4.20.8-2 failed at: packages for building
+failed thunar-archive-plugin 0.6.0-1 failed at: packages for building
+failed thunar-media-tags-plugin 0.6.0-1 failed at: packages for building
 failed vulkan-validation-layers 1.4.372-4 failed at: build
 failed xclock 1.2.1-3 failed at: packages for building
+failed xfce4-appfinder 4.20.0-1 failed at: packages for building
+failed xfce4-battery-plugin 1.2.0-1 failed at: packages for building
+failed xfce4-clipman-plugin 1.7.0-1 failed at: packages for building
+failed xfce4-cpufreq-plugin 1.3.0-1 failed at: packages for building
+failed xfce4-cpugraph-plugin 1.3.0-1 failed at: packages for building
+failed xfce4-dev-tools 4.20.0-4 failed at: packages for building
+failed xfce4-diskperf-plugin 2.8.0-4 failed at: packages for building
+failed xfce4-genmon-plugin 4.3.0-2 failed at: packages for building
+failed xfce4-netload-plugin 1.5.0-4 failed at: packages for building
+failed xfce4-notifyd 0.9.7-1 failed at: packages for building
+failed xfce4-panel 4.20.8-3 failed at: packages for building
+failed xfce4-panel-profiles 1.1.2-3 failed at: packages for building
+failed xfce4-places-plugin 1.9.0-1 failed at: packages for building
+failed xfce4-pulseaudio-plugin 0.5.1-1 failed at: packages for building
+failed xfce4-screenshooter 1.11.3-2 failed at: packages for building
+failed xfce4-sensors-plugin 1.5.0-1 failed at: packages for building
+failed xfce4-session 4.20.4-2 failed at: packages for building
+failed xfce4-settings 4.20.5-2 failed at: packages for building
+failed xfce4-smartbookmark-plugin 0.6.0-1 failed at: packages for building
+failed xfce4-systemload-plugin 1.4.0-4 failed at: packages for building
 failed xfce4-taskmanager 1.6.0-1 failed at: packages for building
 failed xfce4-terminal 1.2.1-3 failed at: packages for building
+failed xfce4-timer-plugin 1.8.0-1 failed at: packages for building
+failed xfce4-whiskermenu-plugin 2.10.1-1 failed at: packages for building
+failed xfdesktop 4.20.2-2 failed at: packages for building
+failed xfwm4 4.20.0-1 failed at: packages for building
 failed xinit 1.4.4-2 failed at: packages for building
 failed xmessage 1.0.7-2 failed at: packages for building
 failed xorg-server 26.1.0-2 failed at: packages for building
@@ -35,7 +60,6 @@ ok dconf 51.0-2
 ok dunst 1.13.2-1 
 ok enchant2 2.8.15-3 
 ok espeak-ng 1.52.0-3 
-ok exo 4.20.0-2 
 ok fast-float 9.0.1-1 
 ok feh 3.13.1-3 
 ok fira-code 6.2-1 
@@ -43,12 +67,10 @@ ok flac 1.5.0-1
 ok flameshot 15.0.0-2 
 ok fltk 1.3.11-3 
 ok font-util 1.4.2-1 
-ok garcon 4.20.0-2 
 ok gc 8.2.12-1 
 ok gdk-pixbuf-introspection 2.44.8-2 
 ok gegl 0.4.70-1 
 ok gexiv2 0.14.6-1 
-ok ghostscript 10.08.0-4 
 ok girara 2026.07.18-2 
 ok glib-introspection 2.90.3-2 
 ok glib-networking 2.90.1-1 
@@ -123,7 +145,7 @@ ok libyaml 0.2.7-1
 ok lilv 0.28.0-1 
 ok lv2 1.18.10-2 
 ok meld 3.24.1-4 
-ok mousepad 0.7.1-1 
+ok mesa-demos 9.0.0-5 
 ok mpg123 1.33.7-1 
 ok mypaint-brushes 2.0.2-1 
 ok ncmpcpp 0.10.1-2 
@@ -144,7 +166,6 @@ ok poppler-data 0.4.12-1
 ok portaudio 19.7.0-2 
 ok portmidi 2.0.4-1 
 ok potrace 1.16-1 
-ok power-profiles-daemon 0.30-1 
 ok python-dasbus 1.7-1 
 ok python-dbus-python 1.5.1-1 
 ok python-evdev 2.0.0-1 
@@ -161,13 +182,12 @@ ok python-pycairo 1.28.0-1
 ok python-pygobject 3.58.2-2 
 ok python-pyproject-metadata 0.12.1-1 
 ok python-pyudev 0.24.5-1 
+ok python-pyusb 1.3.1-2 
 ok python-pyxdg 0.28-1 
 ok python-setuptools 84.0.0-4 
-ok python-shtab 1.14.2-1 
-ok python-six 1.17.0-2 
+ok python-setuptools-scm 9.2.2-2 
 ok python-tomlkit 0.15.3-1 
 ok python-trove-classifiers 2026.9.21.13-2 
-ok python-typing-extensions 4.16.0-2 
 ok python-wheel 0.48.0-3 
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
@@ -185,11 +205,7 @@ ok speex 1.2.1-1
 ok speexdsp 1.2.1-1 
 ok sratom 0.6.22-1 
 ok sway 1.12-2 
-ok swig 4.5.1-1 
 ok thermald 2.5.13-4 
-ok thunar 4.20.8-2 
-ok thunar-archive-plugin 0.6.0-1 
-ok thunar-media-tags-plugin 0.6.0-1 
 ok tlp 1.11.0-1 
 ok tumbler 4.20.1-2 
 ok util-macros 1.20.2-2 
@@ -209,28 +225,8 @@ ok xbitmaps 1.1.4-1
 ok xcb-imdkit 1.0.9-1 
 ok xcb-util-xrm 1.3-1 
 ok xclip 0.13-2 
-ok xfce4-appfinder 4.20.0-1 
-ok xfce4-cpufreq-plugin 1.3.0-1 
-ok xfce4-dev-tools 4.20.0-4 
-ok xfce4-diskperf-plugin 2.8.0-4 
-ok xfce4-genmon-plugin 4.3.0-2 
-ok xfce4-netload-plugin 1.5.0-4 
-ok xfce4-notifyd 0.9.7-1 
-ok xfce4-panel 4.20.8-3 
-ok xfce4-panel-profiles 1.1.2-3 
-ok xfce4-places-plugin 1.9.0-1 
-ok xfce4-pulseaudio-plugin 0.5.1-1 
-ok xfce4-screenshooter 1.11.3-2 
-ok xfce4-sensors-plugin 1.5.0-1 
-ok xfce4-session 4.20.4-2 
-ok xfce4-settings 4.20.5-2 
-ok xfce4-smartbookmark-plugin 0.6.0-1 
-ok xfce4-systemload-plugin 1.4.0-4 
-ok xfce4-whiskermenu-plugin 2.10.1-1 
 ok xfconf 4.20.0-1 
-ok xfdesktop 4.20.2-2 
 ok xfontsel 1.1.2-1 
-ok xfwm4 4.20.0-1 
 ok xhost 1.0.10-2 
 ok xkill 1.0.7-1 
 ok xmodmap 1.0.11-1 

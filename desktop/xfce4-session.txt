@@ -1,8 +1,7 @@
-status: ok
+status: failed
 version: 4.20.4-2
-package: xfce4-session-4.20.4-2-x86_64.emperor.tar.zst, 437156 bytes, 117 files
-program: /usr/bin/startxfce4 --version gives 127: /usr/bin/startxfce4: Starting X server
-program: /usr/bin/xfce4-session --version gives 1: xfce4-session: Cannot open display: .
-program: /usr/bin/xfce4-session-logout --version gives 0: xfce4-session 4.20.4 (Xfce 4.20)
-program: /usr/bin/xfce4-session-settings --version gives 1: xfce4-session-settings: Cannot open display: .
-program: /usr/bin/xflock4 --version gives 1: Usage: xflock4 [OPTION]
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

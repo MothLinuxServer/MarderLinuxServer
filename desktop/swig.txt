@@ -1,5 +1,0 @@
-status: ok
-version: 4.5.1-1
-package: swig-4.5.1-1-x86_64.emperor.tar.zst, 1402910 bytes, 845 files
-program: /usr/bin/ccache-swig --version gives 1: /usr/bin/ccache-swig: invalid option -- '-'
-program: /usr/bin/swig --version gives 0: 

@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 1.5.0-4
-package: xfce4-netload-plugin-1.5.0-4-x86_64.emperor.tar.zst, 71438 bytes, 63 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

@@ -1,5 +1,7 @@
-status: ok
+status: failed
 version: 4.20.0-2
-package: exo-4.20.0-2-x86_64.emperor.tar.zst, 387227 bytes, 129 files
-program: /usr/bin/exo-desktop-item-edit --version gives 1: exo-desktop-item-edit: Cannot open display: 
-program: /usr/bin/exo-open --version gives 1: exo-open: Cannot open display: .
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

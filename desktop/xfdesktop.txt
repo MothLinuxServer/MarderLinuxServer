@@ -1,5 +1,7 @@
-status: ok
+status: failed
 version: 4.20.2-2
-package: xfdesktop-4.20.2-2-x86_64.emperor.tar.zst, 1568781 bytes, 100 files
-program: /usr/bin/xfdesktop --version gives 1: 
-program: /usr/bin/xfdesktop-settings --version gives 1: xfdesktop-settings: Cannot open display: .
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

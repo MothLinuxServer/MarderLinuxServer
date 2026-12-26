@@ -1,4 +1,4 @@
 status: ok
 version: 3.24.1-4
 package: meld-3.24.1-4-x86_64.emperor.tar.zst, 949674 bytes, 199 files
-program: /usr/bin/meld --version gives 139: 2026-12-26 13:40:35,596 CRITICAL Gtk: _gtk_style_provider_private_get_settings: assertion 'GTK_IS_STYLE_PROVIDER_PRIVATE (provider)' failed
+program: /usr/bin/meld --version gives 139: 2026-12-26 17:59:13,985 CRITICAL Gtk: _gtk_style_provider_private_get_settings: assertion 'GTK_IS_STYLE_PROVIDER_PRIVATE (provider)' failed

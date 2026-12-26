@@ -1,14 +1,7 @@
-status: ok
+status: failed
 version: 4.20.5-2
-package: xfce4-settings-4.20.5-2-x86_64.emperor.tar.zst, 1113577 bytes, 249 files
-program: /usr/bin/xfce4-accessibility-settings --version gives 1: xfce4-accessibility-settings: Cannot open display: .
-program: /usr/bin/xfce4-appearance-settings --version gives 1: xfce4-appearance-settings: Cannot open display: .
-program: /usr/bin/xfce4-display-settings --version gives 1: xfce4-display-settings: Cannot open display: .
-program: /usr/bin/xfce4-find-cursor --version gives 134: 
-program: /usr/bin/xfce4-keyboard-settings --version gives 1: xfce4-keyboard-settings: Cannot open display: .
-program: /usr/bin/xfce4-mime-helper --version gives 1: 
-program: /usr/bin/xfce4-mime-settings --version gives 1: xfce4-mime-settings: Cannot open display: .
-program: /usr/bin/xfce4-mouse-settings --version gives 1: xfce4-mouse-settings: Cannot open display: .
-program: /usr/bin/xfce4-settings-editor --version gives 1: xfce4-settings-editor: Cannot open display: .
-program: /usr/bin/xfce4-settings-manager --version gives 1: xfce4-settings-manager: Cannot open display: .
-program: /usr/bin/xfsettingsd --version gives 0: xfsettingsd 4.20.5 (Xfce 4.20)
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+garcon is not installed

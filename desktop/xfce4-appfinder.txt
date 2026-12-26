@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 4.20.0-1
-package: xfce4-appfinder-4.20.0-1-x86_64.emperor.tar.zst, 203780 bytes, 75 files
-program: /usr/bin/xfce4-appfinder --version gives 1: xfce4-appfinder: Cannot open display: .
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

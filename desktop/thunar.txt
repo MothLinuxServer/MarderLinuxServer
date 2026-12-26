@@ -1,5 +1,7 @@
-status: ok
+status: failed
 version: 4.20.8-2
-package: thunar-4.20.8-2-x86_64.emperor.tar.zst, 1858265 bytes, 261 files
-program: /usr/bin/thunar --version gives 0: 
-program: /usr/bin/thunar-settings --version gives 1: Failed to open connection to "session" message bus: Using X11 for dbus-daemon autolaunch was disabled at compile time, set your DBUS_SESSION_BUS_ADDRE
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+exo is not installed

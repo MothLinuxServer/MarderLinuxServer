@@ -1,7 +1,7 @@
-status: ok
+status: failed
 version: 4.20.8-3
-package: xfce4-panel-4.20.8-3-x86_64.emperor.tar.zst, 1062969 bytes, 207 files
-program: /usr/bin/xfce4-panel --version gives 1: 
-program: /usr/bin/xfce4-popup-applicationsmenu --version gives 1: /usr/bin/xfce4-popup-applicationsmenu: line 37: basename: command not found
-program: /usr/bin/xfce4-popup-directorymenu --version gives 1: /usr/bin/xfce4-popup-directorymenu: line 37: basename: command not found
-program: /usr/bin/xfce4-popup-windowmenu --version gives 1: /usr/bin/xfce4-popup-windowmenu: line 37: basename: command not found
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

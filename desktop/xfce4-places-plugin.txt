@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 1.9.0-1
-package: xfce4-places-plugin-1.9.0-1-x86_64.emperor.tar.zst, 85326 bytes, 59 files
-program: /usr/bin/xfce4-popup-places --version gives 1: /usr/bin/xfce4-popup-places: line 38: basename: command not found
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+exo is not installed

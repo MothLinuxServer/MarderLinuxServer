@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 1.11.3-2
-package: xfce4-screenshooter-1.11.3-2-x86_64.emperor.tar.zst, 189360 bytes, 73 files
-program: /usr/bin/xfce4-screenshooter --version gives 1: xfce4-screenshooter: Cannot open display: 
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+exo is not installed

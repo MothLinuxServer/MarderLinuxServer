@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 2.10.1-1
-package: xfce4-whiskermenu-plugin-2.10.1-1-x86_64.emperor.tar.zst, 294576 bytes, 70 files
-program: /usr/bin/xfce4-popup-whiskermenu --version gives 0: xfce4-popup-whiskermenu 2.10.1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+exo is not installed

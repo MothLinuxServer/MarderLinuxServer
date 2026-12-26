@@ -1,7 +1,7 @@
-status: ok
+status: failed
 version: 4.20.0-1
-package: xfwm4-4.20.0-1-x86_64.emperor.tar.zst, 559558 bytes, 823 files
-program: /usr/bin/xfwm4 --version gives 1: 
-program: /usr/bin/xfwm4-settings --version gives 1: xfwm4: Cannot open display: 
-program: /usr/bin/xfwm4-tweaks-settings --version gives 1: xfwm4: Cannot open display: 
-program: /usr/bin/xfwm4-workspace-settings --version gives 1: xfwm4: Cannot open display: 
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

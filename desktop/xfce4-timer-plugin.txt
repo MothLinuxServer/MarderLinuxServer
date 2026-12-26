@@ -1,7 +1,7 @@
 status: failed
-version: 0.8-1
+version: 1.8.0-1
 failed at: packages for building
 
 == check of the recipe
 == packages for building
-libratbag is not installed
+xfce4-panel is not installed

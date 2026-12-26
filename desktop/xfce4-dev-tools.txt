@@ -1,12 +1,20 @@
-status: ok
+status: failed
 version: 4.20.0-4
-package: xfce4-dev-tools-4.20.0-4-x86_64.emperor.tar.zst, 33268 bytes, 15 files
-program: /usr/bin/xdt-autogen --version gives 0: /usr/bin/xdt-autogen: line 121: basename: command not found
-program: /usr/bin/xdt-check-abi --version gives 1: Usage: /usr/bin/xdt-check-abi SYMBOL_FILE LIBRARY_FILE
-program: /usr/bin/xdt-csource --version gives 0: xdt-csource 4.20.0
-program: /usr/bin/xdt-gen-visibility --version gives 127: chroot: failed to run command '/usr/bin/xdt-gen-visibility': No such file or directory (os error 2)
-program: /usr/bin/xfce-build --version gives 141: /usr/bin/xfce-build: line 18: docker: command not found
-program: /usr/bin/xfce-do-release --version gives 127: chroot: failed to run command '/usr/bin/xfce-do-release': No such file or directory (os error 2)
-program: /usr/bin/xfce-get-release-notes --version gives 127: chroot: failed to run command '/usr/bin/xfce-get-release-notes': No such file or directory (os error 2)
-program: /usr/bin/xfce-get-translations --version gives 127: chroot: failed to run command '/usr/bin/xfce-get-translations': No such file or directory (os error 2)
-program: /usr/bin/xfce-update-news --version gives 127: chroot: failed to run command '/usr/bin/xfce-update-news': No such file or directory (os error 2)
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+  perl-class-inspector 1.36-1
+  perl-file-sharedir 1.118-1
+  perl-xml-parser 2.59-2
+  intltool 0.51.0-2
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
+  autoconf-archive 2026.11.11-1
+  libxml2 2.15.4-1
+  libxslt 1.1.45-1
+10 packages, 8.1 MB to fetch at most
+Fetching perl-class-inspector 1.36-1
+curl: (22) The requested URL returned error: 404
+emperor: cannot fetch perl-class-inspector

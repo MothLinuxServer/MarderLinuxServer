@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 1.1.2-3
-package: xfce4-panel-profiles-1.1.2-3-x86_64.emperor.tar.zst, 115602 bytes, 83 files
-program: /usr/bin/xfce4-panel-profiles --version gives 1: Traceback (most recent call last):
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+xfce4-panel is not installed
