@@ -5,3 +5,4 @@ gobject-introspection
 libxslt
 gettext
 python
+glib-networking

@@ -1,3 +1,4 @@
+export CXXFLAGS="${CXXFLAGS:-} -std=c++17"
 ./configure $options --disable-static
 make -j "$JOBS"
 make DESTDIR="$1" install

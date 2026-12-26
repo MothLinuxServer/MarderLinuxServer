@@ -1,0 +1,5 @@
+glibc
+glib
+gnutls
+ca-certificates
+gsettings-desktop-schemas
