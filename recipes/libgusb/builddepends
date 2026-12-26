@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+glib
+libusb
+json-glib
+gobject-introspection
