@@ -1,0 +1,6 @@
+status: failed
+version: 1.1.2-1
+failed at: check of the recipe
+
+== check of the recipe
+xfce4-panel-profiles: there is no recipe python-gobject in depends

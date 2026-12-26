@@ -1,6 +1,7 @@
 status: ok
-version: 0.56.19-2
-package: vala-0.56.19-2-x86_64.emperor.tar.zst, 2286823 bytes, 360 files
+version: 0.56.19-3
+package: vala-0.56.19-3-x86_64.emperor.tar.zst, 2286725 bytes, 361 files
+program: /usr/bin/vala-gen-introspect --version gives 1: /usr/bin/vala-gen-introspect: line 10: basename: command not found
 program: /usr/bin/vala-gen-introspect-0.56 --version gives 1: /usr/bin/vala-gen-introspect-0.56: line 10: basename: command not found
 program: /usr/bin/valac-0.56 --version gives 0: Vala 0.56.19
 program: /usr/bin/vapigen-0.56 --version gives 0: Vala API Generator 0.56.19
