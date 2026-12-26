@@ -1,0 +1,16 @@
+libfwupd
+glib
+libxmlb
+libusb
+curl
+sqlite
+openssl
+gnutls
+libarchive
+libdrm
+polkit
+systemd-libs
+readline
+zlib
+xz
+efivar

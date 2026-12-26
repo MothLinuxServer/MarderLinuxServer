@@ -1,0 +1,10 @@
+python3 - "$1" "$version" <<'PY'
+import pathlib, shutil, sys, sysconfig
+stage, version = sys.argv[1:]
+site = pathlib.Path(stage + sysconfig.get_path("purelib"))
+site.mkdir(parents=True, exist_ok=True)
+shutil.copytree("src/jinja2", site / "jinja2")
+dist = site / ("jinja2-" + version + ".dist-info")
+dist.mkdir()
+(dist / "METADATA").write_text("Metadata-Version: 2.1\nName: jinja2\nVersion: " + version + "\n")
+PY

@@ -1,0 +1,13 @@
+meson setup build --prefix=/usr --libdir=lib --libexecdir=lib --sysconfdir=/etc --localstatedir=/var --buildtype=release --wrap-mode=nodownload \
+    -Dtests=false -Ddocs=disabled -Dman=false -Dvalgrind=disabled -Dumockdev_tests=disabled \
+    -Dsystemd=enabled -Dlogind=disabled -Dpolkit=enabled -Dsystemd_unit_user= \
+    -Dgnutls=enabled -Dopenssl=enabled -Dlibdrm=enabled -Dblkid=enabled -Dreadline=enabled \
+    -Dpassim=disabled -Dbluez=disabled -Dplugin_modem_manager=disabled -Dlibmnl=disabled \
+    -Dintrospection=enabled -Dfirmware-packager=false -Dlvfs=true -Dp2p_policy=none
+meson compile -C build -j "$JOBS"
+DESTDIR="$1" meson install -C build --no-rebuild
+mkdir -p "$1/usr/share/doc/fwupd" "$1/usr/lib/systemd/system-preset"
+install -m 644 README.md "$1/usr/share/doc/fwupd/README.md"
+for unit in "$1"/usr/lib/systemd/system/fwupd*.service "$1"/usr/lib/systemd/system/fwupd*.timer; do
+    if [ -f "$unit" ]; then printf 'disable %s\n' "${unit##*/}"; fi
+done > "$1/usr/lib/systemd/system-preset/80-fwupd.preset"
