@@ -1,0 +1,4 @@
+status: ok
+version: 1.8.1-1
+package: gparted-1.8.1-1-x86_64.emperor.tar.zst, 1073068 bytes, 79 files
+program: /usr/bin/gparted --version gives 1: /usr/bin/gparted: line 33: pidof: command not found
