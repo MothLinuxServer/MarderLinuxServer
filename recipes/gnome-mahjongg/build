@@ -1,4 +1,0 @@
-sed -i "/subdir('tests')/d" meson.build
-meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload 
-meson compile -C build -j 2
-meson install -C build --destdir "$1" --no-rebuild

@@ -1,0 +1,3 @@
+cmake -S . -B build -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DGIT_EXECUTABLE=/bin/false -DFETCHCONTENT_FULLY_DISCONNECTED=ON -Dbuild_doc=OFF -Duse_libclang=OFF
+cmake --build build
+DESTDIR="$1" cmake --install build
