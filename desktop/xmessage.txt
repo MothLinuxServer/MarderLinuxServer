@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.7-1
+package: xmessage-1.0.7-1-x86_64.emperor.tar.zst, 13299 bytes, 5 files
+program: /usr/bin/xmessage --version gives 0: xmessage 1.0.7

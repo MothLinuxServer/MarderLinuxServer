@@ -1,7 +1,0 @@
-status: failed
-version: 2026.07.18-3
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-zathura is not installed
