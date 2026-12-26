@@ -1,124 +1,124 @@
 status: failed
-version: 0.13.1-1
-failed at: build
+version: 0.13.1-2
+failed at: test in a clean system
 
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT Limit.lo -MD -MP -MF .deps/Limit.Tpo -c -o Limit.lo Limit.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT Limit.lo -MD -MP -MF .deps/Limit.Tpo -c Limit.cc  -fPIC -DPIC -o .libs/Limit.o
-mv -f .deps/Table.Tpo .deps/Table.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT TableFormatter.lo -MD -MP -MF .deps/TableFormatter.Tpo -c -o TableFormatter.lo TableFormatter.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT TableFormatter.lo -MD -MP -MF .deps/TableFormatter.Tpo -c TableFormatter.cc  -fPIC -DPIC -o .libs/TableFormatter.o
-mv -f .deps/GetOpts.Tpo .deps/GetOpts.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT CsvFormatter.lo -MD -MP -MF .deps/CsvFormatter.Tpo -c -o CsvFormatter.lo CsvFormatter.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT CsvFormatter.lo -MD -MP -MF .deps/CsvFormatter.Tpo -c CsvFormatter.cc  -fPIC -DPIC -o .libs/CsvFormatter.o
-mv -f .deps/TableFormatter.Tpo .deps/TableFormatter.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT JsonFormatter.lo -MD -MP -MF .deps/JsonFormatter.Tpo -c -o JsonFormatter.lo JsonFormatter.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT JsonFormatter.lo -MD -MP -MF .deps/JsonFormatter.Tpo -c JsonFormatter.cc  -fPIC -DPIC -o .libs/JsonFormatter.o
-mv -f .deps/JsonFormatter.Tpo .deps/JsonFormatter.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT OutputOptions.lo -MD -MP -MF .deps/OutputOptions.Tpo -c -o OutputOptions.lo OutputOptions.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT OutputOptions.lo -MD -MP -MF .deps/OutputOptions.Tpo -c OutputOptions.cc  -fPIC -DPIC -o .libs/OutputOptions.o
-mv -f .deps/Limit.Tpo .deps/Limit.Plo
-mv -f .deps/HumanString.Tpo .deps/HumanString.Plo
-mv -f .deps/CsvFormatter.Tpo .deps/CsvFormatter.Plo
-mv -f .deps/OutputOptions.Tpo .deps/OutputOptions.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=link g++  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override   -o libutils.la  Table.lo text.lo help.lo console.lo equal-date.lo GetOpts.lo Range.lo HumanString.lo Limit.lo TableFormatter.lo CsvFormatter.lo JsonFormatter.lo OutputOptions.lo ../../snapper/libsnapper.la -ltinfo -lbtrfs 
-libtool: link: ar cr .libs/libutils.a .libs/Table.o .libs/text.o .libs/help.o .libs/console.o .libs/equal-date.o .libs/GetOpts.o .libs/Range.o .libs/HumanString.o .libs/Limit.o .libs/TableFormatter.o .libs/CsvFormatter.o .libs/JsonFormatter.o .libs/OutputOptions.o 
-libtool: link: ranlib .libs/libutils.a
-libtool: link: ( cd ".libs" && rm -f "libutils.la" && ln -s "../libutils.la" "libutils.la" )
-make[3]: Leaving directory '/build/work/snapper/build/client/utils'
-Making all in proxy
-make[3]: Entering directory '/build/work/snapper/build/client/proxy'
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT types.lo -MD -MP -MF .deps/types.Tpo -c -o types.lo types.cc
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT commands.lo -MD -MP -MF .deps/commands.Tpo -c -o commands.lo commands.cc
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT errors.lo -MD -MP -MF .deps/errors.Tpo -c -o errors.lo errors.cc
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT proxy.lo -MD -MP -MF .deps/proxy.Tpo -c -o proxy.lo proxy.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT errors.lo -MD -MP -MF .deps/errors.Tpo -c errors.cc  -fPIC -DPIC -o .libs/errors.o
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT commands.lo -MD -MP -MF .deps/commands.Tpo -c commands.cc  -fPIC -DPIC -o .libs/commands.o
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT types.lo -MD -MP -MF .deps/types.Tpo -c types.cc  -fPIC -DPIC -o .libs/types.o
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT proxy.lo -MD -MP -MF .deps/proxy.Tpo -c proxy.cc  -fPIC -DPIC -o .libs/proxy.o
-mv -f .deps/proxy.Tpo .deps/proxy.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT proxy-dbus.lo -MD -MP -MF .deps/proxy-dbus.Tpo -c -o proxy-dbus.lo proxy-dbus.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT proxy-dbus.lo -MD -MP -MF .deps/proxy-dbus.Tpo -c proxy-dbus.cc  -fPIC -DPIC -o .libs/proxy-dbus.o
-mv -f .deps/types.Tpo .deps/types.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT proxy-lib.lo -MD -MP -MF .deps/proxy-lib.Tpo -c -o proxy-lib.lo proxy-lib.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT proxy-lib.lo -MD -MP -MF .deps/proxy-lib.Tpo -c proxy-lib.cc  -fPIC -DPIC -o .libs/proxy-lib.o
-mv -f .deps/errors.Tpo .deps/errors.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT locker.lo -MD -MP -MF .deps/locker.Tpo -c -o locker.lo locker.cc
-libtool: compile:  g++ -DHAVE_CONFIG_H -I. -I../.. -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR=\"/etc/sysconfig\" -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT locker.lo -MD -MP -MF .deps/locker.Tpo -c locker.cc  -fPIC -DPIC -o .libs/locker.o
-mv -f .deps/locker.Tpo .deps/locker.Plo
-mv -f .deps/proxy-lib.Tpo .deps/proxy-lib.Plo
-mv -f .deps/commands.Tpo .deps/commands.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=link g++  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override   -o libclient.la  types.lo commands.lo errors.lo ../utils/libutils.la ../../dbus/libdbus.la -lbtrfs 
-libtool: link: (cd .libs/libclient.lax/libutils.a && ar x "/build/work/snapper/build/client/proxy/../utils/.libs/libutils.a")
-libtool: link: (cd .libs/libclient.lax/libdbus.a && ar x "/build/work/snapper/build/client/proxy/../../dbus/.libs/libdbus.a")
-libtool: link: ar cr .libs/libclient.a .libs/types.o .libs/commands.o .libs/errors.o   .libs/libclient.lax/libutils.a/CsvFormatter.o .libs/libclient.lax/libutils.a/GetOpts.o .libs/libclient.lax/libutils.a/HumanString.o .libs/libclient.lax/libutils.a/JsonFormatter.o .libs/libclient.lax/libutils.a/Limit.o .libs/libclient.lax/libutils.a/OutputOptions.o .libs/libclient.lax/libutils.a/Range.o .libs/lib
-libtool: link: ranlib .libs/libclient.a
-libtool: link: rm -fr .libs/libclient.lax
-libtool: link: ( cd ".libs" && rm -f "libclient.la" && ln -s "../libclient.la" "libclient.la" )
-mv -f .deps/proxy-dbus.Tpo .deps/proxy-dbus.Plo
-/bin/sh ../../libtool  --tag=CXX   --mode=link g++  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override   -o libproxy.la  proxy.lo proxy-dbus.lo proxy-lib.lo locker.lo  -lbtrfs 
-libtool: link: ar cr .libs/libproxy.a .libs/proxy.o .libs/proxy-dbus.o .libs/proxy-lib.o .libs/locker.o 
-libtool: link: ranlib .libs/libproxy.a
-libtool: link: ( cd ".libs" && rm -f "libproxy.la" && ln -s "../libproxy.la" "libproxy.la" )
-make[3]: Leaving directory '/build/work/snapper/build/client/proxy'
-Making all in snapper
-make[3]: Entering directory '/build/work/snapper/build/client/snapper'
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT snapper.o -MD -MP -MF .deps/snapper.Tpo -c -o snapper.o snapper.cc
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-list-configs.o -MD -MP -MF .deps/cmd-list-configs.Tpo -c -o cmd-list-configs.o cmd-list-configs.cc
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-create-config.o -MD -MP -MF .deps/cmd-create-config.Tpo -c -o cmd-create-config.o cmd-create-config.cc
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-delete-config.o -MD -MP -MF .deps/cmd-delete-config.Tpo -c -o cmd-delete-config.o cmd-delete-config.cc
-mv -f .deps/cmd-delete-config.Tpo .deps/cmd-delete-config.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-get-config.o -MD -MP -MF .deps/cmd-get-config.Tpo -c -o cmd-get-config.o cmd-get-config.cc
-mv -f .deps/cmd-create-config.Tpo .deps/cmd-create-config.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-set-config.o -MD -MP -MF .deps/cmd-set-config.Tpo -c -o cmd-set-config.o cmd-set-config.cc
-mv -f .deps/cmd-set-config.Tpo .deps/cmd-set-config.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-list.o -MD -MP -MF .deps/cmd-list.Tpo -c -o cmd-list.o cmd-list.cc
-mv -f .deps/cmd-list-configs.Tpo .deps/cmd-list-configs.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-create.o -MD -MP -MF .deps/cmd-create.Tpo -c -o cmd-create.o cmd-create.cc
-mv -f .deps/cmd-get-config.Tpo .deps/cmd-get-config.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-modify.o -MD -MP -MF .deps/cmd-modify.Tpo -c -o cmd-modify.o cmd-modify.cc
-mv -f .deps/cmd-create.Tpo .deps/cmd-create.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-delete.o -MD -MP -MF .deps/cmd-delete.Tpo -c -o cmd-delete.o cmd-delete.cc
-mv -f .deps/snapper.Tpo .deps/snapper.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-mount.o -MD -MP -MF .deps/cmd-mount.Tpo -c -o cmd-mount.o cmd-mount.cc
-mv -f .deps/cmd-mount.Tpo .deps/cmd-mount.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-umount.o -MD -MP -MF .deps/cmd-umount.Tpo -c -o cmd-umount.o cmd-umount.cc
-mv -f .deps/cmd-delete.Tpo .deps/cmd-delete.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-status.o -MD -MP -MF .deps/cmd-status.Tpo -c -o cmd-status.o cmd-status.cc
-mv -f .deps/cmd-umount.Tpo .deps/cmd-umount.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-diff.o -MD -MP -MF .deps/cmd-diff.Tpo -c -o cmd-diff.o cmd-diff.cc
-mv -f .deps/cmd-list.Tpo .deps/cmd-list.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-xadiff.o -MD -MP -MF .deps/cmd-xadiff.Tpo -c -o cmd-xadiff.o cmd-xadiff.cc
-mv -f .deps/cmd-status.Tpo .deps/cmd-status.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-undochange.o -MD -MP -MF .deps/cmd-undochange.Tpo -c -o cmd-undochange.o cmd-undochange.cc
-mv -f .deps/cmd-modify.Tpo .deps/cmd-modify.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-rollback.o -MD -MP -MF .deps/cmd-rollback.Tpo -c -o cmd-rollback.o cmd-rollback.cc
-mv -f .deps/cmd-diff.Tpo .deps/cmd-diff.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-setup-quota.o -MD -MP -MF .deps/cmd-setup-quota.Tpo -c -o cmd-setup-quota.o cmd-setup-quota.cc
-mv -f .deps/cmd-undochange.Tpo .deps/cmd-undochange.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-cleanup.o -MD -MP -MF .deps/cmd-cleanup.Tpo -c -o cmd-cleanup.o cmd-cleanup.cc
-mv -f .deps/cmd-setup-quota.Tpo .deps/cmd-setup-quota.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cmd-debug.o -MD -MP -MF .deps/cmd-debug.Tpo -c -o cmd-debug.o cmd-debug.cc
-mv -f .deps/cmd-debug.Tpo .deps/cmd-debug.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT cleanup.o -MD -MP -MF .deps/cleanup.Tpo -c -o cleanup.o `test -f '../cleanup.cc' || echo './'`../cleanup.cc
-mv -f .deps/cmd-xadiff.Tpo .deps/cmd-xadiff.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT misc.o -MD -MP -MF .deps/misc.Tpo -c -o misc.o `test -f '../misc.cc' || echo './'`../misc.cc
-mv -f .deps/cmd-rollback.Tpo .deps/cmd-rollback.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT MyFiles.o -MD -MP -MF .deps/MyFiles.Tpo -c -o MyFiles.o MyFiles.cc
-mv -f .deps/cmd-cleanup.Tpo .deps/cmd-cleanup.Po
-g++ -DHAVE_CONFIG_H -I. -I../..  -I../.. -I/usr/include/dbus-1.0 -I/usr/lib/dbus-1.0/include -DCONF_DIR='"/etc/sysconfig"'  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -MT GlobalOptions.o -MD -MP -MF .deps/GlobalOptions.Tpo -c -o GlobalOptions.o GlobalOptions.cc
-mv -f .deps/MyFiles.Tpo .deps/MyFiles.Po
-mv -f .deps/cleanup.Tpo .deps/cleanup.Po
-mv -f .deps/GlobalOptions.Tpo .deps/GlobalOptions.Po
-mv -f .deps/misc.Tpo .deps/misc.Po
-/bin/sh ../../libtool  --tag=CXX   --mode=link g++  -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override   -o snapper snapper.o cmd-list-configs.o cmd-create-config.o cmd-delete-config.o cmd-get-config.o cmd-set-config.o cmd-list.o cmd-create.o cmd-modify.o cmd-delete.o cmd-mount.o cmd-umount.o cmd-status.o cmd-diff.o cmd-xadiff.o cmd-undochange.o
-libtool: link: g++ -O2 -pipe -std=c++17 -Wall -Wextra -Wformat -Wnon-virtual-dtor -Wno-unused-parameter -Wsuggest-override -o .libs/snapper snapper.o cmd-list-configs.o cmd-create-config.o cmd-delete-config.o cmd-get-config.o cmd-set-config.o cmd-list.o cmd-create.o cmd-modify.o cmd-delete.o cmd-mount.o cmd-umount.o cmd-status.o cmd-diff.o cmd-xadiff.o cmd-undochange.o cmd-rollback.o cmd-setup-quo
-/usr/bin/ld: cannot find -ltinfo: No such file or directory
-collect2: error: ld returned 1 exit status
-make[3]: *** [Makefile:500: snapper] Error 1
-make[3]: Leaving directory '/build/work/snapper/build/client/snapper'
-make[2]: *** [Makefile:397: all-recursive] Error 1
-make[2]: Leaving directory '/build/work/snapper/build/client'
-make[1]: *** [Makefile:586: all-recursive] Error 1
+libtool: install: /usr/bin/install -c .libs/xattrs2 /build/work/snapper/stage/usr/lib/snapper/testsuite/xattrs2
+libtool: warning: '../snapper/libsnapper.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/xattrs3 /build/work/snapper/stage/usr/lib/snapper/testsuite/xattrs3
+libtool: warning: '../snapper/libsnapper.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/xattrs4 /build/work/snapper/stage/usr/lib/snapper/testsuite/xattrs4
+make[2]: Leaving directory '/build/work/snapper/build/testsuite-real'
+make[1]: Leaving directory '/build/work/snapper/build/testsuite-real'
+Making install in testsuite-cmp
+make[1]: Entering directory '/build/work/snapper/build/testsuite-cmp'
+make[2]: Entering directory '/build/work/snapper/build/testsuite-cmp'
+make[2]: Nothing to be done for 'install-exec-am'.
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/build/work/snapper/build/testsuite-cmp'
+make[1]: Leaving directory '/build/work/snapper/build/testsuite-cmp'
+Making install in stomp
+make[1]: Entering directory '/build/work/snapper/build/stomp'
+Making install in .
+make[2]: Entering directory '/build/work/snapper/build/stomp'
+make[3]: Entering directory '/build/work/snapper/build/stomp'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/snapper/build/stomp'
+make[2]: Leaving directory '/build/work/snapper/build/stomp'
+Making install in testsuite
+make[2]: Entering directory '/build/work/snapper/build/stomp/testsuite'
+Making install in .
+make[3]: Entering directory '/build/work/snapper/build/stomp/testsuite'
+make[4]: Entering directory '/build/work/snapper/build/stomp/testsuite'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/build/work/snapper/build/stomp/testsuite'
+make[3]: Leaving directory '/build/work/snapper/build/stomp/testsuite'
+make[2]: Leaving directory '/build/work/snapper/build/stomp/testsuite'
+make[1]: Leaving directory '/build/work/snapper/build/stomp'
+Making install in zypp-plugin
+make[1]: Entering directory '/build/work/snapper/build/zypp-plugin'
+Making install in .
+make[2]: Entering directory '/build/work/snapper/build/zypp-plugin'
+make[3]: Entering directory '/build/work/snapper/build/zypp-plugin'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/build/work/snapper/build/zypp-plugin'
+make[2]: Leaving directory '/build/work/snapper/build/zypp-plugin'
+Making install in testsuite
+make[2]: Entering directory '/build/work/snapper/build/zypp-plugin/testsuite'
+make[3]: Entering directory '/build/work/snapper/build/zypp-plugin/testsuite'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/snapper/build/zypp-plugin/testsuite'
+make[2]: Leaving directory '/build/work/snapper/build/zypp-plugin/testsuite'
+make[1]: Leaving directory '/build/work/snapper/build/zypp-plugin'
+make[1]: Entering directory '/build/work/snapper/build'
+make[2]: Entering directory '/build/work/snapper/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/snapper/stage/usr/share/doc/snapper'
+ /usr/bin/install -c -m 644 AUTHORS COPYING '/build/work/snapper/stage/usr/share/doc/snapper'
+make[2]: Leaving directory '/build/work/snapper/build'
 make[1]: Leaving directory '/build/work/snapper/build'
-make: *** [Makefile:489: all] Error 2
-emperor-build: snapper: build failed
+/build/output/libsnapper-0.13.1-2-x86_64.emperor.tar.zst
+/build/output/snapper-0.13.1-2-x86_64.emperor.tar.zst
+/build/output/snapper-pam-0.13.1-2-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  bzip2 1.0.8-1
+  icu 78.3-1
+  openssl 3.5.10-1
+  xz 5.8.5-1
+  zlib 1.4-1
+  zstd 1.6.0-1
+  boost 1.92.0-2
+  ncurses 6.6-1
+  readline 8.3-2
+  libxml2 2.15.4-1
+  attr 2.6.0-1
+  acl 2.4.0-1
+  systemd-libs 263-6
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  util-linux 2.42.4-3
+  btrfs-progs 7.3-1
+  libsnapper 0.13.1-2
+  expat 2.11.0-1
+  dbus 1.16.6-2
+  bash 5.3-3
+  coreutils 9.12-1
+  snapper 0.13.1-2
+  pam 1.7.4-2
+  snapper-pam 0.13.1-2
+26 packages, 52.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing bzip2 1.0.8-1
+Installing icu 78.3-1
+Installing openssl 3.5.10-1
+Installing xz 5.8.5-1
+Installing zlib 1.4-1
+Installing zstd 1.6.0-1
+Installing boost 1.92.0-2
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing libxml2 2.15.4-1
+Installing attr 2.6.0-1
+Installing acl 2.4.0-1
+Installing systemd-libs 263-6
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing util-linux 2.42.4-3
+Installing btrfs-progs 7.3-1
+Installing libsnapper 0.13.1-2
+Installing expat 2.11.0-1
+Installing dbus 1.16.6-2
+Installing bash 5.3-3
+Installing coreutils 9.12-1
+Installing snapper 0.13.1-2
+Installing pam 1.7.4-2
+Installing snapper-pam 0.13.1-2
+Installed without conflicts.
+missing library: /usr/bin/snapper
+/usr/bin/snapper: error while loading shared libraries: libjson-c.so.5: cannot open shared object file: No such file or directory
+missing library: /usr/bin/snbk
+/usr/bin/snbk: error while loading shared libraries: libjson-c.so.5: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

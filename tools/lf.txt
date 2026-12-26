@@ -1,0 +1,4 @@
+status: ok
+version: 42-1
+package: lf-42-1-x86_64.emperor.tar.zst, 2408316 bytes, 2 files
+program: /usr/bin/lf --version gives 0: Go version: go1.27.5

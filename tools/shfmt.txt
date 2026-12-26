@@ -1,0 +1,4 @@
+status: ok
+version: 3.14.1-1
+package: shfmt-3.14.1-1-x86_64.emperor.tar.zst, 1473704 bytes, 2 files
+program: /usr/bin/shfmt --version gives 0: (devel)

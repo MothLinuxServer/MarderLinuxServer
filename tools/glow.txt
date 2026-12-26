@@ -1,0 +1,4 @@
+status: ok
+version: 3.0.0-1
+package: glow-3.0.0-1-x86_64.emperor.tar.zst, 6323241 bytes, 2 files
+program: /usr/bin/glow --version gives 0: glow version unknown (built from source)

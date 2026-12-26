@@ -1,0 +1,4 @@
+status: ok
+version: 0.9.1-1
+package: duf-0.9.1-1-x86_64.emperor.tar.zst, 1558997 bytes, 2 files
+program: /usr/bin/duf --version gives 0: duf (built from source)
