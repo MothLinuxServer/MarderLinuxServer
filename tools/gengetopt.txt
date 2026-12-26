@@ -1,124 +1,124 @@
 status: failed
-version: 2.23.1-2
-failed at: build
+version: 2.23.1-3
+failed at: test in a clean system
 
-depbase=`echo free_list.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT free_list.lo -MD -MP -MF $depbase.Tpo -c -o free_list.lo free_list.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo free_multiple.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT free_multiple.lo -MD -MP -MF $depbase.Tpo -c -o free_multiple.lo free_multiple.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT free_list.lo -MD -MP -MF .deps/free_list.Tpo -c free_list.cc  -fPIC -DPIC -o .libs/free_list.o
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT free_multiple.lo -MD -MP -MF .deps/free_multiple.Tpo -c free_multiple.cc  -fPIC -DPIC -o .libs/free_multiple.o
-depbase=`echo free_string.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT free_string.lo -MD -MP -MF $depbase.Tpo -c -o free_string.lo free_string.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo generic_option.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT generic_option.lo -MD -MP -MF $depbase.Tpo -c -o generic_option.lo generic_option.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT free_string.lo -MD -MP -MF .deps/free_string.Tpo -c free_string.cc  -fPIC -DPIC -o .libs/free_string.o
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT generic_option.lo -MD -MP -MF .deps/generic_option.Tpo -c generic_option.cc  -fPIC -DPIC -o .libs/generic_option.o
-depbase=`echo given_field.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT given_field.lo -MD -MP -MF $depbase.Tpo -c -o given_field.lo given_field.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo group_counter.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT group_counter.lo -MD -MP -MF $depbase.Tpo -c -o group_counter.lo group_counter.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT given_field.lo -MD -MP -MF .deps/given_field.Tpo -c given_field.cc  -fPIC -DPIC -o .libs/given_field.o
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT group_counter.lo -MD -MP -MF .deps/group_counter.Tpo -c group_counter.cc  -fPIC -DPIC -o .libs/group_counter.o
-depbase=`echo group_option.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT group_option.lo -MD -MP -MF $depbase.Tpo -c -o group_option.lo group_option.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT group_option.lo -MD -MP -MF .deps/group_option.Tpo -c group_option.cc  -fPIC -DPIC -o .libs/group_option.o
-depbase=`echo handle_help.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT handle_help.lo -MD -MP -MF $depbase.Tpo -c -o handle_help.lo handle_help.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo handle_version.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT handle_version.lo -MD -MP -MF $depbase.Tpo -c -o handle_version.lo handle_version.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT handle_help.lo -MD -MP -MF .deps/handle_help.Tpo -c handle_help.cc  -fPIC -DPIC -o .libs/handle_help.o
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT handle_version.lo -MD -MP -MF .deps/handle_version.Tpo -c handle_version.cc  -fPIC -DPIC -o .libs/handle_version.o
-depbase=`echo header.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT header.lo -MD -MP -MF $depbase.Tpo -c -o header.lo header.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT header.lo -MD -MP -MF .deps/header.Tpo -c header.cc  -fPIC -DPIC -o .libs/header.o
-depbase=`echo init_args_info.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT init_args_info.lo -MD -MP -MF $depbase.Tpo -c -o init_args_info.lo init_args_info.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo multiple_fill_array.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT multiple_fill_array.lo -MD -MP -MF $depbase.Tpo -c -o multiple_fill_array.lo multiple_fill_array.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT init_args_info.lo -MD -MP -MF .deps/init_args_info.Tpo -c init_args_info.cc  -fPIC -DPIC -o .libs/init_args_info.o
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT multiple_fill_array.lo -MD -MP -MF .deps/multiple_fill_array.Tpo -c multiple_fill_array.cc  -fPIC -DPIC -o .libs/multiple_fill_array.o
-depbase=`echo multiple_opt_list.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT multiple_opt_list.lo -MD -MP -MF $depbase.Tpo -c -o multiple_opt_list.lo multiple_opt_list.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo option_arg.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT option_arg.lo -MD -MP -MF $depbase.Tpo -c -o option_arg.lo option_arg.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT multiple_opt_list.lo -MD -MP -MF .deps/multiple_opt_list.Tpo -c multiple_opt_list.cc  -fPIC -DPIC -o .libs/multiple_opt_list.o
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT option_arg.lo -MD -MP -MF .deps/option_arg.Tpo -c option_arg.cc  -fPIC -DPIC -o .libs/option_arg.o
-depbase=`echo print_help_string.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT print_help_string.lo -MD -MP -MF $depbase.Tpo -c -o print_help_string.lo print_help_string.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT print_help_string.lo -MD -MP -MF .deps/print_help_string.Tpo -c print_help_string.cc  -fPIC -DPIC -o .libs/print_help_string.o
-depbase=`echo required_option.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT required_option.lo -MD -MP -MF $depbase.Tpo -c -o required_option.lo required_option.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT required_option.lo -MD -MP -MF .deps/required_option.Tpo -c required_option.cc  -fPIC -DPIC -o .libs/required_option.o
-depbase=`echo reset_group.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT reset_group.lo -MD -MP -MF $depbase.Tpo -c -o reset_group.lo reset_group.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT reset_group.lo -MD -MP -MF .deps/reset_group.Tpo -c reset_group.cc  -fPIC -DPIC -o .libs/reset_group.o
-depbase=`echo update_given.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT update_given.lo -MD -MP -MF $depbase.Tpo -c -o update_given.lo update_given.cc &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT update_given.lo -MD -MP -MF .deps/update_given.Tpo -c update_given.cc  -fPIC -DPIC -o .libs/update_given.o
-/bin/sh ../../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -O2 -pipe   -o libgen.la   c_source.lo check_modes.lo clear_arg.lo clear_given.lo copyright.lo custom_getopt_gen.lo dependant_option.lo enum_decl.lo exit_failure.lo file_save.lo file_save_multiple.lo free_list.lo free_multiple.lo free_string.lo generic_option.lo given_field.lo group_counter.lo group_option.lo handle_help.lo handle_ve
-libtool: link: ar cr .libs/libgen.a .libs/c_source.o .libs/check_modes.o .libs/clear_arg.o .libs/clear_given.o .libs/copyright.o .libs/custom_getopt_gen.o .libs/dependant_option.o .libs/enum_decl.o .libs/exit_failure.o .libs/file_save.o .libs/file_save_multiple.o .libs/free_list.o .libs/free_multiple.o .libs/free_string.o .libs/generic_option.o .libs/given_field.o .libs/group_counter.o .libs/group
-libtool: link: ranlib .libs/libgen.a
-libtool: link: ( cd ".libs" && rm -f "libgen.la" && ln -s "../libgen.la" "libgen.la" )
+if (/bin/sh '/build/work/gengetopt/build/build-aux/missing' makeinfo --version) >/dev/null 2>&1; then \
+  for f in gengetopt.info gengetopt.info-[0-9] gengetopt.info-[0-9][0-9] gengetopt.i[0-9] gengetopt.i[0-9][0-9]; do \
+    if test -f $f; then mv $f $backupdir; restore=mv; else :; fi; \
+  done; \
+else :; fi && \
+if /bin/sh '/build/work/gengetopt/build/build-aux/missing' makeinfo   -I . \
+ -o gengetopt.info `test -f 'gengetopt.texi' || echo './'`gengetopt.texi; \
+then \
+  rc=0; \
+else \
+  rc=$?; \
+  $restore $backupdir/* `echo "./gengetopt.info" | sed 's|[^/]*$||'`; \
+fi; \
+rm -rf $backupdir; exit $rc
+rm -rf gengetopt.htp
+if /bin/sh '/build/work/gengetopt/build/build-aux/missing' makeinfo --html --no-split  -I . \
+ -o gengetopt.htp `test -f 'gengetopt.texi' || echo './'`gengetopt.texi; \
+then \
+  rm -rf gengetopt.html && mv gengetopt.htp gengetopt.html; \
+else \
+  rm -rf gengetopt.htp; exit 1; \
+fi
+gengetopt.texi:2115: warning: @refill is obsolete
+gengetopt.texi:2115: warning: @refill is obsolete
+gengetopt.texi:71: warning: no HTML cross-references entry found for `dir'
+make[3]: Leaving directory '/build/work/gengetopt/build/doc'
+make[2]: Leaving directory '/build/work/gengetopt/build/doc'
+make[2]: Entering directory '/build/work/gengetopt/build'
+make[2]: Leaving directory '/build/work/gengetopt/build'
+make[1]: Leaving directory '/build/work/gengetopt/build'
+Making install in gl
+make[1]: Entering directory '/build/work/gengetopt/build/gl'
+make  install-recursive
+make[2]: Entering directory '/build/work/gengetopt/build/gl'
+make[3]: Entering directory '/build/work/gengetopt/build/gl'
+make[4]: Entering directory '/build/work/gengetopt/build/gl'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Leaving directory '/build/work/gengetopt/build/gl'
+make[3]: Leaving directory '/build/work/gengetopt/build/gl'
+make[2]: Leaving directory '/build/work/gengetopt/build/gl'
+make[1]: Leaving directory '/build/work/gengetopt/build/gl'
+Making install in src
+make[1]: Entering directory '/build/work/gengetopt/build/src'
+make  install-recursive
+make[2]: Entering directory '/build/work/gengetopt/build/src'
+Making install in skels
+make[3]: Entering directory '/build/work/gengetopt/build/src/skels'
+make  install-am
+make[4]: Entering directory '/build/work/gengetopt/build/src/skels'
+make[5]: Entering directory '/build/work/gengetopt/build/src/skels'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
 make[5]: Leaving directory '/build/work/gengetopt/build/src/skels'
 make[4]: Leaving directory '/build/work/gengetopt/build/src/skels'
-Making all in tests
+make[3]: Leaving directory '/build/work/gengetopt/build/src/skels'
+Making install in tests
+make[3]: Entering directory '/build/work/gengetopt/build/src/tests'
 make[4]: Entering directory '/build/work/gengetopt/build/src/tests'
-make[4]: Nothing to be done for 'all'.
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
 make[4]: Leaving directory '/build/work/gengetopt/build/src/tests'
+make[3]: Leaving directory '/build/work/gengetopt/build/src/tests'
+make[3]: Entering directory '/build/work/gengetopt/build/src'
 make[4]: Entering directory '/build/work/gengetopt/build/src'
-depbase=`echo gengetopt.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -MT gengetopt.o -MD -MP -MF $depbase.Tpo -c -o gengetopt.o gengetopt.cc &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo acceptedvalues.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -MT acceptedvalues.lo -MD -MP -MF $depbase.Tpo -c -o acceptedvalues.lo acceptedvalues.cpp &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo argsdef.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -std=gnu17 -MT argsdef.lo -MD -MP -MF $depbase.Tpo -c -o argsdef.lo argsdef.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-depbase=`echo cmdline.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -std=gnu17 -MT cmdline.lo -MD -MP -MF $depbase.Tpo -c -o cmdline.lo cmdline.c &&\
-mv -f $depbase.Tpo $depbase.Plo
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -I../gl -I../gl -O2 -pipe -std=gnu17 -MT cmdline.lo -MD -MP -MF .deps/cmdline.Tpo -c cmdline.c  -fPIC -DPIC -o .libs/cmdline.o
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -I../gl -I../gl -O2 -pipe -MT acceptedvalues.lo -MD -MP -MF .deps/acceptedvalues.Tpo -c acceptedvalues.cpp  -fPIC -DPIC -o .libs/acceptedvalues.o
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -I../gl -I../gl -O2 -pipe -std=gnu17 -MT argsdef.lo -MD -MP -MF .deps/argsdef.Tpo -c argsdef.c  -fPIC -DPIC -o .libs/argsdef.o
-depbase=`echo fileutils.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -MT fileutils.lo -MD -MP -MF $depbase.Tpo -c -o fileutils.lo fileutils.cpp &&\
-mv -f $depbase.Tpo $depbase.Plo
-In file included from /usr/include/features.h:540,
-                 from /usr/include/bits/libc-header-start.h:33,
-                 from /usr/include/stdio.h:28,
-                 from cmdline.c:16:
-../gl/string.h:801:20: error: expected identifier or '(' before '_Generic'
-  801 | _GL_EXTERN_C void *memchr (const void *__s, int __c, size_t __n)
-      |                    ^~~~~~
-make[4]: *** [Makefile:1197: cmdline.lo] Error 1
-make[4]: *** Waiting for unfinished jobs....
-libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -I../gl -I../gl -O2 -pipe -MT fileutils.lo -MD -MP -MF .deps/fileutils.Tpo -c fileutils.cpp  -fPIC -DPIC -o .libs/fileutils.o
+ /usr/bin/mkdir -p '/build/work/gengetopt/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/gengetopt/stage/usr/share/gengetopt'
+ /usr/bin/install -c -m 644 gnugetopt.h getopt.c getopt1.c '/build/work/gengetopt/stage/usr/share/gengetopt'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c gengetopt '/build/work/gengetopt/stage/usr/bin'
+libtool: install: /usr/bin/install -c gengetopt /build/work/gengetopt/stage/usr/bin/gengetopt
 make[4]: Leaving directory '/build/work/gengetopt/build/src'
-make[3]: *** [Makefile:1286: all-recursive] Error 1
 make[3]: Leaving directory '/build/work/gengetopt/build/src'
-make[2]: *** [Makefile:1061: all] Error 2
 make[2]: Leaving directory '/build/work/gengetopt/build/src'
-make[1]: *** [Makefile:1056: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/gengetopt/build/src'
+Making install in tests
+make[1]: Entering directory '/build/work/gengetopt/build/tests'
+make  install-am
+make[2]: Entering directory '/build/work/gengetopt/build/tests'
+make[3]: Entering directory '/build/work/gengetopt/build/tests'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/gengetopt/stage/usr/share/doc/gengetopt/examples'
+ /usr/bin/install -c -m 644 test_manual_help.c test_manual_help_cmd.c test_manual_help_cmd.ggo test_manual_help_cmd.h '/build/work/gengetopt/stage/usr/share/doc/gengetopt/examples'
+make[3]: Leaving directory '/build/work/gengetopt/build/tests'
+make[2]: Leaving directory '/build/work/gengetopt/build/tests'
+make[1]: Leaving directory '/build/work/gengetopt/build/tests'
+Making install in doc
+make[1]: Entering directory '/build/work/gengetopt/build/doc'
+make  install-am
+make[2]: Entering directory '/build/work/gengetopt/build/doc'
+make[3]: Entering directory '/build/work/gengetopt/build/doc'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/gengetopt/stage/usr/share/doc/gengetopt'
+ /usr/bin/mkdir -p '/build/work/gengetopt/stage/usr/share/doc/gengetopt/examples'
+ /usr/bin/mkdir -p '/build/work/gengetopt/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 gengetopt.html index.html '/build/work/gengetopt/stage/usr/share/doc/gengetopt'
+ /usr/bin/mkdir -p '/build/work/gengetopt/stage/usr/share/info'
+ /usr/bin/install -c -m 644 README.example cmdline1.c cmdline1.h cmdline2.c cmdline2.h main1.cc main2.c sample1.ggo sample2.ggo '/build/work/gengetopt/stage/usr/share/doc/gengetopt/examples'
+ /usr/bin/install -c -m 644 gengetopt.1 '/build/work/gengetopt/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 ./gengetopt.info ./index.info '/build/work/gengetopt/stage/usr/share/info'
+ install-info --info-dir='/build/work/gengetopt/stage/usr/share/info' '/build/work/gengetopt/stage/usr/share/info/gengetopt.info'
+ install-info --info-dir='/build/work/gengetopt/stage/usr/share/info' '/build/work/gengetopt/stage/usr/share/info/index.info'
+install-info: warning: no info dir entry in `/build/work/gengetopt/stage/usr/share/info/index.info'
+make[3]: Leaving directory '/build/work/gengetopt/build/doc'
+make[2]: Leaving directory '/build/work/gengetopt/build/doc'
+make[1]: Leaving directory '/build/work/gengetopt/build/doc'
+make[1]: Entering directory '/build/work/gengetopt/build'
+make[2]: Entering directory '/build/work/gengetopt/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/gengetopt/stage/usr/share/doc/gengetopt'
+ /usr/bin/install -c -m 644 ChangeLog COPYING NEWS THANKS INSTALL README LICENSE '/build/work/gengetopt/stage/usr/share/doc/gengetopt'
+make[2]: Leaving directory '/build/work/gengetopt/build'
 make[1]: Leaving directory '/build/work/gengetopt/build'
-make: *** [Makefile:967: all] Error 2
-emperor-build: gengetopt: build failed
+/build/output/gengetopt-2.23.1-3-x86_64.emperor.tar.zst
+== test in a clean system
+  gengetopt 2.23.1-3
+1 packages, 0.0 MB to fetch at most
+Installing gengetopt 2.23.1-3
+Installed without conflicts.
+missing library: /usr/bin/gengetopt
+/usr/bin/gengetopt: error while loading shared libraries: libstdc++.so.6: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.

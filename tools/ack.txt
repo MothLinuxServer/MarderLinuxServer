@@ -1,0 +1,4 @@
+status: ok
+version: 3.10.0-1
+package: ack-3.10.0-1-x86_64.emperor.tar.zst, 60075 bytes, 23 files
+program: /usr/bin/ack --version gives 0: ack v3.10.0 (standard build)

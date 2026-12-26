@@ -1,0 +1,3 @@
+status: ok
+version: 1.18-1
+package: perl-file-next-1.18-1-x86_64.emperor.tar.zst, 8705 bytes, 3 files

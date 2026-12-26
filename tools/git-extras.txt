@@ -1,0 +1,15 @@
+status: ok
+version: 7.4.0-1
+package: git-extras-7.4.0-1-x86_64.emperor.tar.zst, 80623 bytes, 157 files
+program: /usr/bin/git-abort --version gives 128: Not a git repo!
+program: /usr/bin/git-alias --version gives 1: 
+program: /usr/bin/git-archive-file --version gives 128: Not a git repo!
+program: /usr/bin/git-authors --version gives 128: Not a git repo!
+program: /usr/bin/git-browse --version gives 128: Not a git repo!
+program: /usr/bin/git-browse-ci --version gives 128: Not a git repo!
+program: /usr/bin/git-brv --version gives 128: Not a git repo!
+program: /usr/bin/git-bulk --version gives 1: usage: git bulk [--no-follow-symlinks] [--no-follow-hidden] [-q|--quiet] [-g] ([-a]|[-w <ws-name>]) <git command>
+program: /usr/bin/git-changelog --version gives 128: Not a git repo!
+program: /usr/bin/git-clear --version gives 128: Not a git repo!
+program: /usr/bin/git-clear-soft --version gives 128: Not a git repo!
+program: /usr/bin/git-coauthor --version gives 128: Not a git repo!

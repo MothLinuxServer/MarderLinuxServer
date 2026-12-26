@@ -1,15 +1,12 @@
 status: ok
-version: 20261022-4
-package: parallel-20261022-4-x86_64.emperor.tar.zst, 2111797 bytes, 90 files
+version: 20261022-5
+package: parallel-20261022-5-x86_64.emperor.tar.zst, 2106521 bytes, 81 files
 program: /usr/bin/env_parallel --version gives 0: Unknown option: --version
-program: /usr/bin/env_parallel.ash --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.ash': Permission denied (os error 13)
 program: /usr/bin/env_parallel.bash --version gives 0: 
-program: /usr/bin/env_parallel.csh --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.csh': Permission denied (os error 13)
-program: /usr/bin/env_parallel.dash --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.dash': Permission denied (os error 13)
-program: /usr/bin/env_parallel.fish --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.fish': Permission denied (os error 13)
-program: /usr/bin/env_parallel.ksh --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.ksh': Permission denied (os error 13)
-program: /usr/bin/env_parallel.mksh --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.mksh': Permission denied (os error 13)
-program: /usr/bin/env_parallel.pdksh --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.pdksh': Permission denied (os error 13)
 program: /usr/bin/env_parallel.sh --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.sh': Permission denied (os error 13)
-program: /usr/bin/env_parallel.tcsh --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.tcsh': Permission denied (os error 13)
-program: /usr/bin/env_parallel.zsh --version gives 126: chroot: failed to run command '/usr/bin/env_parallel.zsh': Permission denied (os error 13)
+program: /usr/bin/niceload --version gives 0: GNU niceload 20261022
+program: /usr/bin/parallel --version gives 0: GNU parallel 20261022
+program: /usr/bin/parcat --version gives 1: parcat: Cannot open --version
+program: /usr/bin/parset --version gives 0: Unknown option: --version
+program: /usr/bin/parsort --version gives 0: GNU parsort 20261022
+program: /usr/bin/sql --version gives 0: GNU sql 20261022

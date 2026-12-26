@@ -1,4 +1,4 @@
 status: ok
-version: 0.69-3
-package: dhex-0.69-3-x86_64.emperor.tar.zst, 57118 bytes, 3 files
+version: 0.69-4
+package: dhex-0.69-4-x86_64.emperor.tar.zst, 57118 bytes, 3 files
 program: /usr/bin/dhex --version gives 0: *** DHEX 0.69

@@ -1,4 +1,4 @@
 status: ok
-version: 2.8-2
-package: pigz-2.8-2-x86_64.emperor.tar.zst, 82715 bytes, 3 files
+version: 2.8-3
+package: pigz-2.8-3-x86_64.emperor.tar.zst, 82715 bytes, 3 files
 program: /usr/bin/pigz --version gives 0: pigz 2.8
