@@ -1,0 +1,124 @@
+status: failed
+version: 2.21.0-1
+failed at: test in a clean system
+
+[144/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_summaries.cpp.o
+[145/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_programmemory.cpp.o
+[146/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_settings.cpp.o
+[147/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_timer.cpp.o
+[148/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_suppressions.cpp.o
+[149/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_utils.cpp.o
+[150/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_token.cpp.o
+[151/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_vf_analyzers.cpp.o
+[152/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_tokenlist.cpp.o
+[153/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_vf_common.cpp.o
+[154/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_vfvalue.cpp.o
+[155/170] Building CXX object cli/CMakeFiles/cli.dir/executor.cpp.o
+[156/170] Building CXX object cli/CMakeFiles/cli.dir/filelister.cpp.o
+[157/170] Building CXX object cli/CMakeFiles/cli.dir/sehwrapper.cpp.o
+[158/170] Building CXX object cli/CMakeFiles/cli.dir/signalhandler.cpp.o
+[159/170] Building CXX object cli/CMakeFiles/cli.dir/singleexecutor.cpp.o
+[160/170] Building CXX object cli/CMakeFiles/cli.dir/stacktrace.cpp.o
+[161/170] Building CXX object cli/CMakeFiles/cli.dir/processexecutor.cpp.o
+[162/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_vf_settokenvalue.cpp.o
+[163/170] Building CXX object cli/CMakeFiles/cli.dir/threadexecutor.cpp.o
+[164/170] Building CXX object lib/CMakeFiles/cppcheck-core.dir/build/mc_templatesimplifier.cpp.o
+[165/170] Linking CXX static library lib/libfrontend.a
+[166/170] Linking CXX static library lib/libcli.a
+[167/170] Linking CXX executable bin/dmake
+[168/170] cd /build/work/cppcheck/build && /build/work/cppcheck/build/build/bin/dmake
+[169/170] Building CXX object cli/CMakeFiles/cppcheck.dir/main.cpp.o
+[170/170] Linking CXX executable bin/cppcheck
+-- Install configuration: "Release"
+-- Installing: /build/work/cppcheck/stage/usr/bin/cppcheck
+-- Installing: /build/work/cppcheck/stage/usr/bin/cppcheck-htmlreport
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/__init__.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/cppcheck.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/cppcheckdata.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/findcasts.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/misc.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/misra.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/misra_9.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/naming.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/namingng.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/runaddon.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/threadsafety.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/y2038.py
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/ROS_naming.json
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/namingng.config.json
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/addons/namingng.json
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/avr.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/bento4.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/boost.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/bsd.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/cairo.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/cppcheck-lib.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/cppunit.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/dpdk.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/embedded_sql.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/emscripten.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/ginac.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/gnu.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/googletest.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/gtk.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/icu.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/kde.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/libcerror.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/libcurl.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/libsigc++.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/lua.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/mfc.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/microsoft_atl.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/microsoft_sal.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/microsoft_unittest.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/motif.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/nspr.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/ntl.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/opencv2.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/opengl.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/openmp.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/openssl.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/pcre.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/posix.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/protobuf.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/python.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/qt.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/ruby.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/sdl.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/selinux.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/sfml.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/sqlite3.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/std.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/tinyxml2.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/vcl.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/windows.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/wxsqlite3.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/wxsvg.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/wxwidgets.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/zephyr.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/cfg/zlib.cfg
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/aix_ppc64.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/arm32-wchar_t2.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/arm32-wchar_t4.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/arm64-wchar_t2.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/arm64-wchar_t4.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/avr8.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/cray_sv1.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/elbrus-e1cp.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/mips32.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/msp430_eabi_large_datamodel.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/pic16.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/pic8-enhanced.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/pic8.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/riscv32.xml
+-- Installing: /build/work/cppcheck/stage/usr/share/Cppcheck/platforms/riscv64.xml
+/build/output/cppcheck-2.21.0-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  cppcheck 2.21.0-1
+2 packages, 1.4 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing cppcheck 2.21.0-1
+Installed without conflicts.
+missing program: /usr/bin/cppcheck-htmlreport needs /usr/bin/python3
+Add the packages with these files to depends.

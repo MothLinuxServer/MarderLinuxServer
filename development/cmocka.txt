@@ -1,0 +1,3 @@
+status: ok
+version: 2.0.2-1
+package: cmocka-2.0.2-1-x86_64.emperor.tar.zst, 67087 bytes, 10 files

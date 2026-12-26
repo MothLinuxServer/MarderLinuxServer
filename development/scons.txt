@@ -1,0 +1,6 @@
+status: ok
+version: 4.11.1-1
+package: scons-4.11.1-1-x86_64.emperor.tar.zst, 2769733 bytes, 1783 files
+program: /usr/bin/scons --version gives 0: SCons by Steven Knight et al.:
+program: /usr/bin/scons-configure-cache --version gives 0: scons-configure-cache 1.0
+program: /usr/bin/sconsign --version gives 2: option --version not recognized

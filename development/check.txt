@@ -1,0 +1,124 @@
+status: failed
+version: 0.15.2-1
+failed at: test in a clean system
+
+-- Looking for SIZE_MAX
+-- Looking for SIZE_MAX - found
+-- Looking for SSIZE_MAX
+-- Looking for SSIZE_MAX - found
+-- Performing Test HAVE_STRUCT_ITIMERSPEC_IT_VALUE
+-- Performing Test HAVE_STRUCT_ITIMERSPEC_IT_VALUE - Failed
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of short
+-- Check size of short - done
+-- Check size of int
+-- Check size of int - done
+-- Check size of long
+-- Check size of long - done
+-- Check size of long long
+-- Check size of long long - done
+-- Check size of unsigned short
+-- Check size of unsigned short - done
+-- Check size of unsigned
+-- Check size of unsigned - done
+-- Check size of unsigned long
+-- Check size of unsigned long - done
+-- Check size of unsigned long long
+-- Check size of unsigned long long - done
+-- Check size of __int64
+-- Check size of __int64 - failed
+-- Check size of unsigned __int64
+-- Check size of unsigned __int64 - failed
+-- Check size of int16_t
+-- Check size of int16_t - done
+-- Check size of int32_t
+-- Check size of int32_t - done
+-- Check size of int64_t
+-- Check size of int64_t - done
+-- Check size of intmax_t
+-- Check size of intmax_t - done
+-- Check size of uint8_t
+-- Check size of uint8_t - done
+-- Check size of uint16_t
+-- Check size of uint16_t - done
+-- Check size of uint32_t
+-- Check size of uint32_t - done
+-- Check size of uint64_t
+-- Check size of uint64_t - done
+-- Check size of uintmax_t
+-- Check size of uintmax_t - done
+-- Check size of clock_t
+-- Check size of clock_t - done
+-- Check size of clockid_t
+-- Check size of clockid_t - done
+-- Check size of size_t
+-- Check size of size_t - done
+-- Check size of ssize_t
+-- Check size of ssize_t - done
+-- Check size of pid_t
+-- Check size of pid_t - done
+-- Check size of timer_t
+-- Check size of timer_t - done
+-- Looking for floor in m
+-- Looking for floor in m - found
+-- Looking for clock_gettime in rt
+-- Looking for clock_gettime in rt - found
+-- Looking for subunit_test_start in subunit
+-- Looking for subunit_test_start in subunit - not found
+-- Configuring done (2.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /build/work/check/build/build
+[1/26] Building C object src/CMakeFiles/checkShared.dir/check_error.c.o
+[2/26] Building C object src/CMakeFiles/checkShared.dir/check_list.c.o
+[3/26] Building C object src/CMakeFiles/checkShared.dir/check_log.c.o
+[4/26] Building C object src/CMakeFiles/checkShared.dir/check_msg.c.o
+[5/26] Building C object src/CMakeFiles/checkShared.dir/check.c.o
+[6/26] Building C object src/CMakeFiles/checkShared.dir/check_pack.c.o
+[7/26] Building C object src/CMakeFiles/checkShared.dir/check_str.c.o
+[8/26] Building C object src/CMakeFiles/checkShared.dir/__/lib/fpclassify.c.o
+[9/26] Building C object src/CMakeFiles/checkShared.dir/check_print.c.o
+[10/26] Building C object lib/CMakeFiles/compat.dir/fpclassify.c.o
+[11/26] Building C object lib/CMakeFiles/compat.dir/libcompat.c.o
+[12/26] Building C object src/CMakeFiles/check.dir/check_error.c.o
+[13/26] Building C object src/CMakeFiles/checkShared.dir/check_run.c.o
+[14/26] Building C object src/CMakeFiles/check.dir/check_list.c.o
+[15/26] Building C object src/CMakeFiles/check.dir/check.c.o
+[16/26] Building C object src/CMakeFiles/check.dir/check_msg.c.o
+[17/26] Building C object src/CMakeFiles/check.dir/check_log.c.o
+[18/26] Building C object src/CMakeFiles/check.dir/check_pack.c.o
+[19/26] Building C object src/CMakeFiles/check.dir/check_print.c.o
+[20/26] Linking C shared library src/libcheck.so.0.15.2
+[21/26] Building C object src/CMakeFiles/check.dir/__/lib/fpclassify.c.o
+[22/26] Creating library symlink src/libcheck.so.0 src/libcheck.so
+[23/26] Linking C static library lib/libcompat.a
+[24/26] Building C object src/CMakeFiles/check.dir/check_str.c.o
+[25/26] Building C object src/CMakeFiles/check.dir/check_run.c.o
+[26/26] Linking C static library src/libcheck.a
+-- Install configuration: "Release"
+-- Installing: /build/work/check/stage/usr/include/check_stdint.h
+-- Installing: /build/work/check/stage/usr/lib/pkgconfig/check.pc
+-- Installing: /build/work/check/stage/usr/lib/cmake/check/check-targets.cmake
+-- Installing: /build/work/check/stage/usr/lib/cmake/check/check-targets-release.cmake
+-- Installing: /build/work/check/stage/usr/lib/cmake/check/check-config.cmake
+-- Installing: /build/work/check/stage/usr/lib/cmake/check/check-config-version.cmake
+-- Installing: /build/work/check/stage/usr/lib/libcheck.a
+-- Installing: /build/work/check/stage/usr/include/check.h
+-- Up-to-date: /build/work/check/stage/usr/include/check_stdint.h
+-- Installing: /build/work/check/stage/usr/lib/libcheck.so.0.15.2
+-- Installing: /build/work/check/stage/usr/lib/libcheck.so.0
+-- Installing: /build/work/check/stage/usr/lib/libcheck.so
+-- Up-to-date: /build/work/check/stage/usr/include/check.h
+-- Up-to-date: /build/work/check/stage/usr/include/check_stdint.h
+-- Installing: /build/work/check/stage/usr/bin/checkmk
+-- Installing: /build/work/check/stage/usr/share/man
+-- Installing: /build/work/check/stage/usr/share/man/man1
+-- Installing: /build/work/check/stage/usr/share/man/man1/checkmk.1
+/build/output/check-0.15.2-1-x86_64.emperor.tar.zst
+== test in a clean system
+  check 0.15.2-1
+1 packages, 0.0 MB to fetch at most
+Installing check 0.15.2-1
+Installed without conflicts.
+missing program: /usr/bin/checkmk needs /usr/bin/awk
+Add the packages with these files to depends.
