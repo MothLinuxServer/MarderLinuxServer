@@ -1,3 +1,4 @@
-./configure $options --with-openssl --with-pcre2 --with-zlib
+autoreconf -fi
+./configure $options --sbindir=/usr/bin --with-openssl --with-pcre2 --with-zlib
 make -j "$JOBS"
 make DESTDIR="$1" install

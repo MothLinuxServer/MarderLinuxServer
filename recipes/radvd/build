@@ -1,0 +1,8 @@
+autoreconf -fi
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install
+mkdir -p "$1/usr/bin"
+if [ -f "$1/usr/sbin/radvd" ]; then mv "$1/usr/sbin/radvd" "$1/usr/bin/"; fi
+if [ -f "$1/usr/sbin/radvdump" ]; then mv "$1/usr/sbin/radvdump" "$1/usr/bin/"; fi
+rmdir "$1/usr/sbin" 2>/dev/null || true
