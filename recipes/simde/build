@@ -1,0 +1,2 @@
+mkdir -p "$1/usr/include"
+cp -a simde "$1/usr/include/"
