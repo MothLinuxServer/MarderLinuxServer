@@ -1,0 +1,4 @@
+make -C tools/power/cpupower DEBUG=false NLS=false CPUFREQ_BENCH=false
+make -C tools/power/cpupower DEBUG=false NLS=false CPUFREQ_BENCH=false DESTDIR="$1" mandir=/usr/share/man install-lib install-man
+install -Dm755 tools/power/cpupower/cpupower "$1/usr/bin/cpupower"
+install -Dm644 tools/power/cpupower/cpupower-completion.sh "$1/usr/share/bash-completion/completions/cpupower"

@@ -1,3 +1,4 @@
+printf "%s\n" "$version" > VERSION
 make -j1 static
 cp src/libhd*.a .
 make clean

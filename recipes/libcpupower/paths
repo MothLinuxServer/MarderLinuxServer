@@ -1,0 +1,4 @@
+usr/lib/libcpupower.so*
+usr/include/cpufreq.h
+usr/include/cpuidle.h
+usr/include/powercap.h
