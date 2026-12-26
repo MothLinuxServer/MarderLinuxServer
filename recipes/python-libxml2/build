@@ -1,0 +1,8 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dpython=enabled -Ddocs=disabled -Dreadline=enabled -Dzlib=enabled
+meson compile -C build
+DESTDIR="$PWD/stage" meson install -C build --no-rebuild
+for dir in $(find stage -type d -name site-packages); do
+    target=${dir#stage}
+    mkdir -p "$1$target"
+    cp -a "$dir/." "$1$target/"
+done

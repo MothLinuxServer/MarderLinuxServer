@@ -1,0 +1,4 @@
+sed -i 's/ctxt.doc().getRootElement()$/ctxt.doc().getRootElement().copyNode(1)/' itstool.in
+PYTHON=/usr/bin/python3 ./configure $options
+make
+make DESTDIR="$1" install
