@@ -4,3 +4,4 @@ libx11
 libxmu
 xbitmaps
 pkgconf
+libxcursor
