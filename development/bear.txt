@@ -1,0 +1,8 @@
+status: ok
+version: 4.3.1-1
+package: bear-4.3.1-1-x86_64.emperor.tar.zst, 12706 bytes, 2 files
+package: bear-doc-4.3.1-1-x86_64.emperor.tar.zst, 26288 bytes, 3 files
+package: bear-driver-4.3.1-1-x86_64.emperor.tar.zst, 1416277 bytes, 2 files
+package: bear-preload-4.3.1-1-x86_64.emperor.tar.zst, 289627 bytes, 2 files
+package: bear-wrapper-4.3.1-1-x86_64.emperor.tar.zst, 297209 bytes, 2 files
+program: /usr/bin/bear --version gives 0: bear 4.3.1
