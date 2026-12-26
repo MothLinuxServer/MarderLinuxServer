@@ -1,6 +1,124 @@
 status: failed
-version: 1.2.1-1
-failed at: check of the recipe
+version: 1.2.1-2
+failed at: build
 
-== check of the recipe
-xfce4-terminal: there is no recipe vte3 in depends
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `/build/work/xfce4-terminal/build/build'
+[1/96] Generating glib marshaller header terminal/terminal-marshal_h
+[2/96] Generating xfce-revision.h with a custom command
+[3/96] Generating glib marshaller source terminal/terminal-marshal_c
+[4/96] Generating GObject enum file terminal/terminal-enum-types.h (wrapped by meson because command contains newlines, to capture output)
+[5/96] Generating GObject enum file terminal/terminal-enum-types.c (wrapped by meson because command contains newlines, to capture output)
+[6/96] Compiling C object terminal/xfce4-terminal.p/meson-generated_.._terminal-marshal.c.o
+[7/96] Merging translations for xfce4-terminal.desktop
+[8/96] Merging translations for xfce4-terminal-settings.desktop
+[9/96] Merging translations for colorschemes/dark-pastels.theme
+[10/96] Merging translations for colorschemes/black-on-white.theme
+[11/96] Compiling C object terminal/xfce4-terminal.p/meson-generated_.._terminal-enum-types.c.o
+[12/96] Compiling C object terminal/xfce4-terminal.p/main.c.o
+[13/96] Compiling C object terminal/xfce4-terminal.p/terminal-app.c.o
+[14/96] Compiling C object terminal/xfce4-terminal.p/terminal-encoding-action.c.o
+[15/96] Compiling C object terminal/xfce4-terminal.p/terminal-options.c.o
+[16/96] Compiling C object terminal/xfce4-terminal.p/terminal-gdbus.c.o
+[17/96] Compiling C object terminal/xfce4-terminal.p/terminal-image-loader.c.o
+[18/96] Compiling C object terminal/xfce4-terminal.p/terminal-preferences.c.o
+[19/96] Compiling C object terminal/xfce4-terminal.p/terminal-search-dialog.c.o
+[20/96] Compiling C object terminal/xfce4-terminal.p/terminal-util.c.o
+[21/96] Compiling C object terminal/xfce4-terminal.p/terminal-preferences-dialog.c.o
+[22/96] Merging translations for colorschemes/green-on-black.theme
+[23/96] Compiling C object terminal/xfce4-terminal.p/terminal-widget.c.o
+[24/96] Compiling C object terminal/xfce4-terminal.p/terminal-window-dropdown.c.o
+[25/96] Merging translations for colorschemes/solarized-dark.theme
+[26/96] Merging translations for colorschemes/white-on-black.theme
+[27/96] Generating doc/xfce4-terminal.1 with a custom command
+FAILED: [code=4] doc/xfce4-terminal.1 
+/usr/bin/xsltproc --nonet --output doc/xfce4-terminal.1 http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl ../doc/xfce4-terminal.xml
+I/O error : failed to load "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl": Attempt to load network entity
+warning: failed to load external entity "http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl"
+cannot parse http://docbook.sourceforge.net/release/xsl/current/manpages/docbook.xsl
+[28/96] Merging translations for colorschemes/solarized-light.theme
+[29/96] Merging translations for colorschemes/tango.theme
+[30/96] Compiling C object terminal/xfce4-terminal.p/terminal-screen.c.o
+../terminal/terminal-screen.c: In function 'terminal_screen_get_property':
+../terminal/terminal-screen.c:528:15: warning: 'vte_terminal_get_window_title' is deprecated [-Wdeprecated-declarations]
+  528 |               title = vte_terminal_get_window_title (VTE_TERMINAL (screen->terminal));
+      |               ^~~~~
+In file included from /usr/include/vte-2.91/vte/vte.h:38,
+                 from ../terminal/terminal-private.h:36,
+                 from ../terminal/terminal-screen.c:51:
+/usr/include/vte-2.91/vte/vtedeprecated.h:217:13: note: declared here
+  217 | const char *vte_terminal_get_window_title(VteTerminal *terminal) _VTE_CXX_NOEXCEPT _VTE_GNUC_NONNULL(1);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../terminal/terminal-screen.c: In function 'terminal_screen_parse_title':
+../terminal/terminal-screen.c:927:11: warning: 'vte_terminal_get_window_title' is deprecated [-Wdeprecated-declarations]
+  927 |           vte_title = vte_terminal_get_window_title (VTE_TERMINAL (screen->terminal));
+      |           ^~~~~~~~~
+/usr/include/vte-2.91/vte/vtedeprecated.h:217:13: note: declared here
+  217 | const char *vte_terminal_get_window_title(VteTerminal *terminal) _VTE_CXX_NOEXCEPT _VTE_GNUC_NONNULL(1);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../terminal/terminal-screen.c: In function 'terminal_screen_update_colors':
+../terminal/terminal-screen.c:1205:11: warning: 'gtk_style_context_get_background_color' is deprecated: Use 'gtk_render_background' instead [-Wdeprecated-declarations]
+ 1205 |           gtk_style_context_get_background_color (context, GTK_STATE_FLAG_ACTIVE, &bg);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/gtk-3.0/gtk/gtkicontheme.h:27,
+                 from /usr/include/gtk-3.0/gtk/gtk.h:127,
+                 from /usr/include/xfce4/libxfce4ui-2/libxfce4ui/xfce-dialogs.h:27,
+                 from /usr/include/xfce4/libxfce4ui-2/libxfce4ui/libxfce4ui.h:30,
+                 from ../terminal/terminal-screen.c:45:
+/usr/include/gtk-3.0/gtk/gtkstylecontext.h:1201:6: note: declared here
+ 1201 | void gtk_style_context_get_background_color (GtkStyleContext *context,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../terminal/terminal-screen.c: In function 'terminal_screen_get_title':
+../terminal/terminal-screen.c:2467:3: warning: 'vte_terminal_get_window_title' is deprecated [-Wdeprecated-declarations]
+ 2467 |   vte_title = vte_terminal_get_window_title (VTE_TERMINAL (screen->terminal));
+      |   ^~~~~~~~~
+/usr/include/vte-2.91/vte/vtedeprecated.h:217:13: note: declared here
+  217 | const char *vte_terminal_get_window_title(VteTerminal *terminal) _VTE_CXX_NOEXCEPT _VTE_GNUC_NONNULL(1);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../terminal/terminal-screen.c: In function 'terminal_screen_get_working_directory':
+../terminal/terminal-screen.c:2541:3: warning: 'vte_terminal_get_current_directory_uri' is deprecated [-Wdeprecated-declarations]
+ 2541 |   uri = vte_terminal_get_current_directory_uri (VTE_TERMINAL (screen->terminal));
+      |   ^~~
+/usr/include/vte-2.91/vte/vtedeprecated.h:221:13: note: declared here
+  221 | const char *vte_terminal_get_current_directory_uri(VteTerminal *terminal) _VTE_CXX_NOEXCEPT _VTE_GNUC_NONNULL(1);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../terminal/terminal-screen.c: In function 'terminal_screen_get_encoding':
+../terminal/terminal-screen.c:2869:3: warning: 'vte_terminal_get_encoding' is deprecated [-Wdeprecated-declarations]
+ 2869 |   return vte_terminal_get_encoding (VTE_TERMINAL (screen->terminal));
+      |   ^~~~~~
+/usr/include/vte-2.91/vte/vtedeprecated.h:139:13: note: declared here
+  139 | const char *vte_terminal_get_encoding(VteTerminal *terminal) _VTE_CXX_NOEXCEPT _VTE_GNUC_NONNULL(1);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~
+../terminal/terminal-screen.c: In function 'terminal_screen_set_encoding':
+../terminal/terminal-screen.c:2881:3: warning: 'vte_terminal_set_encoding' is deprecated [-Wdeprecated-declarations]
+ 2881 |   if (!vte_terminal_set_encoding (VTE_TERMINAL (screen->terminal), charset, NULL))
+      |   ^~
+/usr/include/vte-2.91/vte/vtedeprecated.h:133:10: note: declared here
+  133 | gboolean vte_terminal_set_encoding(VteTerminal *terminal,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~
+../terminal/terminal-screen.c: In function 'terminal_screen_update_font':
+../terminal/terminal-screen.c:3039:7: warning: 'vte_terminal_set_allow_bold' is deprecated [-Wdeprecated-declarations]
+ 3039 |       vte_terminal_set_allow_bold (VTE_TERMINAL (screen->terminal), font_allow_bold);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/vte-2.91/vte/vtedeprecated.h:185:6: note: declared here
+  185 | void vte_terminal_set_allow_bold(VteTerminal *terminal,
+      |      ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+../terminal/terminal-screen.c: In function 'terminal_screen_set_window_geometry_hints':
+../terminal/terminal-screen.c:2364:51: warning: 'grid_width' may be used uninitialized [-Wmaybe-uninitialized]
+ 2364 |   chrome_width = vbox_request.width - (char_width * grid_width);
+      |                                       ~~~~~~~~~~~~^~~~~~~~~~~~~
+../terminal/terminal-screen.c:2351:9: note: 'grid_width' was declared here
+ 2351 |   glong grid_width, grid_height;
+      |         ^~~~~~~~~~
+../terminal/terminal-screen.c:2365:54: warning: 'grid_height' may be used uninitialized [-Wmaybe-uninitialized]
+ 2365 |   chrome_height = vbox_request.height - (char_height * grid_height);
+      |                                         ~~~~~~~~~~~~~^~~~~~~~~~~~~~
+../terminal/terminal-screen.c:2351:21: note: 'grid_height' was declared here
+ 2351 |   glong grid_width, grid_height;
+      |                     ^~~~~~~~~~~
+[31/96] Merging translations for colorschemes/xterm.theme
+[32/96] Compiling C object terminal/xfce4-terminal.p/terminal-window.c.o
+ninja: build stopped: subcommand failed.
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/xfce4-terminal/build/build
+emperor-build: xfce4-terminal: build failed

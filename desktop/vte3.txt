@@ -1,0 +1,4 @@
+status: ok
+version: 0.84.0-1
+package: vte3-0.84.0-1-x86_64.emperor.tar.zst, 624056 bytes, 126 files
+program: /usr/bin/vte-2.91 --version gives 1: Error parsing arguments: Cannot open display: 

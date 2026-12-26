@@ -1,24 +1,4 @@
-status: failed
-version: 1.1.2-2
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-The Meson build system
-Version: 1.13.1
-Source dir: /build/work/xfce4-panel-profiles/build
-Build dir: /build/work/xfce4-panel-profiles/build/build
-Build type: native build
-Project name: xfce4-panel-profiles
-Project version: 1.1.2
-Host machine cpu family: x86_64
-Host machine cpu: x86_64
-Program python3 (gi, psutil) found: NO modules: gi
-
-meson.build:14:19: ERROR: python3 is missing modules: psutil
-
-A full log can be found at /build/work/xfce4-panel-profiles/build/build/meson-logs/meson-log.txt
-emperor-build: xfce4-panel-profiles: build failed
+status: ok
+version: 1.1.2-3
+package: xfce4-panel-profiles-1.1.2-3-x86_64.emperor.tar.zst, 115602 bytes, 83 files
+program: /usr/bin/xfce4-panel-profiles --version gives 1: Traceback (most recent call last):

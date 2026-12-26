@@ -1,0 +1,3 @@
+status: ok
+version: 7.2.2-2
+package: python-psutil-7.2.2-2-x86_64.emperor.tar.zst, 93662 bytes, 13 files

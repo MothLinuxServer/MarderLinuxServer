@@ -1,4 +1,4 @@
 status: ok
-version: 0.99.38-3
-package: sane-airscan-0.99.38-3-x86_64.emperor.tar.zst, 184931 bytes, 8 files
+version: 0.99.38-4
+package: sane-airscan-0.99.38-4-x86_64.emperor.tar.zst, 184931 bytes, 8 files
 program: /usr/bin/airscan-discover --version gives 1: Invalid argument --version

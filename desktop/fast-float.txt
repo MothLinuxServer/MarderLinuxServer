@@ -1,0 +1,3 @@
+status: ok
+version: 9.0.1-1
+package: fast-float-9.0.1-1-x86_64.emperor.tar.zst, 65376 bytes, 15 files

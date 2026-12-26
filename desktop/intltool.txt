@@ -4,5 +4,5 @@ package: intltool-0.51.0-2-x86_64.emperor.tar.zst, 43948 bytes, 13 files
 program: /usr/bin/intltool-extract --version gives 0: intltool-extract (intltool) 0.51.0
 program: /usr/bin/intltool-merge --version gives 0: intltool-merge (intltool) 0.51.0
 program: /usr/bin/intltool-prepare --version gives 0: intltool-prepare intltool 0.51.0
-program: /usr/bin/intltool-update --version gives 0: Unescaped left brace in regex is passed through in regex; marked by <-- HERE in m/^(.*)\${ <-- HERE ?([A-Z_]+)}?(.*)$/ at /usr/bin/intltool-update lin
+program: /usr/bin/intltool-update --version gives 141: Unescaped left brace in regex is passed through in regex; marked by <-- HERE in m/^(.*)\${ <-- HERE ?([A-Z_]+)}?(.*)$/ at /usr/bin/intltool-update lin
 program: /usr/bin/intltoolize --version gives 0: /usr/bin/intltoolize: line 31: sed: command not found

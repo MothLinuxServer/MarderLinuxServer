@@ -1,9 +1,8 @@
-commit fd342d5dc45df770744fde28754cb9e45afbf44d
-ok 191, failed 3
+commit 27dedf83e070b6d898a953472bcf4747cf591b35
+ok 196, failed 2
 
-failed ristretto 0.14.1-2 failed at: build
-failed xfce4-panel-profiles 1.1.2-2 failed at: build
-failed xfce4-terminal 1.2.1-1 failed at: check of the recipe
+failed ristretto 0.14.1-3 failed at: build
+failed xfce4-terminal 1.2.1-2 failed at: build
 ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
 ok autoconf-archive 2026.11.11-1 
@@ -19,6 +18,7 @@ ok dunst 1.13.2-1
 ok enchant2 2.8.15-3 
 ok espeak-ng 1.52.0-3 
 ok exo 4.20.0-2 
+ok fast-float 9.0.1-1 
 ok fira-code 6.2-1 
 ok flac 1.5.0-1 
 ok flameshot 15.0.0-2 
@@ -130,6 +130,7 @@ ok python-hatchling 1.31.0-1
 ok python-pathspec 1.1.1-2 
 ok python-pip 26.2.1-2 
 ok python-pluggy 1.6.0-3 
+ok python-psutil 7.2.2-2 
 ok python-pycairo 1.28.0-1 
 ok python-pygobject 3.58.2-2 
 ok python-setuptools 84.0.0-4 
@@ -138,10 +139,11 @@ ok python-wheel 0.48.0-3
 ok rapidjson 1.1.0-1 
 ok remmina 1.4.43-4 
 ok rofi 2.0.0-2 
-ok sane-airscan 0.99.38-3 
+ok sane-airscan 0.99.38-4 
 ok sane-backends 1.4.0-2 
 ok scdoc 1.11.5-1 
 ok serd 0.32.10-1 
+ok simdutf 9.4.0-1 
 ok snappy 1.2.2-1 
 ok sord 0.16.22-1 
 ok soundtouch 2.4.1-1 
@@ -157,6 +159,7 @@ ok tlp 1.11.0-1
 ok tumbler 4.20.1-2 
 ok util-macros 1.20.2-1 
 ok vala 0.56.19-3 
+ok vte3 0.84.0-1 
 ok wayland-utils 1.3.0-1 
 ok weston 16.0.0-1 
 ok wev 1.1.0-2 
@@ -177,6 +180,7 @@ ok xfce4-genmon-plugin 4.3.0-2
 ok xfce4-netload-plugin 1.5.0-4 
 ok xfce4-notifyd 0.9.7-1 
 ok xfce4-panel 4.20.8-3 
+ok xfce4-panel-profiles 1.1.2-3 
 ok xfce4-places-plugin 1.9.0-1 
 ok xfce4-pulseaudio-plugin 0.5.1-1 
 ok xfce4-screenshooter 1.11.3-2 
