@@ -1,6 +1,0 @@
-status: ok
-version: 2.5.4-1
-package: openjpeg-2.5.4-1-x86_64.emperor.tar.zst, 427033 bytes, 13 files
-program: /usr/bin/opj_compress --version gives 1: Invalid option -version
-program: /usr/bin/opj_decompress --version gives 1: Invalid option -version
-program: /usr/bin/opj_dump --version gives 1: Invalid option -version

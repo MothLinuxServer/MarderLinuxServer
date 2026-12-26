@@ -1,6 +1,6 @@
 status: ok
-version: 10.08.0-3
-package: ghostscript-10.08.0-3-x86_64.emperor.tar.zst, 23214696 bytes, 201 files
+version: 10.08.0-4
+package: ghostscript-10.08.0-4-x86_64.emperor.tar.zst, 23214698 bytes, 201 files
 program: /usr/bin/dvipdf --version gives 1: /usr/bin/dvipdf: line 27: basename: command not found
 program: /usr/bin/eps2eps --version gives 1: /usr/bin/eps2eps: line 7: dirname: command not found
 program: /usr/bin/gs --version gives 0: 10.08.0
