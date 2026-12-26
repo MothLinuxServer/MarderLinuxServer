@@ -2,3 +2,5 @@ pkgconf
 xorgproto
 libx11
 libxext
+util-macros
+libxmu

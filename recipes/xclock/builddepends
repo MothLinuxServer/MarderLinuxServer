@@ -7,3 +7,5 @@ libxmu
 libxft
 libxrender
 libxpm
+util-macros
+libxkbfile

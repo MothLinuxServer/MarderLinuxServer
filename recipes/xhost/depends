@@ -1,3 +1,4 @@
 glibc
 libx11
 libxext
+libxmu

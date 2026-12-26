@@ -1,0 +1,6 @@
+util-macros
+xorgproto
+libx11
+libxext
+libxkbfile
+pkgconf
