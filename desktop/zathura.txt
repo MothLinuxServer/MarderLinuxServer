@@ -1,0 +1,36 @@
+status: failed
+version: 2026.10.23-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/zathura/build
+Build dir: /build/work/zathura/build/build
+Build type: native build
+Project name: zathura
+Project version: 2026.10.23
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Checking if "__attribute__(cleanup)" compiles: YES 
+Library m found: YES
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency girara found: YES 2026.07.18
+Run-time dependency glib-2.0 found: YES 2.90.3
+Run-time dependency gio-unix-2.0 found: YES 2.90.3
+Run-time dependency gthread-2.0 found: YES 2.90.3
+Run-time dependency gmodule-no-export-2.0 found: YES 2.90.3
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency gtk4 found: NO  (tried pkg-config)
+
+meson.build:52:7: ERROR: Dependency "gtk4" not found (tried pkg-config)
+
+A full log can be found at /build/work/zathura/build/build/meson-logs/meson-log.txt
+emperor-build: zathura: build failed

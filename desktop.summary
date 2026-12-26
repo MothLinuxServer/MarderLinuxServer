@@ -1,9 +1,13 @@
-commit 622f32328c37417da600b176fddf29bcd78ae589
-ok 196, failed 3
+commit ae9d0a3923f0f284f40fdf74f79158125849dbc6
+ok 198, failed 6
 
 failed feh 3.13.1-1 failed at: packages for building
 failed imlib2 1.12.6-1 failed at: test in a clean system
 failed imv 5.0.1-1 failed at: build
+failed zathura 2026.10.23-1 failed at: build
+failed zathura-cb 2026.07.18-1 failed at: packages for building
+failed zathura-pdf-poppler 2026.07.18-1 failed at: packages for building
+ok alacritty 0.17.0-1 
 ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
 ok autoconf-archive 2026.11.11-1 
@@ -31,6 +35,7 @@ ok gdk-pixbuf-introspection 2.44.8-2
 ok gegl 0.4.70-1 
 ok gexiv2 0.14.6-1 
 ok ghostscript 10.08.0-4 
+ok girara 2026.07.18-1 
 ok glib-introspection 2.90.3-2 
 ok glib-networking 2.90.1-1 
 ok glibmm 2.90.0-1 

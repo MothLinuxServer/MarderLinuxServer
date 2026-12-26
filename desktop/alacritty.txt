@@ -1,0 +1,4 @@
+status: ok
+version: 0.17.0-1
+package: alacritty-0.17.0-1-x86_64.emperor.tar.zst, 2866316 bytes, 5 files
+program: /usr/bin/alacritty --version gives 0: alacritty 0.17.0
