@@ -1,0 +1,3 @@
+./configure $options --with-tls=openssl --without-libgsasl --without-libsecret
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,3 +1,4 @@
+cc -O2 -o jimsh0 autosetup/jimsh0.c -lm
 ./configure --prefix=/usr --ssl
 make -j "$JOBS"
 make DESTDIR="$1" install
