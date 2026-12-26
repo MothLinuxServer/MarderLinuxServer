@@ -1,20 +1,7 @@
 status: failed
-version: 8.2610.0-2
+version: 8.2610.0-3
 failed at: build
 
-checking for sys/epoll.h... yes
-checking for sys/prctl.h... yes
-checking for sys/select.h... (cached) yes
-checking for getopt.h... yes
-checking for linux/close_range.h... yes
-checking for linux/fs.h... yes
-checking for STAILQ macros in sys/queue.h... yes
-checking for an ANSI C-conforming const... yes
-checking for inline... inline
-checking for off_t... yes
-checking for pid_t... yes
-checking for size_t... yes
-checking for ssize_t... yes
 checking for mode_t... yes
 checking how to run the C preprocessor... gcc -E
 checking for uid_t in sys/types.h... yes
@@ -116,9 +103,22 @@ configure: --enable-libsystemd in auto mode
 configure: --enable-libsystemd in auto mode, enable-libsystemd is set to yes
 configure: enable-debug in auto mode, enable-debug is set to no
 checking for uuid... yes
-checking for libgcrypt gpg-error... no
-checking for libgcrypt-config... no
-configure: error: in `/build/work/rsyslog/build':
-configure: error: libgcrypt-config not found in PATH and pkg-config is unavailable or could not find libgcrypt/gpg-error. libgcrypt is missing.
-See `config.log' for more details
+checking for libgcrypt gpg-error... yes
+checking for gcry_cipher_open in -lgcrypt... yes
+checking for libcurl... yes
+checking for lognorm >= 2.0.3... yes
+checking for LOGNORM_REGEX_SUPPORTED defined... yes
+checking for LOGNORM_TURBO_SUPPORTED defined... no
+checking for protocol.h... no
+checking for liblogging-stdlog >= 1.0.3... no
+configure: liblogging-stdlog not found, parts of the testbench will not run
+checking for ip... no
+configure: Will not check network namespace functionality as 'ip' (part of iproute2) is not available.
+checking for valgrind... no
+configure: testbench will use valgrind
+configure: WARNING: imfile-tests can not be enabled without imfile support. Disabling imfile tests...
+    TCP input module epoll mode: yes
+configure: --enable-impstats-push auto-enabling impstats
+checking for protoc-c... no
+configure: error: protoc-c not found. Please install protobuf-c-compiler package.
 emperor-build: rsyslog: build failed
