@@ -1,5 +1,5 @@
 export PCRE_CFLAGS="-I$recipe" PCRE_LIBS="-lpcre2-8"
-export CFLAGS="-O2 -I$recipe"
+export CFLAGS="-O2 -std=gnu11 -I$recipe"
 ./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install
