@@ -1,3 +1,3 @@
-cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -Denable-signalsmith=OFF -Denable-pulseaudio=OFF -Denable-pipewire=OFF -Denable-jack=OFF -Denable-sdl3=OFF -Denable-dbus=OFF -Denable-systemd=OFF
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DGCEM_INCLUDE_DIR=/usr/include -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -Denable-signalsmith=OFF -Denable-pulseaudio=OFF -Denable-pipewire=OFF -Denable-jack=OFF -Denable-sdl3=OFF -Denable-dbus=OFF -Denable-systemd=OFF
 cmake --build build --parallel "$JOBS"
 DESTDIR="$1" cmake --install build
