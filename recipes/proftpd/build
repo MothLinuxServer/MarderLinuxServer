@@ -2,3 +2,9 @@
 make -j "$JOBS"
 make DESTDIR="$1" install
 if [ -f "$1/etc/proftpd/proftpd.conf" ]; then sed -i 's/^ServerType.*/ServerType inetd/; s/^#ServerIdent.*/ServerIdent off/' "$1/etc/proftpd/proftpd.conf"; fi
+
+if [ -d "$1/usr/sbin" ]; then
+    mkdir -p "$1/usr/bin"
+    mv "$1/usr/sbin/"* "$1/usr/bin/"
+    rmdir "$1/usr/sbin"
+fi

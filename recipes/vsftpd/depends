@@ -1,3 +1,5 @@
 glibc
 pam
 libcap
+libnsl
+libxcrypt

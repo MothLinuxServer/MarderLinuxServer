@@ -1,0 +1,8 @@
+./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-testbench
+make -j "$JOBS"
+make DESTDIR="$1" install
+if [ -d "$1/usr/sbin" ]; then
+    mkdir -p "$1/usr/bin"
+    mv "$1/usr/sbin/"* "$1/usr/bin/"
+    rmdir "$1/usr/sbin"
+fi
