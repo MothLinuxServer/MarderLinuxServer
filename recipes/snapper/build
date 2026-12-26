@@ -1,3 +1,6 @@
+mkdir -p link-libs
+ln -s /usr/lib/libncursesw.so link-libs/libtinfo.so
+export LDFLAGS="-L$PWD/link-libs ${LDFLAGS:-}"
 autoreconf -fi
 ac_cv_path_BTRFS_BIN=/usr/bin/btrfs ./configure $options --disable-doc --disable-zypp --disable-lvm --with-pam-security=/usr/lib/security
 make

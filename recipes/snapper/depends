@@ -7,3 +7,4 @@ btrfs-progs
 util-linux
 bash
 coreutils
+ncurses

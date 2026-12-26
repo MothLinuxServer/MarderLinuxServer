@@ -13,3 +13,4 @@ btrfs-progs
 util-linux
 pam
 systemd-libs
+ncurses
