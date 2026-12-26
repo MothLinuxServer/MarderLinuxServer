@@ -1,0 +1,124 @@
+status: failed
+version: 2.6.16-1
+failed at: build
+
+a - mdbtools.o
+a - mdbversion.o
+added backend library back-mdb/libobj.a
+
+a - relayinit.o
+a - relayop.o
+a - relayversion.o
+added backend library back-relay/libobj.a
+
+-rw-r--r-- 1 root root 761406 Dec 26 16:37 libbackends.a
+
+cc -O2 -pipe -I../../include -I. -I./slapi -I. -I../../include       -c -o version.o version.c
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd main.o globals.o bconfig.o config.o daemon.o connection.o search.o filter.o add.o cr.o attr.o entry.o backend.o backends.o result.o operation.o dn.o compare.o modify.o delete.o modrdn.o ch_malloc.o value.o verbs.o ava.o bind.o unbind.o abandon.o filterentry.o phonetic.o acl.o str2filter.o aclparse.o init.o user.o lock.o logging.o 
+	
+libtool: link: cc -O2 -pipe -o slapd main.o globals.o bconfig.o config.o daemon.o connection.o search.o filter.o add.o cr.o attr.o entry.o backend.o backends.o result.o operation.o dn.o compare.o modify.o delete.o modrdn.o ch_malloc.o value.o verbs.o ava.o bind.o unbind.o abandon.o filterentry.o phonetic.o acl.o str2filter.o aclparse.o init.o user.o lock.o logging.o controls.o extended.o passwd.o 
+rm -f slapadd slapcat slapdn slapindex slapmodify slappasswd slaptest slapauth slapacl slapschema
+for i in slapadd slapcat slapdn slapindex slapmodify slappasswd slaptest slapauth slapacl slapschema; do \
+	../../build/shtool mkln -s slapd $i; done
+cd overlays && make -j4 --jobserver-auth=fifo:/tmp/GMfifo20891 dynamic
+cd pwmods && make -j4 --jobserver-auth=fifo:/tmp/GMfifo20891 dynamic
+make[3]: Entering directory '/build/work/openldap/build/servers/slapd/overlays'
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+make[3]: Entering directory '/build/work/openldap/build/servers/slapd/pwmods'
+make[3]: warning: -j4 forced in submake: resetting jobserver mode.
+make[3]: Nothing to be done for 'dynamic'.
+make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/pwmods'
+make[3]: Nothing to be done for 'dynamic'.
+make[3]: Leaving directory '/build/work/openldap/build/servers/slapd/overlays'
+touch all-cffiles
+make[2]: Leaving directory '/build/work/openldap/build/servers/slapd'
+ 
+  Entering subdirectory lloadd
+make[2]: Entering directory '/build/work/openldap/build/servers/lloadd'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/openldap/build/servers/lloadd'
+ 
+make[1]: Leaving directory '/build/work/openldap/build/servers'
+ 
+  Entering subdirectory tests
+make[1]: Entering directory '/build/work/openldap/build/tests'
+Making all in /build/work/openldap/build/tests
+  Entering subdirectory progs
+make[2]: Entering directory '/build/work/openldap/build/tests/progs'
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-tester.o slapd-tester.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-common.o slapd-common.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-search.o slapd-search.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-read.o slapd-read.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-addel.o slapd-addel.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-modrdn.o slapd-modrdn.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-modify.o slapd-modify.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-bind.o slapd-bind.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-mtread.o slapd-mtread.c
+cc -O2 -pipe -I../../include -I../../include       -c -o ldif-filter.o ldif-filter.c
+cc -O2 -pipe -I../../include -I../../include       -c -o slapd-watcher.o slapd-watcher.c
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-tester slapd-tester.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-search slapd-search.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+libtool: link: cc -O2 -pipe -o slapd-tester slapd-tester.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblb
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-read slapd-read.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+libtool: link: cc -O2 -pipe -o slapd-search slapd-search.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblb
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-addel slapd-addel.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-modrdn slapd-modrdn.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+libtool: link: cc -O2 -pipe -o slapd-read slapd-read.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblber/.
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-modify slapd-modify.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-bind slapd-bind.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+libtool: link: cc -O2 -pipe -o slapd-addel slapd-addel.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblber
+libtool: link: cc -O2 -pipe -o slapd-modrdn slapd-modrdn.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblb
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-mtread slapd-mtread.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o ldif-filter ldif-filter.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+libtool: link: cc -O2 -pipe -o slapd-modify slapd-modify.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblb
+libtool: link: cc -O2 -pipe -o slapd-bind slapd-bind.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblber/.
+/bin/sh ../../libtool --mode=link cc -static -O2 -pipe     -o slapd-watcher slapd-watcher.o slapd-common.o ../../libraries/libldap/libldap.la ../../libraries/liblutil/liblutil.a ../../libraries/libldap/libldap.la ../../libraries/liblber/liblber.la  -lssl -lcrypto  -luuid  
+libtool: link: cc -O2 -pipe -o slapd-mtread slapd-mtread.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblb
+libtool: link: cc -O2 -pipe -o ldif-filter ldif-filter.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/liblber
+libtool: link: cc -O2 -pipe -o slapd-watcher slapd-watcher.o slapd-common.o  ../../libraries/liblutil/liblutil.a ../../libraries/libldap/.libs/libldap.so /build/work/openldap/build/libraries/liblber/.libs/liblber.so ../../libraries/liblber/.libs/liblber.so -lssl -lcrypto -luuid -Wl,-rpath -Wl,/build/work/openldap/build/libraries/libldap/.libs -Wl,-rpath -Wl,/build/work/openldap/build/libraries/lib
+make[2]: Leaving directory '/build/work/openldap/build/tests/progs'
+ 
+make[1]: Leaving directory '/build/work/openldap/build/tests'
+ 
+  Entering subdirectory doc
+make[1]: Entering directory '/build/work/openldap/build/doc'
+Making all in /build/work/openldap/build/doc
+  Entering subdirectory man
+make[2]: Entering directory '/build/work/openldap/build/doc/man'
+Making all in /build/work/openldap/build/doc/man
+  Entering subdirectory man1
+make[3]: Entering directory '/build/work/openldap/build/doc/man/man1'
+PAGES=`cd .; echo *.1`; \
+for page in $PAGES; do \
+	sed -e "s%LDVERSION%2.6.16%" \
+		-e 's%ETCDIR%/etc/openldap%g' \
+		-e 's%LOCALSTATEDIR%/var%' \
+		-e 's%SYSCONFDIR%/etc/openldap%' \
+		-e 's%DATADIR%/usr/share/openldap%' \
+		-e 's%SBINDIR%/usr/bin%' \
+		-e 's%BINDIR%/usr/bin%' \
+		-e 's%LIBDIR%/usr/lib%' \
+		-e 's%LIBEXECDIR%/usr/lib%' \
+		-e 's%MODULEDIR%/usr/lib/openldap%' \
+		-e 's%RELEASEDATE%2026/10/21%' \
+			./$page \
+		| (cd .; soelim -) > $page.tmp; \
+done
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+/bin/sh: line 15: soelim: command not found
+make[3]: *** [Makefile:298: all-common] Error 127
+make[3]: Leaving directory '/build/work/openldap/build/doc/man/man1'
+make[2]: *** [Makefile:297: all-common] Error 1
+make[2]: Leaving directory '/build/work/openldap/build/doc/man'
+make[1]: *** [Makefile:297: all-common] Error 1
+make[1]: Leaving directory '/build/work/openldap/build/doc'
+make: *** [Makefile:319: all-common] Error 1
+emperor-build: openldap: build failed

@@ -1,0 +1,7 @@
+status: failed
+version: 1.22.5-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libedit is not installed

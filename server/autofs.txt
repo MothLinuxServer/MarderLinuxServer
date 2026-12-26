@@ -1,0 +1,4 @@
+status: ok
+version: 5.2.1-1
+package: autofs-5.2.1-1-x86_64.emperor.tar.zst, 290912 bytes, 26 files
+program: /usr/bin/automount --version gives 0: open_fopen_r:208: failed to open file: No such file or directory
