@@ -1,0 +1,4 @@
+status: ok
+version: 1.69-1
+package: diffstat-1.69-1-x86_64.emperor.tar.zst, 32256 bytes, 4 files
+program: /usr/bin/diffstat --version gives 0: diffstat version 1.69

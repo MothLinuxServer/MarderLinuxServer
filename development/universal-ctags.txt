@@ -1,0 +1,6 @@
+status: ok
+version: 6.2.1-1
+package: universal-ctags-6.2.1-1-x86_64.emperor.tar.zst, 980564 bytes, 4 files
+program: /usr/bin/ctags --version gives 0: Universal Ctags 6.2.1, Copyright (C) 2015-2025 Universal Ctags Team
+program: /usr/bin/optscript --version gives 2: unknown option: --version
+program: /usr/bin/readtags --version gives 0: 6.2.1
