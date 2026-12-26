@@ -1,0 +1,4 @@
+status: ok
+version: 1.2.5-1
+package: xset-1.2.5-1-x86_64.emperor.tar.zst, 18790 bytes, 3 files
+program: /usr/bin/xset --version gives 1: /usr/bin/xset:  unable to open display ""

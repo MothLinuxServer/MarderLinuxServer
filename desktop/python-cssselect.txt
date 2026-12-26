@@ -1,3 +1,7 @@
-status: ok
+status: failed
 version: 1.6.0-2
-package: python-cssselect-1.6.0-2-x86_64.emperor.tar.zst, 21222 bytes, 12 files
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-hatchling is not installed

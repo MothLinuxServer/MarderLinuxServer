@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 4.20.1-2
-package: libxfce4ui-4.20.1-2-x86_64.emperor.tar.zst, 424403 bytes, 127 files
-program: /usr/bin/xfce4-about --version gives 1: xfce4-about: Cannot open display: .
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libgtop is not installed

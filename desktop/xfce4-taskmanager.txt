@@ -1,4 +1,7 @@
-status: ok
+status: failed
 version: 1.6.0-1
-package: xfce4-taskmanager-1.6.0-1-x86_64.emperor.tar.zst, 146702 bytes, 72 files
-program: /usr/bin/xfce4-taskmanager --version gives 1: 
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+libxfce4ui is not installed

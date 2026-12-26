@@ -1,4 +1,6 @@
-status: ok
-version: 1.31.0-1
-package: python-hatchling-1.31.0-1-any.emperor.tar.zst, 54967 bytes, 77 files
-program: /usr/bin/hatchling --version gives 2: usage: hatchling [-h] {build,dep,metadata,version} ...
+status: failed
+version: 1.33.0-1
+failed at: check of the recipe
+
+== check of the recipe
+python-hatchling: there is no recipe python-tomlkit in depends

@@ -1,4 +1,4 @@
 status: ok
 version: 0.48.0-3
-package: python-wheel-0.48.0-3-x86_64.emperor.tar.zst, 28811 bytes, 24 files
+package: python-wheel-0.48.0-3-x86_64.emperor.tar.zst, 28815 bytes, 24 files
 program: /usr/bin/wheel --version gives 2: usage: wheel [-h] {unpack,pack,convert,tags,info,version,help} ...

@@ -1,3 +1,3 @@
 status: ok
-version: 1.20.2-1
-package: util-macros-1.20.2-1-x86_64.emperor.tar.zst, 23552 bytes, 4 files
+version: 1.20.2-2
+package: util-macros-1.20.2-2-x86_64.emperor.tar.zst, 23552 bytes, 4 files

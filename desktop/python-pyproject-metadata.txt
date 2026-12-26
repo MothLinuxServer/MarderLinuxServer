@@ -1,0 +1,3 @@
+status: ok
+version: 0.12.1-1
+package: python-pyproject-metadata-0.12.1-1-any.emperor.tar.zst, 20667 bytes, 14 files

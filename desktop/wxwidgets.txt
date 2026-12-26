@@ -1,4 +1,4 @@
 status: ok
-version: 3.2.9-2
-package: wxwidgets-3.2.9-2-x86_64.emperor.tar.zst, 10820100 bytes, 789 files
+version: 3.2.9-3
+package: wxwidgets-3.2.9-3-x86_64.emperor.tar.zst, 10820044 bytes, 789 files
 program: /usr/bin/wxrc-3.2 --version gives 1: Usage: wxrc-3 [-h] [-v] [-e] [-c] [-p] [-g] [-n <str>] [-o <str>] [--validate] [--validate-only] [--xrc-schema <str>] input file(s)...

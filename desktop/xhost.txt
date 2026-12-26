@@ -1,31 +1,4 @@
-status: failed
+status: ok
 version: 1.0.10-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-  libxau 1.0.12-1
-  libxdmcp 1.1.5-1
-  libxcb 1.17.0-1
-  xorgproto 2026.1-1
-  libx11 1.8.14-1
-  libxext 1.3.7-1
-  libice 1.1.2-1
-  libsm 1.2.6-1
-  libxt 1.3.1-1
-  libxmu 1.3.1-1
-  util-macros 1.20.2-1
-11 packages, 2.9 MB to fetch at most
-Fetching libxau 1.0.12-1
-Fetching libxdmcp 1.1.5-1
-Fetching libxcb 1.17.0-1
-Fetching xorgproto 2026.1-1
-Fetching libx11 1.8.14-1
-Fetching libxext 1.3.7-1
-Fetching libice 1.1.2-1
-Fetching libsm 1.2.6-1
-Fetching libxt 1.3.1-1
-Fetching libxmu 1.3.1-1
-Fetching util-macros 1.20.2-1
-curl: (22) The requested URL returned error: 404
-emperor: cannot fetch util-macros
+package: xhost-1.0.10-2-x86_64.emperor.tar.zst, 10453 bytes, 3 files
+program: /usr/bin/xhost --version gives 1: /usr/bin/xhost:  unable to open display ""

@@ -1,0 +1,3 @@
+status: ok
+version: 0.22.1-1
+package: python-meson-python-0.22.1-1-any.emperor.tar.zst, 28221 bytes, 14 files

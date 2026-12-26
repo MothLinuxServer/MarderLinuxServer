@@ -1,0 +1,5 @@
+status: ok
+version: 2.5.5-3
+package: python-numpy-2.5.5-3-x86_64.emperor.tar.zst, 7212999 bytes, 928 files
+program: /usr/bin/f2py --version gives 0: Unknown option '--version'
+program: /usr/bin/numpy-config --version gives 0: 2.5.5

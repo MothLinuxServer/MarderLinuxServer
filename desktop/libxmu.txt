@@ -1,0 +1,3 @@
+status: ok
+version: 1.3.1-2
+package: libxmu-1.3.1-2-x86_64.emperor.tar.zst, 71756 bytes, 28 files
