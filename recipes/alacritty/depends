@@ -1,0 +1,9 @@
+glibc
+gcc-libs
+fontconfig
+freetype
+libx11
+libxcb
+libxkbcommon
+wayland
+libglvnd
