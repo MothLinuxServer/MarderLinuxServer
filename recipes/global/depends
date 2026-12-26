@@ -2,3 +2,5 @@ glibc
 gcc-libs
 libtool
 ncurses
+perl
+python

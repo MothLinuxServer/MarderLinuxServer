@@ -1,3 +1,5 @@
 ./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install
+
+if [ -f "$1/usr/share/gtags/script/pygments_parser.py" ]; then sed -i '1s|/usr/bin/python$|/usr/bin/python3|' "$1/usr/share/gtags/script/pygments_parser.py"; fi
