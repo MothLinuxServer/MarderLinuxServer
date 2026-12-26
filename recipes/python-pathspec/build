@@ -1,0 +1,8 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site/pathspec-$version.dist-info"
+cp -R pathspec "$1$site/"
+if [ -f PKG-INFO ]; then
+    cp PKG-INFO "$1$site/pathspec-$version.dist-info/METADATA"
+else
+    printf 'Metadata-Version: 2.1\nName: pathspec\nVersion: %s\n' "$version" > "$1$site/pathspec-$version.dist-info/METADATA"
+fi

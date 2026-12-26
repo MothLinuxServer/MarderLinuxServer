@@ -1,0 +1,7 @@
+meson
+pkgconf
+glib
+sqlite
+nghttp2
+brotli
+libpsl

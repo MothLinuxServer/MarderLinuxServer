@@ -10,3 +10,7 @@ EOF
 chmod 755 "$1/usr/bin/pip"
 ln -s pip "$1/usr/bin/pip3"
 
+
+mkdir -p "$1$site/pip-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: pip\nVersion: %s\n' "$version" > "$1$site/pip-$version.dist-info/METADATA"
+printf '[console_scripts]\npip = pip._internal.cli.main:main\npip3 = pip._internal.cli.main:main\n' > "$1$site/pip-$version.dist-info/entry_points.txt"

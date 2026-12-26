@@ -1,0 +1,5 @@
+meson
+pkgconf
+glib
+gnutls
+libgcrypt

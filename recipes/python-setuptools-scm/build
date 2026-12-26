@@ -1,15 +1,2 @@
-site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
-mkdir -p "$1$site"
-cp -R src/setuptools_scm "$1$site/"
-mkdir -p "$1$site/setuptools_scm-$version.dist-info"
-printf 'Metadata-Version: 2.1\nName: setuptools-scm\nVersion: %s\n' "$version" > "$1$site/setuptools_scm-$version.dist-info/METADATA"
-python3 - "$1$site/setuptools_scm-$version.dist-info/entry_points.txt" <<'PY'
-import sys, tomllib
-with open("pyproject.toml", "rb") as f:
-    project = tomllib.load(f)["project"]
-with open(sys.argv[1], "w") as f:
-    for group, entries in project["entry-points"].items():
-        f.write("[" + group + "]\n")
-        for name, value in entries.items():
-            f.write(name + " = " + value + "\n")
-PY
+python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr .
+find "$1" -name direct_url.json -delete

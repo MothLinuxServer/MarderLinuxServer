@@ -1,0 +1,6 @@
+cmake
+ninja
+nasm
+perl
+python
+linux-headers

@@ -1,0 +1,3 @@
+./configure $options --enable-libacl --enable-xattr
+make -j "$JOBS"
+make DESTDIR="$1" install

@@ -1,0 +1,4 @@
+autoreconf -fi
+./configure $options --disable-werror
+make
+make DESTDIR="$1" install

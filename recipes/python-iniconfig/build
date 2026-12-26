@@ -1,10 +1,3 @@
-site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
-mkdir -p "$1$site" "$1/usr/bin"
-if [ -d "src/iniconfig" ]; then
-    cp -R "src/iniconfig" "$1$site/"
-else
-    cp -R "iniconfig" "$1$site/"
-fi
-mkdir -p "$1$site/iniconfig-$version.dist-info"
-printf 'Metadata-Version: 2.1\nName: iniconfig\nVersion: %s\n' "$version" > "$1$site/iniconfig-$version.dist-info/METADATA"
-
+export SETUPTOOLS_SCM_PRETEND_VERSION="$version"
+python3 -m pip install --no-deps --no-index --no-build-isolation --no-compile --ignore-installed --root "$1" --prefix /usr .
+find "$1" -name direct_url.json -delete

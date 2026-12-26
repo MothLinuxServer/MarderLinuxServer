@@ -1,0 +1,5 @@
+glibc
+glib
+gnutls
+libgcrypt
+ca-certificates

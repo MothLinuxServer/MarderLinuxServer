@@ -1,0 +1,6 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release -Dwerror=false -Ddefault_library=shared -Dpython=disabled -Dyaml=disabled -Dvalgrind=disabled -Dtests=false
+meson compile -C build
+DESTDIR="$1" meson install -C build
+if [ -f "$1/usr/bin/dtdiff" ]; then
+    sed -i '1s|/bin/bash|/usr/bin/bash|' "$1/usr/bin/dtdiff"
+fi

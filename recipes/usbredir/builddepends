@@ -1,0 +1,4 @@
+meson
+pkgconf
+glib
+libusb

@@ -1,0 +1,5 @@
+sed -i 's|GET_TARGET_PROPERTY(binPath json_reformat LOCATION)|set(binPath "$<TARGET_FILE:json_reformat>")|' reformatter/CMakeLists.txt
+sed -i 's|GET_TARGET_PROPERTY(binPath json_verify LOCATION)|set(binPath "$<TARGET_FILE:json_verify>")|' verify/CMakeLists.txt
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DLIB_SUFFIX=
+cmake --build build
+DESTDIR="$1" cmake --install build

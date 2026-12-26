@@ -1,0 +1,2 @@
+make HAVE_LIB_JPEG=0
+make HAVE_LIB_JPEG=0 DESTDIR="$1" PREFIX=/usr JOBDIR=/usr/share/doc/stress-ng/example-jobs install

@@ -1,0 +1,3 @@
+cmake -S . -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON -DENABLE_EXAMPLES=OFF -DENABLE_TESTS=OFF
+cmake --build build
+DESTDIR="$1" cmake --install build

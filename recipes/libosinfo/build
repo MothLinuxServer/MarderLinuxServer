@@ -1,0 +1,4 @@
+sed -i 's/ATTRIBUTE_UNUSED/G_GNUC_UNUSED/g' osinfo/osinfo_loader.c
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload --auto-features=disabled -Denable-gtk-doc=false -Denable-tests=false
+meson compile -C build
+DESTDIR="$1" meson install -C build
