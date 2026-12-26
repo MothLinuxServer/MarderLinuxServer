@@ -1,4 +1,5 @@
 find . -name stdlib.in.h -exec sed -i '/_GL_EXTERN_C void \*bsearch/i #undef bsearch' {} +
+find . -name string.in.h -exec sed -i '/_GL_EXTERN_C void \*memchr/i #undef memchr' {} +
 export CFLAGS="$CFLAGS -std=gnu17"
 ./configure $options
 make -j "$JOBS"

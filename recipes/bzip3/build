@@ -7,3 +7,5 @@ for f in bunzip3 bz3cat bz3grep bz3less bz3more bz3most; do
     [ -f "$path" ] && [ ! -L "$path" ] || continue
     sed -i '1s|^#!/bin/sh$|#!/usr/bin/bash|;1s|^#!/usr/bin/sh$|#!/usr/bin/bash|' "$path"
 done
+
+rm -f "$1/usr/bin/bz3more" "$1/usr/bin/bz3most"
