@@ -1,4 +1,5 @@
 ./configure $options --with-tls=openssl --without-cyrus-sasl --enable-slapd --enable-mdb
+sed -i 's/^SUBDIRS=.*/SUBDIRS= include libraries clients servers/' Makefile
 make depend
 make -j "$JOBS"
 make DESTDIR="$1" install
