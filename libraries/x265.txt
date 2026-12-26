@@ -1,0 +1,4 @@
+status: ok
+version: 4.3-1
+package: x265-4.3-1-x86_64.emperor.tar.zst, 2720085 bytes, 7 files
+program: /usr/bin/x265 --version gives 0: x265 [info]: HEVC encoder version unknown

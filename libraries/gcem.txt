@@ -1,0 +1,3 @@
+status: ok
+version: 1.18.0-1
+package: gcem-1.18.0-1-any.emperor.tar.zst, 29241 bytes, 70 files

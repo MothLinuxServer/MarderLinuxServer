@@ -1,0 +1,3 @@
+status: ok
+version: 4.1.0-1
+package: svt-av1-4.1.0-1-x86_64.emperor.tar.zst, 2946288 bytes, 16 files
