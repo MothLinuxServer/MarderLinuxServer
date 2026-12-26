@@ -1,5 +1,5 @@
-commit cd74c0cd964f0c65adbe36ac3a7b9d032ec7f0b3
-ok 199, failed 51
+commit ff855b6d22b1bb7c8a7ad5769087d8e98e372730
+ok 200, failed 52
 
 failed antimicrox 3.5.1-1 failed at: build
 failed exo 4.20.0-2 failed at: packages for building
@@ -52,6 +52,7 @@ failed xfwm4 4.20.0-1 failed at: packages for building
 failed xinit 1.4.4-2 failed at: packages for building
 failed xmessage 1.0.7-2 failed at: packages for building
 failed xorg-server 26.1.0-2 failed at: packages for building
+failed zram-generator 1.2.1-1 failed at: build
 ok alacritty 0.17.0-1 
 ok at-spi2-core-introspection 2.62.2-2 
 ok atkmm 2.28.5-1 
@@ -116,6 +117,7 @@ ok iso-codes 4.20.1-1
 ok jbig2dec 0.20-1 
 ok jetbrains-mono 2.304-1 
 ok kanshi 1.9.0-1 
+ok kdsingleapplication 1.1.0-1 
 ok lame 3.100-1 
 ok lib2geom 1.4-3 
 ok libadwaita 1.10.0-2 
