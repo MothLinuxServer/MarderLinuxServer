@@ -5,3 +5,5 @@ for f in "$1"/usr/bin/vala-gen-introspect*; do
     [ -f "$f" ] && [ ! -L "$f" ] || continue
     sed -i '1s|^#!/bin/sh$|#!/usr/bin/bash|' "$f"
 done
+
+for f in "$1"/usr/bin/vala-gen-introspect*; do [ -f "$f" ] || continue; sed -i '1s|/bin/sh|/usr/bin/bash|' "$f"; done
