@@ -1,0 +1,124 @@
+status: failed
+version: 4.9.1-1
+failed at: test in a clean system
+
+  CC       wins.o
+  CC       mem.o
+  CC       dmon.o
+  CCLD     calcurse
+make[2]: Leaving directory '/build/work/calcurse/build/src'
+Making all in test
+make[2]: Entering directory '/build/work/calcurse/build/test'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/calcurse/build/test'
+Making all in scripts
+make[2]: Entering directory '/build/work/calcurse/build/scripts'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/calcurse/build/scripts'
+Making all in contrib/caldav
+make[2]: Entering directory '/build/work/calcurse/build/contrib/caldav'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/calcurse/build/contrib/caldav'
+Making all in contrib/vdir
+make[2]: Entering directory '/build/work/calcurse/build/contrib/vdir'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/calcurse/build/contrib/vdir'
+Making all in doc
+make[2]: Entering directory '/build/work/calcurse/build/doc'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/calcurse/build/doc'
+make[2]: Entering directory '/build/work/calcurse/build'
+make[2]: Leaving directory '/build/work/calcurse/build'
+make[1]: Leaving directory '/build/work/calcurse/build'
+make  install-recursive
+make[1]: Entering directory '/build/work/calcurse/build'
+Making install in po
+make[2]: Entering directory '/build/work/calcurse/build/po'
+installing fr.gmo as /build/work/calcurse/stage/usr/share/locale/fr/LC_MESSAGES/calcurse.mo
+installing en.gmo as /build/work/calcurse/stage/usr/share/locale/en/LC_MESSAGES/calcurse.mo
+installing de.gmo as /build/work/calcurse/stage/usr/share/locale/de/LC_MESSAGES/calcurse.mo
+installing es.gmo as /build/work/calcurse/stage/usr/share/locale/es/LC_MESSAGES/calcurse.mo
+installing nl.gmo as /build/work/calcurse/stage/usr/share/locale/nl/LC_MESSAGES/calcurse.mo
+installing ru.gmo as /build/work/calcurse/stage/usr/share/locale/ru/LC_MESSAGES/calcurse.mo
+installing pt_BR.gmo as /build/work/calcurse/stage/usr/share/locale/pt_BR/LC_MESSAGES/calcurse.mo
+make[2]: Leaving directory '/build/work/calcurse/build/po'
+Making install in src
+make[2]: Entering directory '/build/work/calcurse/build/src'
+make[3]: Entering directory '/build/work/calcurse/build/src'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/bin'
+  /usr/bin/install -c calcurse '/build/work/calcurse/stage/usr/bin'
+make[3]: Leaving directory '/build/work/calcurse/build/src'
+make[2]: Leaving directory '/build/work/calcurse/build/src'
+Making install in test
+make[2]: Entering directory '/build/work/calcurse/build/test'
+make[3]: Entering directory '/build/work/calcurse/build/test'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/calcurse/build/test'
+make[2]: Leaving directory '/build/work/calcurse/build/test'
+Making install in scripts
+make[2]: Entering directory '/build/work/calcurse/build/scripts'
+make[3]: Entering directory '/build/work/calcurse/build/scripts'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/bin'
+ /usr/bin/install -c calcurse-upgrade '/build/work/calcurse/stage/usr/bin'
+make[3]: Leaving directory '/build/work/calcurse/build/scripts'
+make[2]: Leaving directory '/build/work/calcurse/build/scripts'
+Making install in contrib/caldav
+make[2]: Entering directory '/build/work/calcurse/build/contrib/caldav'
+make[3]: Entering directory '/build/work/calcurse/build/contrib/caldav'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/bin'
+ /usr/bin/install -c calcurse-caldav '/build/work/calcurse/stage/usr/bin'
+make[3]: Leaving directory '/build/work/calcurse/build/contrib/caldav'
+make[2]: Leaving directory '/build/work/calcurse/build/contrib/caldav'
+Making install in contrib/vdir
+make[2]: Entering directory '/build/work/calcurse/build/contrib/vdir'
+make[3]: Entering directory '/build/work/calcurse/build/contrib/vdir'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/bin'
+ /usr/bin/install -c calcurse-vdir '/build/work/calcurse/stage/usr/bin'
+make[3]: Leaving directory '/build/work/calcurse/build/contrib/vdir'
+make[2]: Leaving directory '/build/work/calcurse/build/contrib/vdir'
+Making install in doc
+make[2]: Entering directory '/build/work/calcurse/build/doc'
+make[3]: Entering directory '/build/work/calcurse/build/doc'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/share/doc/calcurse'
+ /usr/bin/install -c -m 644 calcurse.1 '/build/work/calcurse/stage/usr/share/man/man1'
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/share/doc/calcurse/de'
+ /usr/bin/install -c -m 644  de/add.txt de/config.txt de/copy-paste.txt de/credits.txt de/delete.txt de/displacement.txt de/edit.txt de/enote.txt de/export.txt de/flag.txt de/general.txt de/goto.txt de/import.txt de/intro.txt de/other.txt de/pipe.txt de/priority.txt de/repeat.txt de/save.txt de/tab.txt de/view.txt de/vnote.txt '/build/work/calcurse/stage/usr/share/doc/calcurse/de'
+ /usr/bin/install -c -m 644  manual.html submitting-patches.html add.txt config.txt copy-paste.txt credits.txt delete.txt displacement.txt edit.txt enote.txt export.txt flag.txt general.txt goto.txt import.txt intro.txt manual.txt other.txt pipe.txt priority.txt reload.txt repeat.txt save.txt tab.txt view.txt vnote.txt '/build/work/calcurse/stage/usr/share/doc/calcurse/.'
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/share/doc/calcurse/fr'
+ /usr/bin/install -c -m 644  fr/add.txt fr/config.txt fr/copy-paste.txt fr/credits.txt fr/delete.txt fr/displacement.txt fr/edit.txt fr/enote.txt fr/export.txt fr/flag.txt fr/general.txt fr/goto.txt fr/import.txt fr/intro.txt fr/other.txt fr/pipe.txt fr/priority.txt fr/repeat.txt fr/save.txt fr/tab.txt fr/view.txt fr/vnote.txt '/build/work/calcurse/stage/usr/share/doc/calcurse/fr'
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/share/doc/calcurse/es'
+ /usr/bin/install -c -m 644  es/add.txt es/config.txt es/copy-paste.txt es/credits.txt es/delete.txt es/displacement.txt es/edit.txt es/enote.txt es/export.txt es/flag.txt es/general.txt es/goto.txt es/import.txt es/intro.txt es/other.txt es/pipe.txt es/priority.txt es/repeat.txt es/save.txt es/tab.txt es/view.txt es/vnote.txt '/build/work/calcurse/stage/usr/share/doc/calcurse/es'
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/share/doc/calcurse/ru'
+ /usr/bin/install -c -m 644  ru/add.txt ru/config.txt ru/copy-paste.txt ru/credits.txt ru/delete.txt ru/displacement.txt ru/edit.txt ru/enote.txt ru/export.txt ru/flag.txt ru/general.txt ru/goto.txt ru/import.txt ru/intro.txt ru/other.txt ru/pipe.txt ru/priority.txt ru/repeat.txt ru/save.txt ru/tab.txt ru/view.txt ru/vnote.txt '/build/work/calcurse/stage/usr/share/doc/calcurse/ru'
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/share/doc/calcurse/nl'
+ /usr/bin/install -c -m 644  nl/add.txt nl/config.txt nl/copy-paste.txt nl/credits.txt nl/delete.txt nl/displacement.txt nl/edit.txt nl/enote.txt nl/export.txt nl/flag.txt nl/general.txt nl/goto.txt nl/import.txt nl/intro.txt nl/other.txt nl/pipe.txt nl/priority.txt nl/repeat.txt nl/save.txt nl/tab.txt nl/view.txt nl/vnote.txt '/build/work/calcurse/stage/usr/share/doc/calcurse/nl'
+ /usr/bin/mkdir -p '/build/work/calcurse/stage/usr/share/doc/calcurse/pt_BR'
+ /usr/bin/install -c -m 644  pt_BR/add.txt pt_BR/config.txt pt_BR/copy-paste.txt pt_BR/credits.txt pt_BR/delete.txt pt_BR/displacement.txt pt_BR/edit.txt pt_BR/enote.txt pt_BR/export.txt pt_BR/flag.txt pt_BR/general.txt pt_BR/goto.txt pt_BR/import.txt pt_BR/intro.txt pt_BR/other.txt pt_BR/pipe.txt pt_BR/priority.txt pt_BR/repeat.txt pt_BR/save.txt pt_BR/tab.txt pt_BR/view.txt pt_BR/vnote.txt '/bui
+make[3]: Leaving directory '/build/work/calcurse/build/doc'
+make[2]: Leaving directory '/build/work/calcurse/build/doc'
+make[2]: Entering directory '/build/work/calcurse/build'
+make[3]: Entering directory '/build/work/calcurse/build'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/build/work/calcurse/build'
+make[2]: Leaving directory '/build/work/calcurse/build'
+make[1]: Leaving directory '/build/work/calcurse/build'
+/build/output/calcurse-4.9.1-1-x86_64.emperor.tar.zst
+== test in a clean system
+  ncurses 6.6-1
+  calcurse 4.9.1-1
+2 packages, 1.0 MB to fetch at most
+Installing ncurses 6.6-1
+Installing calcurse 4.9.1-1
+Installed without conflicts.
+missing program: /usr/bin/calcurse-caldav needs /usr/bin/python3
+missing program: /usr/bin/calcurse-upgrade needs /bin/sh
+missing program: /usr/bin/calcurse-vdir needs /usr/bin/python3
+Add the packages with these files to depends.

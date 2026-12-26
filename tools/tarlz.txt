@@ -1,42 +1,4 @@
-status: failed
-version: 0.33-2
-failed at: build
-
-== check of the recipe
-== packages for building
-  lzip 1.26-1
-1 packages, 0.1 MB to fetch at most
-Fetching lzip 1.26-1
-Installing lzip 1.26-1
-== sources
-== build
-
-creating config.status
-creating Makefile
-VPATH = .
-prefix = /usr
-exec_prefix = $(prefix)
-bindir = $(exec_prefix)/bin
-datarootdir = $(prefix)/share
-infodir = $(datarootdir)/info
-mandir = $(datarootdir)/man
-CXX = g++
-CPPFLAGS = 
-CXXFLAGS = -Wall -W -O2
-LDFLAGS = 
-LIBS = -llz -lpthread
-MAKEINFO = makeinfo
-OK. Now you can run make.
-If make fails, check that the compression library lzlib is correctly installed
-(see INSTALL).
-g++  -Wall -W -O2 -c -o arg_parser.o arg_parser.cc
-g++  -Wall -W -O2 -c -o lzip_index.o lzip_index.cc
-g++  -Wall -W -O2 -c -o archive_reader.o archive_reader.cc
-g++  -Wall -W -O2 -c -o common.o common.cc
-archive_reader.cc:26:10: fatal error: lzlib.h: No such file or directory
-   26 | #include <lzlib.h>              // uint8_t defined in tarlz.h
-      |          ^~~~~~~~~
-compilation terminated.
-make: *** [Makefile:53: archive_reader.o] Error 1
-make: *** Waiting for unfinished jobs....
-emperor-build: tarlz: build failed
+status: ok
+version: 0.33-3
+package: tarlz-0.33-3-x86_64.emperor.tar.zst, 145402 bytes, 4 files
+program: /usr/bin/tarlz --version gives 0: tarlz 0.33

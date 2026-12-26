@@ -1,81 +1,124 @@
 status: failed
-version: 4.10.0-1
+version: 4.10.0-2
 failed at: build
 
-== check of the recipe
-== packages for building
-  brotli 1.2.1-1
-  gmp 6.3.0-1
-  libtasn1 4.21.0-1
-  nettle 4.0-1
-  gnutls 3.8.14-1
-  libgpg-error 1.62-1
-  libgcrypt 1.12.5-1
-  cmake 4.5.2-1
-8 packages, 26.1 MB to fetch at most
-Fetching brotli 1.2.1-1
-Fetching gmp 6.3.0-1
-Fetching libtasn1 4.21.0-1
-Fetching nettle 4.0-1
-Fetching gnutls 3.8.14-1
-Fetching libgpg-error 1.62-1
-Fetching libgcrypt 1.12.5-1
-Fetching cmake 4.5.2-1
-Installing brotli 1.2.1-1
-Installing gmp 6.3.0-1
-Installing libtasn1 4.21.0-1
-Installing nettle 4.0-1
-Installing gnutls 3.8.14-1
-Installing libgpg-error 1.62-1
-Installing libgcrypt 1.12.5-1
-Installing cmake 4.5.2-1
-== sources
-== build
--- The C compiler identification is GNU 16.2.0
--- Detecting C compiler ABI info
--- Detecting C compiler ABI info - done
--- Check for working C compiler: /usr/bin/cc - skipped
--- Detecting C compile features
--- Detecting C compile features - done
--- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
--- Looking for include file langinfo.h
--- Looking for include file langinfo.h - found
--- Looking for include file sys/resource.h
--- Looking for include file sys/resource.h - found
--- Looking for include file malloc.h
--- Looking for include file malloc.h - found
--- Looking for malloc_trim
--- Looking for malloc_trim - found
--- Looking for mallinfo
--- Looking for mallinfo - found
--- Looking for mallinfo2
--- Looking for mallinfo2 - found
--- Looking for htonll
--- Looking for htonll - not found
--- Looking for eat_newline_glitch
--- Looking for eat_newline_glitch - found
--- Looking for res_init,
--- Looking for res_init, - not found
--- Looking for res_init in /usr/lib/libresolv.so
--- Looking for res_init in /usr/lib/libresolv.so - not found
--- Checking for module 'libgcrypt>=1.8.0'
---   Found libgcrypt, version 1.12.5
--- Checking for module 'gnutls>=3.6.3'
---   Found gnutls, version 3.8.14
--- Found ZLIB: /usr/lib/libz.so (found version "1.4")
--- Checking for module 'libzstd>=1.4.0'
---   Found libzstd, version 1.6.0
--- Checking for module 'libcjson'
---   Package 'libcjson' not found
-CMake Error at /usr/share/cmake/Modules/FindPkgConfig.cmake:1283 (message):
-  The following required packages were not found:
-
-   - libcjson
-
-Call Stack (most recent call first):
-  /usr/share/cmake/Modules/FindPkgConfig.cmake:1339 (_pkg_check_modules_internal)
-  CMakeLists.txt:257 (pkg_check_modules)
-
-
--- Configuring incomplete, errors occurred!
+[84/283] Building C object src/plugins/alias/CMakeFiles/alias.dir/alias-completion.c.o
+[85/283] Building C object src/plugins/alias/CMakeFiles/alias.dir/alias-command.c.o
+[86/283] Building C object src/plugins/alias/CMakeFiles/alias.dir/alias-info.c.o
+[87/283] Building C object src/plugins/alias/CMakeFiles/alias.dir/alias.c.o
+[88/283] Building C object src/plugins/alias/CMakeFiles/alias.dir/alias-config.c.o
+[89/283] Building C object src/plugins/buflist/CMakeFiles/buflist.dir/buflist-command.c.o
+[90/283] Building C object src/plugins/buflist/CMakeFiles/buflist.dir/buflist.c.o
+[91/283] Building C object src/plugins/buflist/CMakeFiles/buflist.dir/buflist-completion.c.o
+[92/283] Building C object src/plugins/buflist/CMakeFiles/buflist.dir/buflist-info.c.o
+[93/283] Building C object src/plugins/buflist/CMakeFiles/buflist.dir/buflist-bar-item.c.o
+[94/283] Building C object src/plugins/buflist/CMakeFiles/buflist.dir/buflist-theme.c.o
+[95/283] Building C object src/plugins/buflist/CMakeFiles/buflist.dir/buflist-config.c.o
+[96/283] Building C object src/plugins/buflist/CMakeFiles/buflist.dir/buflist-mouse.c.o
+[97/283] Building C object src/plugins/exec/CMakeFiles/exec.dir/exec-buffer.c.o
+[98/283] Building C object src/plugins/charset/CMakeFiles/charset.dir/charset.c.o
+[99/283] Building C object src/plugins/exec/CMakeFiles/exec.dir/exec-completion.c.o
+[100/283] Building C object src/plugins/exec/CMakeFiles/exec.dir/exec.c.o
+[101/283] Building C object src/plugins/exec/CMakeFiles/exec.dir/exec-config.c.o
+[102/283] Building C object src/plugins/exec/CMakeFiles/exec.dir/exec-theme.c.o
+[103/283] Building C object src/plugins/fifo/CMakeFiles/fifo.dir/fifo-command.c.o
+[104/283] Building C object src/plugins/fifo/CMakeFiles/fifo.dir/fifo.c.o
+[105/283] Building C object src/plugins/fifo/CMakeFiles/fifo.dir/fifo-config.c.o
+[106/283] Building C object src/plugins/exec/CMakeFiles/exec.dir/exec-command.c.o
+[107/283] Building C object src/plugins/fifo/CMakeFiles/fifo.dir/fifo-info.c.o
+[108/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset.c.o
+[109/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-bar-item.c.o
+[110/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-completion.c.o
+[111/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-command.c.o
+[112/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-info.c.o
+[113/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-config.c.o
+[114/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-mouse.c.o
+[115/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-theme.c.o
+[116/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-buffer.c.o
+[117/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc.c.o
+[118/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-bar-item.c.o
+[119/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-batch.c.o
+[120/283] Building C object src/plugins/fset/CMakeFiles/fset.dir/fset-option.c.o
+[121/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-buffer.c.o
+[122/283] Building C object src/core/CMakeFiles/weechat_core.dir/core-url.c.o
+[123/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-color.c.o
+[124/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-channel.c.o
+[125/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-completion.c.o
+[126/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-debug.c.o
+[127/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-ignore.c.o
+[128/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-ctcp.c.o
+[129/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-info.c.o
+[130/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-config.c.o
+[131/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-input.c.o
+[132/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-join.c.o
+[133/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-mode.c.o
+[134/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-list.c.o
+[135/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-modelist.c.o
+[136/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-msgbuffer.c.o
+[137/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-message.c.o
+[138/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-nick.c.o
+[139/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-notify.c.o
+[140/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-raw.c.o
+[141/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-redirect.c.o
+[142/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-sasl.c.o
+[143/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-tag.c.o
+[144/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-theme.c.o
+[145/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-typing.c.o
+[146/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-upgrade.c.o
+[147/283] Building C object src/plugins/logger/CMakeFiles/logger.dir/logger.c.o
+[148/283] Building C object src/plugins/logger/CMakeFiles/logger.dir/logger-backlog.c.o
+[149/283] Building C object src/plugins/logger/CMakeFiles/logger.dir/logger-buffer.c.o
+[150/283] Building C object src/plugins/logger/CMakeFiles/logger.dir/logger-command.c.o
+[151/283] Building C object src/plugins/logger/CMakeFiles/logger.dir/logger-config.c.o
+[152/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-command.c.o
+[153/283] Building C object src/plugins/logger/CMakeFiles/logger.dir/logger-info.c.o
+[154/283] Building C object src/plugins/logger/CMakeFiles/logger.dir/logger-tail.c.o
+[155/283] Building C object src/plugins/logger/CMakeFiles/logger.dir/logger-theme.c.o
+[156/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay.c.o
+[157/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-auth.c.o
+[158/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-bar-item.c.o
+[159/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-buffer.c.o
+[160/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-server.c.o
+[161/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-completion.c.o
+[162/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-command.c.o
+[163/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-client.c.o
+[164/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-info.c.o
+[165/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-network.c.o
+[166/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-config.c.o
+[167/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-http.c.o
+[168/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-raw.c.o
+[169/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-theme.c.o
+[170/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-upgrade.c.o
+[171/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-remote.c.o
+[172/283] Building C object src/plugins/irc/CMakeFiles/irc.dir/irc-protocol.c.o
+[173/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/weechat/relay-weechat.c.o
+[174/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-server.c.o
+[175/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/weechat/relay-weechat-nicklist.c.o
+[176/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/relay-websocket.c.o
+[177/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/api/relay-api.c.o
+[178/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/weechat/relay-weechat-msg.c.o
+[179/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/irc/relay-irc.c.o
+[180/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/weechat/relay-weechat-protocol.c.o
+[181/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/api/relay-api-msg.c.o
+[182/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/api/relay-api-protocol.c.o
+[183/283] Building C object src/plugins/script/CMakeFiles/script.dir/script.c.o
+[184/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/api/remote/relay-remote-network.c.o
+[185/283] Building C object src/plugins/relay/CMakeFiles/relay.dir/api/remote/relay-remote-event.c.o
+[186/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-buffer.c.o
+[187/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-completion.c.o
+[188/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-command.c.o
+[189/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-mouse.c.o
+[190/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-info.c.o
+[191/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-action.c.o
+[192/283] Building C object src/plugins/php/CMakeFiles/php.dir/weechat-php.c.o
+FAILED: [code=1] src/plugins/php/CMakeFiles/php.dir/weechat-php.c.o 
+/usr/bin/cc -DHAVE_CJSON -DHAVE_CONFIG_H -DHAVE_ICONV -DHAVE_ZSTD -DWEECHAT_LICENSE=\"GPL3\" -DWEECHAT_VERSION=\"4.10.0\" -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -D_LARGE_FILES -Dphp_EXPORTS -I/usr/include/cjson -I/build/work/weechat/build/build -O2 -pipe -fsigned-char -fms-extensions -Wall -Wextra -Werror-implicit-function-declaration -Wformat -Werror=format-security -Wfo
+/build/work/weechat/build/src/plugins/php/weechat-php.c:38:10: fatal error: sapi/embed/php_embed.h: No such file or directory
+   38 | #include <sapi/embed/php_embed.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[193/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-theme.c.o
+[194/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-config.c.o
+[195/283] Building C object src/plugins/script/CMakeFiles/script.dir/script-repo.c.o
+ninja: build stopped: subcommand failed.
 emperor-build: weechat: build failed
