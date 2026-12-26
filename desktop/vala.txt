@@ -1,0 +1,124 @@
+status: failed
+version: 0.56.19-1
+failed at: test in a clean system
+
+make[4]: Entering directory '/build/work/vala/build/doc'
+make[4]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 'valac.1' '/build/work/vala/stage/usr/share/man/man1/valac-0.56.1'
+ /usr/bin/install -c -m 644 'vala-gen-introspect.1' '/build/work/vala/stage/usr/share/man/man1/vala-gen-introspect-0.56.1'
+ /usr/bin/install -c -m 644 'vapigen.1' '/build/work/vala/stage/usr/share/man/man1/vapigen-0.56.1'
+make  install-data-hook
+make[5]: Entering directory '/build/work/vala/build/doc'
+cd /build/work/vala/stage/usr/share/man/man1 && ln -s -f valac-0.56.1 valac.1
+cd /build/work/vala/stage/usr/share/man/man1 && ln -s -f vala-gen-introspect-0.56.1 vala-gen-introspect.1
+cd /build/work/vala/stage/usr/share/man/man1 && ln -s -f vapigen-0.56.1 vapigen.1
+make[5]: Leaving directory '/build/work/vala/build/doc'
+make[4]: Leaving directory '/build/work/vala/build/doc'
+make[3]: Leaving directory '/build/work/vala/build/doc'
+make[2]: Leaving directory '/build/work/vala/build/doc'
+Making install in gobject-introspection
+make[2]: Entering directory '/build/work/vala/build/gobject-introspection'
+make  install-am
+make[3]: Entering directory '/build/work/vala/build/gobject-introspection'
+make[4]: Entering directory '/build/work/vala/build/gobject-introspection'
+make[4]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/lib/vala-0.56'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c gen-introspect '/build/work/vala/stage/usr/lib/vala-0.56/./gen-introspect-0.56'
+libtool: install: /usr/bin/install -c gen-introspect /build/work/vala/stage/usr/lib/vala-0.56/./gen-introspect-0.56
+make[4]: Leaving directory '/build/work/vala/build/gobject-introspection'
+make[3]: Leaving directory '/build/work/vala/build/gobject-introspection'
+make[2]: Leaving directory '/build/work/vala/build/gobject-introspection'
+Making install in vapigen
+make[2]: Entering directory '/build/work/vala/build/vapigen'
+make  install-recursive
+make[3]: Entering directory '/build/work/vala/build/vapigen'
+Making install in vala-gen-introspect
+make[4]: Entering directory '/build/work/vala/build/vapigen/vala-gen-introspect'
+make[5]: Entering directory '/build/work/vala/build/vapigen/vala-gen-introspect'
+make[5]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/bin'
+ /usr/bin/install -c vala-gen-introspect '/build/work/vala/stage/usr/bin/./vala-gen-introspect-0.56'
+make  install-exec-hook
+make[6]: Entering directory '/build/work/vala/build/vapigen/vala-gen-introspect'
+cd /build/work/vala/stage/usr/bin && ln -s -f vala-gen-introspect-0.56 vala-gen-introspect
+make[6]: Leaving directory '/build/work/vala/build/vapigen/vala-gen-introspect'
+make[5]: Leaving directory '/build/work/vala/build/vapigen/vala-gen-introspect'
+make[4]: Leaving directory '/build/work/vala/build/vapigen/vala-gen-introspect'
+make[4]: Entering directory '/build/work/vala/build/vapigen'
+make[5]: Entering directory '/build/work/vala/build/vapigen'
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/share/aclocal'
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/share/vala'
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 vapigen.m4 '/build/work/vala/stage/usr/share/aclocal'
+ /usr/bin/install -c -m 644 Makefile.vapigen '/build/work/vala/stage/usr/share/vala'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c vapigen '/build/work/vala/stage/usr/bin/./vapigen-0.56'
+ /usr/bin/install -c -m 644 vapigen-0.56.pc '/build/work/vala/stage/usr/lib/pkgconfig'
+make  install-data-hook
+make[6]: Entering directory '/build/work/vala/build/vapigen'
+cd /build/work/vala/stage/usr/lib/pkgconfig && ln -s -f vapigen-0.56.pc vapigen.pc
+make[6]: Leaving directory '/build/work/vala/build/vapigen'
+libtool: warning: '../vala/libvala-0.56.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/vapigen /build/work/vala/stage/usr/bin/./vapigen-0.56
+make  install-exec-hook
+make[6]: Entering directory '/build/work/vala/build/vapigen'
+cd /build/work/vala/stage/usr/bin && ln -s -f vapigen-0.56 vapigen
+make[6]: Leaving directory '/build/work/vala/build/vapigen'
+make[5]: Leaving directory '/build/work/vala/build/vapigen'
+make[4]: Leaving directory '/build/work/vala/build/vapigen'
+make[3]: Leaving directory '/build/work/vala/build/vapigen'
+make[2]: Leaving directory '/build/work/vala/build/vapigen'
+make[2]: Entering directory '/build/work/vala/build'
+make[3]: Entering directory '/build/work/vala/build'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/share/aclocal'
+ /usr/bin/mkdir -p '/build/work/vala/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 vala.m4 '/build/work/vala/stage/usr/share/aclocal'
+ /usr/bin/install -c -m 644 libvala-0.56.pc '/build/work/vala/stage/usr/lib/pkgconfig'
+make[3]: Leaving directory '/build/work/vala/build'
+make[2]: Leaving directory '/build/work/vala/build'
+make[1]: Leaving directory '/build/work/vala/build'
+/build/output/vala-0.56.19-1-x86_64.emperor.tar.zst
+== test in a clean system
+  gcc-libs 16.2.0-1
+  zlib 1.4-1
+  xz 5.8.5-1
+  zstd 1.6.0-1
+  bzip2 1.0.8-1
+  elfutils 0.197-1
+  libffi 3.8.3-1
+  ncurses 6.6-1
+  readline 8.3-2
+  pcre2 10.50-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  glib 2.90.3-1
+  libxml2 2.15.4-1
+  libxslt 1.1.45-1
+  vala 0.56.19-1
+18 packages, 17.1 MB to fetch at most
+Installing gcc-libs 16.2.0-1
+Installing zlib 1.4-1
+Installing xz 5.8.5-1
+Installing zstd 1.6.0-1
+Installing bzip2 1.0.8-1
+Installing elfutils 0.197-1
+Installing libffi 3.8.3-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing pcre2 10.50-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing glib 2.90.3-1
+Installing libxml2 2.15.4-1
+Installing libxslt 1.1.45-1
+Installing vala 0.56.19-1
+No schema files found: doing nothing.
+Installed without conflicts.
+missing program: /usr/bin/vala-gen-introspect-0.56 needs /bin/sh
+Add the packages with these files to depends.

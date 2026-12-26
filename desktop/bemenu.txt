@@ -1,0 +1,5 @@
+status: ok
+version: 0.6.23-1
+package: bemenu-0.6.23-1-x86_64.emperor.tar.zst, 92371 bytes, 9 files
+program: /usr/bin/bemenu --version gives 0: bemenu v0.6.23
+program: /usr/bin/bemenu-run --version gives 0: bemenu-run v0.6.23

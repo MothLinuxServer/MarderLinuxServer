@@ -1,0 +1,4 @@
+status: ok
+version: 0.7.5-1
+package: xwallpaper-0.7.5-1-x86_64.emperor.tar.zst, 20572 bytes, 4 files
+program: /usr/bin/xwallpaper --version gives 0: 0.7.5

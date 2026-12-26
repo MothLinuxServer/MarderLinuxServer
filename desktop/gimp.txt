@@ -1,8 +1,7 @@
 status: failed
-version: 3.2.4-3
+version: 3.2.4-4
 failed at: build
 
-The Meson build system
 Version: 1.13.1
 Source dir: /build/work/gimp/build
 Build dir: /build/work/gimp/build/build
@@ -116,9 +115,10 @@ Run-time dependency libwebpmux found: YES 1.6.0
 Run-time dependency libwebpdemux found: YES 1.6.0
 Dependency libheif for host machine skipped: feature heif disabled
 Compiler for language vala skipped: feature vala disabled
-Run-time dependency poppler-glib found: NO  (tried pkg-config)
+Run-time dependency poppler-glib found: YES 26.12.0
+Run-time dependency poppler-data found: NO  (tried pkg-config)
 
-meson.build:1070:2: ERROR: Dependency "poppler-glib" not found (tried pkg-config)
+meson.build:1071:2: ERROR: Dependency "poppler-data" not found (tried pkg-config)
 
 A full log can be found at /build/work/gimp/build/build/meson-logs/meson-log.txt
 emperor-build: gimp: build failed

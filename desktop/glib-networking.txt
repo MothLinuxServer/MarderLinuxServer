@@ -1,0 +1,3 @@
+status: ok
+version: 2.90.1-1
+package: glib-networking-2.90.1-1-x86_64.emperor.tar.zst, 179187 bytes, 80 files

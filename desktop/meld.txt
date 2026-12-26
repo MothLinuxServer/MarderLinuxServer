@@ -1,44 +1,4 @@
-status: failed
-version: 3.24.1-3
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-The Meson build system
-Version: 1.13.1
-Source dir: /build/work/meld/build
-Build dir: /build/work/meld/build/build
-Build type: native build
-Project name: meld
-Project version: 3.24.1
-Host machine cpu family: x86_64
-Host machine cpu: x86_64
-Program python3 found: YES (/usr/bin/python3)
-Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
-Run-time dependency python3 found: YES 3.14
-Run-time dependency gtk+-3.0 found: YES 3.24.52
-Run-time dependency glib-2.0 found: YES 2.90.3
-Run-time dependency gtksourceview-4 found: YES 4.8.4
-Run-time dependency pygobject-3.0 found: YES 3.58.2
-Run-time dependency py3cairo found: YES 1.28.0
-Run-time dependency gio-2.0 found: YES 2.90.3
-Configuring meld with command
-Configuring conf.py using configuration
-Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
-Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
-Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
-Configuring org.gnome.Meld.desktop.in using configuration
-Program msgfmt found: YES (/usr/bin/msgfmt)
-Program desktop-file-validate found: YES (/usr/bin/desktop-file-validate)
-Configuring org.gnome.Meld.metainfo.xml.in using configuration
-Program appstreamcli found: NO
-Program glib-compile-schemas found: YES (/usr/bin/glib-compile-schemas)
-Program itstool found: NO
-
-help/meson.build:24:6: ERROR: Program 'itstool' not found or not executable
-
-A full log can be found at /build/work/meld/build/build/meson-logs/meson-log.txt
-emperor-build: meld: build failed
+status: ok
+version: 3.24.1-4
+package: meld-3.24.1-4-x86_64.emperor.tar.zst, 949674 bytes, 199 files
+program: /usr/bin/meld --version gives 139: 2026-12-26 13:40:35,596 CRITICAL Gtk: _gtk_style_provider_private_get_settings: assertion 'GTK_IS_STYLE_PROVIDER_PRIVATE (provider)' failed
