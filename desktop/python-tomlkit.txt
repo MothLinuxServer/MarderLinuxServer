@@ -1,0 +1,6 @@
+status: failed
+version: 0.15.3-1
+failed at: check of the recipe
+
+== check of the recipe
+python-tomlkit: there is no recipe python-poetry-core in builddepends

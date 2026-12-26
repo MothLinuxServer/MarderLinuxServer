@@ -1,5 +1,5 @@
 status: failed
-version: 1.4.4-1
+version: 1.4.4-2
 failed at: packages for building
 
 == check of the recipe
