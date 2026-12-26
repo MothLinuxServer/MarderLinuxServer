@@ -1,0 +1,7 @@
+bash
+coreutils
+grep
+sed
+util-linux
+findutils
+podman

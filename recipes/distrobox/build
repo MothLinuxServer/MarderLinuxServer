@@ -1,0 +1,5 @@
+mkdir -p "$1/usr/bin" "$1/usr/share/man/man1"
+install -m 755 distrobox* "$1/usr/bin/"
+install -m 644 man/man1/* "$1/usr/share/man/man1/"
+install -D -m 644 -t "$1/usr/share/bash-completion/completions" completions/bash/*
+install -D -m 644 -t "$1/usr/share/zsh/site-functions" completions/zsh/*
