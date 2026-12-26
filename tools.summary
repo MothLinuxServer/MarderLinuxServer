@@ -1,8 +1,10 @@
-commit f8c1eb5cf37f466bdd12f59d0bb322be2ff322e5
-ok 101, failed 2
+commit e235ceab23d1d0f6c17b4b285c1ef21912ef4588
+ok 102, failed 4
 
-failed tarlz 0.33-1 failed at: build
-failed unshield 1.6.2-1 failed at: test in a clean system
+failed irssi 1.4.5-1 failed at: build
+failed isync 1.5.1-1 failed at: test in a clean system
+failed tarlz 0.33-2 failed at: build
+failed weechat 4.10.0-1 failed at: build
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
@@ -98,6 +100,7 @@ ok tree-sitter 0.27.1-1
 ok unibilium 2.1.4-1 
 ok units 2.23-2 
 ok unrar-free 0.8.0-1 
+ok unshield 1.6.2-2 
 ok vifm 0.14.5-4 
 ok whois 5.6.6-1 
 ok xxhash 0.8.3-1 

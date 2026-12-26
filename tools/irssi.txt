@@ -1,0 +1,124 @@
+status: failed
+version: 1.4.5-1
+failed at: build
+
+make[5]: Entering directory '/build/work/irssi/build/src/fe-common/irc/notifylist'
+  CC       fe-notifylist.o
+  CC       module-formats.o
+fe-notifylist.c: In function 'mask_add_once':
+fe-notifylist.c:45:13: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   45 |         ptr = strchr(mask, '!');
+      |             ^
+  AR       libfe_irc_notifylist.a
+make[5]: Leaving directory '/build/work/irssi/build/src/fe-common/irc/notifylist'
+make[5]: Entering directory '/build/work/irssi/build/src/fe-common/irc'
+  CC       fe-irc-channels.o
+  CC       fe-irc-commands.o
+  CC       fe-irc-messages.o
+  CC       fe-irc-queries.o
+fe-irc-messages.c: In function 'notice_channel_context':
+fe-irc-messages.c:258:21: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  258 |                 end = strpbrk(msg, " ,]");
+      |                     ^
+  CC       fe-irc-server.o
+  CC       fe-ircnet.o
+  CC       fe-ctcp.o
+  CC       fe-events.o
+  CC       fe-events-numeric.o
+  CC       fe-modes.o
+  CC       fe-netjoin.o
+fe-events-numeric.c: In function 'print_event_received':
+fe-events-numeric.c:649:13: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  649 |         ptr = strchr(data, ' ');
+      |             ^
+  CC       fe-netsplit.o
+  CC       fe-common-irc.o
+  CC       fe-whois.o
+  CC       fe-sasl.o
+  CC       fe-cap.o
+  CC       irc-completion.o
+  CC       module-formats.o
+  CC       irc-modules.o
+  AR       libfe_common_irc.a
+make[5]: Leaving directory '/build/work/irssi/build/src/fe-common/irc'
+make[4]: Leaving directory '/build/work/irssi/build/src/fe-common/irc'
+make[4]: Entering directory '/build/work/irssi/build/src/fe-common'
+make[4]: Nothing to be done for 'all-am'.
+make[4]: Leaving directory '/build/work/irssi/build/src/fe-common'
+make[3]: Leaving directory '/build/work/irssi/build/src/fe-common'
+Making all in perl
+make[3]: Entering directory '/build/work/irssi/build/src/perl'
+../../utils/file2header.sh ./irssi-core.pl irssi_core_code > irssi-core.pl.h
+cat ../../docs/signals.txt | /usr/bin/perl ./get-signals.pl > perl-signals-list.h
+  CC       perl-common.lo
+  CC       perl-sources.lo
+  CC       module-formats.lo
+  CC       perl-fe.lo
+  GEN      all-local
+  GEN      common
+  CC       perl-core.lo
+make[4]: Entering directory '/build/work/irssi/build/src/perl/common'
+In file included from /usr/include/glib-2.0/glib/giochannel.h:36,
+                 from /usr/include/glib-2.0/glib.h:56,
+                 from ../../irssi/src/common.h:39,
+                 from module.h:1,
+                 from perl-common.c:23:
+perl-common.c: In function 'perl_get_use_list':
+/usr/include/glib-2.0/glib/gstring.h:80:5: warning: ignoring return value of 'g_string_free_and_steal' declared with attribute 'warn_unused_result' [-Wunused-result]
+   76 |   (__builtin_constant_p (free_segment) ?        \
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   77 |     ((free_segment) ?                           \
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   78 |       (g_string_free) ((str), (free_segment)) : \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   79 |       g_string_free_and_steal (str))            \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   80 |     :                                           \
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   81 |     (g_string_free) ((str), (free_segment)))
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+perl-common.c:243:9: note: in expansion of macro 'g_string_free'
+  243 |         g_string_free(str, FALSE);
+      |         ^~~~~~~~~~~~~
+  CC       perl-signals.lo
+Failed to find -- in @echo| BLIB     |pm_to_blib at -e line 2.
+make[4]: *** [Makefile:1195: pm_to_blib] Error 127
+make[4]: Leaving directory '/build/work/irssi/build/src/perl/common'
+make[4]: Entering directory '/build/work/irssi/build/src/perl/common'
+Failed to find -- in @echo| BLIB     |pm_to_blib at -e line 2.
+make[4]: *** [Makefile:1195: pm_to_blib] Error 127
+make[4]: Leaving directory '/build/work/irssi/build/src/perl/common'
+/bin/sh: line 2: cd: irc: No such file or directory
+/bin/sh: line 2: cd: ui: No such file or directory
+/bin/sh: line 2: cd: textui: No such file or directory
+make[3]: *** [Makefile:897: all-local] Error 1
+make[3]: *** Waiting for unfinished jobs....
+In file included from /usr/include/glib-2.0/glib/giochannel.h:36,
+                 from /usr/include/glib-2.0/glib.h:56,
+                 from ../../irssi/src/common.h:39,
+                 from module.h:1,
+                 from perl-core.c:23:
+perl-core.c: In function 'script_data_get_name':
+/usr/include/glib-2.0/glib/gstring.h:80:5: warning: ignoring return value of 'g_string_free_and_steal' declared with attribute 'warn_unused_result' [-Wunused-result]
+   76 |   (__builtin_constant_p (free_segment) ?        \
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   77 |     ((free_segment) ?                           \
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   78 |       (g_string_free) ((str), (free_segment)) : \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   79 |       g_string_free_and_steal (str))            \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   80 |     :                                           \
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   81 |     (g_string_free) ((str), (free_segment)))
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+perl-core.c:219:9: note: in expansion of macro 'g_string_free'
+  219 |         g_string_free(name, FALSE);
+      |         ^~~~~~~~~~~~~
+make[3]: Leaving directory '/build/work/irssi/build/src/perl'
+make[2]: *** [Makefile:463: all-recursive] Error 1
+make[2]: Leaving directory '/build/work/irssi/build/src'
+make[1]: *** [Makefile:584: all-recursive] Error 1
+make[1]: Leaving directory '/build/work/irssi/build'
+make: *** [Makefile:443: all] Error 2
+emperor-build: irssi: build failed

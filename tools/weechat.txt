@@ -1,0 +1,81 @@
+status: failed
+version: 4.10.0-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  brotli 1.2.1-1
+  gmp 6.3.0-1
+  libtasn1 4.21.0-1
+  nettle 4.0-1
+  gnutls 3.8.14-1
+  libgpg-error 1.62-1
+  libgcrypt 1.12.5-1
+  cmake 4.5.2-1
+8 packages, 26.1 MB to fetch at most
+Fetching brotli 1.2.1-1
+Fetching gmp 6.3.0-1
+Fetching libtasn1 4.21.0-1
+Fetching nettle 4.0-1
+Fetching gnutls 3.8.14-1
+Fetching libgpg-error 1.62-1
+Fetching libgcrypt 1.12.5-1
+Fetching cmake 4.5.2-1
+Installing brotli 1.2.1-1
+Installing gmp 6.3.0-1
+Installing libtasn1 4.21.0-1
+Installing nettle 4.0-1
+Installing gnutls 3.8.14-1
+Installing libgpg-error 1.62-1
+Installing libgcrypt 1.12.5-1
+Installing cmake 4.5.2-1
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Looking for include file langinfo.h
+-- Looking for include file langinfo.h - found
+-- Looking for include file sys/resource.h
+-- Looking for include file sys/resource.h - found
+-- Looking for include file malloc.h
+-- Looking for include file malloc.h - found
+-- Looking for malloc_trim
+-- Looking for malloc_trim - found
+-- Looking for mallinfo
+-- Looking for mallinfo - found
+-- Looking for mallinfo2
+-- Looking for mallinfo2 - found
+-- Looking for htonll
+-- Looking for htonll - not found
+-- Looking for eat_newline_glitch
+-- Looking for eat_newline_glitch - found
+-- Looking for res_init,
+-- Looking for res_init, - not found
+-- Looking for res_init in /usr/lib/libresolv.so
+-- Looking for res_init in /usr/lib/libresolv.so - not found
+-- Checking for module 'libgcrypt>=1.8.0'
+--   Found libgcrypt, version 1.12.5
+-- Checking for module 'gnutls>=3.6.3'
+--   Found gnutls, version 3.8.14
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Checking for module 'libzstd>=1.4.0'
+--   Found libzstd, version 1.6.0
+-- Checking for module 'libcjson'
+--   Package 'libcjson' not found
+CMake Error at /usr/share/cmake/Modules/FindPkgConfig.cmake:1283 (message):
+  The following required packages were not found:
+
+   - libcjson
+
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPkgConfig.cmake:1339 (_pkg_check_modules_internal)
+  CMakeLists.txt:257 (pkg_check_modules)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: weechat: build failed
