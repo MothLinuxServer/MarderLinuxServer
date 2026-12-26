@@ -1,11 +1,10 @@
-commit 54677de2bddde0c4d8573fd60d175d8f8b335b16
-ok 211, failed 3
+commit 28b28797485886eae1aef209686f76b18ad49b52
+ok 215, failed 1
 
-failed patchutils 0.4.5-1 failed at: test in a clean system
-failed python-jupyter-server 2.21.3-4 failed at: build
-failed quilt 0.69-1 failed at: build
+failed cscope 15.9-1 failed at: test in a clean system
 ok astyle 3.6.30-1 
 ok ccache 4.13.6-2 
+ok cflow 1.8-1 
 ok chrpath 0.18-1 
 ok cppzmq 4.11.0-1 
 ok doxygen 1.18.0-1 
@@ -16,6 +15,7 @@ ok httpie 3.2.4-1
 ok indent 2.2.13-1 
 ok libyaml 0.2.7-1 
 ok patchelf 0.19.3-1 
+ok patchutils 0.4.5-2 
 ok python-aiohappyeyeballs 2.7.1-1 
 ok python-aiohttp 3.14.5-1 
 ok python-aiosignal 1.4.0-1 
@@ -96,6 +96,7 @@ ok python-jupyter-client 8.10.0-2
 ok python-jupyter-console 6.6.3-2 
 ok python-jupyter-core 5.9.1-2 
 ok python-jupyter-events 0.12.1-1 
+ok python-jupyter-server 2.21.3-5 
 ok python-jupyter-server-terminals 0.5.4-1 
 ok python-jupyterlab-pygments 0.3.0-1 
 ok python-kiwisolver 1.5.1-1 
@@ -204,6 +205,7 @@ ok python-werkzeug 3.1.8-1
 ok python-wheel 0.48.0-3 
 ok python-yarl 1.25.1-1 
 ok qhull 2020.2-1 
+ok quilt 0.69-2 
 ok ragel 6.10-1 
 ok re2c 4.6-1 
 ok ruby 4.0.10-1 

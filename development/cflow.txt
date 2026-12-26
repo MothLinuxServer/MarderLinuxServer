@@ -1,0 +1,4 @@
+status: ok
+version: 1.8-1
+package: cflow-1.8-1-x86_64.emperor.tar.zst, 146954 bytes, 24 files
+program: /usr/bin/cflow --version gives 0: /usr/bin/cflow (GNU cflow) 1.8

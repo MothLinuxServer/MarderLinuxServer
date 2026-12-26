@@ -1,124 +1,15 @@
-status: failed
-version: 0.4.5-1
-failed at: test in a clean system
-
-mv -f .deps/libgnu_a-stat-time.Tpo .deps/libgnu_a-stat-time.Po
-mv -f .deps/libgnu_a-string.Tpo .deps/libgnu_a-string.Po
-mv -f .deps/libgnu_a-unistd.Tpo .deps/libgnu_a-unistd.Po
-rm -f libgnu.a
-ar cr libgnu.a libgnu_a-basename-lgpl.o libgnu_a-cloexec.o    libgnu_a-fcntl.o libgnu_a-fd-hook.o libgnu_a-fseterr.o     libgnu_a-getprogname.o  libgnu_a-malloca.o     libgnu_a-stat-time.o    libgnu_a-stdlib.o   libgnu_a-string.o libgnu_a-unistd.o 
-ranlib libgnu.a
-make[3]: Leaving directory '/build/work/patchutils/build/lib'
-make[2]: Leaving directory '/build/work/patchutils/build/lib'
-make[1]: Leaving directory '/build/work/patchutils/build/lib'
-touch lib-built
-make  all-recursive
-make[1]: Entering directory '/build/work/patchutils/build'
-Making all in lib
-make[2]: Entering directory '/build/work/patchutils/build/lib'
-make  all-recursive
-make[3]: Entering directory '/build/work/patchutils/build/lib'
-make[4]: Entering directory '/build/work/patchutils/build/lib'
-make[4]: Nothing to be done for 'all-am'.
-make[4]: Leaving directory '/build/work/patchutils/build/lib'
-make[3]: Leaving directory '/build/work/patchutils/build/lib'
-make[2]: Leaving directory '/build/work/patchutils/build/lib'
-make[2]: Entering directory '/build/work/patchutils/build'
-depbase=`echo src/interdiff.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I.   -D_GNU_SOURCE -D_FORTIFY_SOURCE=2 -I./src -I./lib -I./lib -O2 -pipe -Wall -MT src/interdiff.o -MD -MP -MF $depbase.Tpo -c -o src/interdiff.o src/interdiff.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo src/util.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I.   -D_GNU_SOURCE -D_FORTIFY_SOURCE=2 -I./src -I./lib -I./lib -O2 -pipe -Wall -MT src/util.o -MD -MP -MF $depbase.Tpo -c -o src/util.o src/util.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo src/diff.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I.   -D_GNU_SOURCE -D_FORTIFY_SOURCE=2 -I./src -I./lib -I./lib -O2 -pipe -Wall -MT src/diff.o -MD -MP -MF $depbase.Tpo -c -o src/diff.o src/diff.c &&\
-mv -f $depbase.Tpo $depbase.Po
-depbase=`echo src/filterdiff.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I.   -D_GNU_SOURCE -D_FORTIFY_SOURCE=2 -I./src -I./lib -I./lib -O2 -pipe -Wall -MT src/filterdiff.o -MD -MP -MF $depbase.Tpo -c -o src/filterdiff.o src/filterdiff.c &&\
-mv -f $depbase.Tpo $depbase.Po
-src/diff.c: In function 'calculate_num_lines':
-src/diff.c:162:19: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  162 |         char *p = strchr (atatline, which);
-      |                   ^~~~~~
-src/diff.c: In function 'read_atatline':
-src/diff.c:193:19: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  193 |                 p = strchr (atatline, '-');
-      |                   ^
-src/diff.c:207:19: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  207 |                 p = strchr (atatline, '+');
-      |                   ^
-src/util.c: In function 'xopen_unzip':
-src/util.c:261:11: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  261 |         p = strrchr(name, '.');
-      |           ^
-depbase=`echo src/rediff.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
-gcc -DHAVE_CONFIG_H -I.   -D_GNU_SOURCE -D_FORTIFY_SOURCE=2 -I./src -I./lib -I./lib -O2 -pipe -Wall -MT src/rediff.o -MD -MP -MF $depbase.Tpo -c -o src/rediff.o src/rediff.c &&\
-mv -f $depbase.Tpo $depbase.Po
-src/rediff.c: In function 'added_hunk':
-src/rediff.c:274:19: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
-  274 |         char *p = strchr (meta, '-'), *q;
-      |                   ^~~~~~
-gcc -I./src -I./lib -I./lib -O2 -pipe -Wall   -o src/rediff src/rediff.o src/util.o src/diff.o lib/libgnu.a  
-gcc -I./src -I./lib -I./lib -O2 -pipe -Wall   -o src/filterdiff src/filterdiff.o src/util.o src/diff.o lib/libgnu.a  
-gcc -I./src -I./lib -I./lib -O2 -pipe -Wall   -o src/interdiff src/interdiff.o src/util.o src/diff.o lib/libgnu.a  
-make[2]: Leaving directory '/build/work/patchutils/build'
-make[1]: Leaving directory '/build/work/patchutils/build'
-make  install-recursive
-make[1]: Entering directory '/build/work/patchutils/build'
-Making install in lib
-make[2]: Entering directory '/build/work/patchutils/build/lib'
-make  install-recursive
-make[3]: Entering directory '/build/work/patchutils/build/lib'
-make[4]: Entering directory '/build/work/patchutils/build/lib'
-make[5]: Entering directory '/build/work/patchutils/build/lib'
-make[5]: Nothing to be done for 'install-exec-am'.
-make[5]: Leaving directory '/build/work/patchutils/build/lib'
-make[4]: Leaving directory '/build/work/patchutils/build/lib'
-make[3]: Leaving directory '/build/work/patchutils/build/lib'
-make[2]: Leaving directory '/build/work/patchutils/build/lib'
-make[2]: Entering directory '/build/work/patchutils/build'
-make[3]: Entering directory '/build/work/patchutils/build'
- /usr/bin/mkdir -p '/build/work/patchutils/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/patchutils/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/patchutils/stage/usr/share/bash-completion/completions'
- /usr/bin/mkdir -p '/build/work/patchutils/stage/usr/bin'
- /usr/bin/install -c scripts/fixcvsdiff scripts/splitdiff scripts/editdiff scripts/recountdiff scripts/unwrapdiff scripts/dehtmldiff scripts/move-to-front scripts/espdiff '/build/work/patchutils/stage/usr/bin'
- /usr/bin/install -c -m 644 bash-completion-patchutils '/build/work/patchutils/stage/usr/share/bash-completion/completions'
- /usr/bin/install -c patchview/patchview-wrapper '/build/work/patchutils/stage/usr/bin'
-  /usr/bin/install -c src/interdiff src/filterdiff src/rediff '/build/work/patchutils/stage/usr/bin'
-make  install-data-hook
-make  install-exec-hook
-make[4]: Entering directory '/build/work/patchutils/build'
-if [ -d "/build/work/patchutils/stage/usr/share/bash-completion/completions" ]; then \
-	cd "/build/work/patchutils/stage/usr/share/bash-completion/completions" && \
-	mv bash-completion-patchutils interdiff && \
-	for cmd in filterdiff lsdiff grepdiff combinediff flipdiff rediff \
-	           splitdiff recountdiff unwrapdiff dehtmldiff editdiff espdiff \
-	           fixcvsdiff patchview gitdiff svndiff gitdiffview svndiffview; do \
-		ln -sf interdiff "$cmd" || true; \
-	done; \
-fi
-make[4]: Entering directory '/build/work/patchutils/build'
-make[4]: Leaving directory '/build/work/patchutils/build'
-make[4]: Leaving directory '/build/work/patchutils/build'
-make[3]: Leaving directory '/build/work/patchutils/build'
-make[2]: Leaving directory '/build/work/patchutils/build'
-make[1]: Leaving directory '/build/work/patchutils/build'
-/build/output/patchutils-0.4.5-1-x86_64.emperor.tar.zst
-== test in a clean system
-  perl 5.44.0-1
-  patch 2.8.1-1
-  diffutils 3.12-1
-  patchutils 0.4.5-1
-4 packages, 16.5 MB to fetch at most
-Installing perl 5.44.0-1
-Installing patch 2.8.1-1
-Installing diffutils 3.12-1
-Installing patchutils 0.4.5-1
-Installed without conflicts.
-missing program: /usr/bin/dehtmldiff needs /bin/sh
-missing program: /usr/bin/editdiff needs /bin/bash
-missing program: /usr/bin/espdiff needs /bin/bash
-missing program: /usr/bin/move-to-front needs /bin/bash
-missing program: /usr/bin/patchview-wrapper needs /usr/bin/python3
-Add the packages with these files to depends.
+status: ok
+version: 0.4.5-2
+package: patchutils-0.4.5-2-x86_64.emperor.tar.zst, 74369 bytes, 25 files
+program: /usr/bin/combinediff --version gives 0: combinediff - patchutils version 0.4.5
+program: /usr/bin/dehtmldiff --version gives 0: dehtmldiff - patchutils version 0.4.5
+program: /usr/bin/editdiff --version gives 0: editdiff - patchutils version 0.4.5
+program: /usr/bin/espdiff --version gives 0: espdiff - patchutils version 0.4.5
+program: /usr/bin/filterdiff --version gives 0: filterdiff - patchutils version 0.4.5
+program: /usr/bin/fixcvsdiff --version gives 0: /usr/bin/fixcvsdiff version [unknown] calling Getopt::Std::getopts (version 1.15 [paranoid]),
+program: /usr/bin/flipdiff --version gives 0: flipdiff - patchutils version 0.4.5
+program: /usr/bin/gitdiff --version gives 1: Traceback (most recent call last):
+program: /usr/bin/gitdiffview --version gives 1: Traceback (most recent call last):
+program: /usr/bin/gitshow --version gives 1: Traceback (most recent call last):
+program: /usr/bin/gitshowview --version gives 1: Traceback (most recent call last):
+program: /usr/bin/grepdiff --version gives 0: grepdiff - patchutils version 0.4.5
