@@ -1,0 +1,4 @@
+status: ok
+version: 19-1
+package: stockfish-19-1-x86_64.emperor.tar.zst, 78252883 bytes, 2 files
+program: /usr/bin/stockfish --version gives 0: Stockfish 19 by the Stockfish developers (see AUTHORS file)
