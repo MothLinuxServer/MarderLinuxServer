@@ -1,0 +1,4 @@
+status: ok
+version: 1.76.1-1
+package: rclone-1.76.1-1-x86_64.emperor.tar.zst, 25706708 bytes, 2 files
+program: /usr/bin/rclone --version gives 0: rclone v1.76.1-DEV

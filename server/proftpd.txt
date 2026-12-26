@@ -1,0 +1,124 @@
+status: failed
+version: 1.3.9g-1
+failed at: build
+
+display.c:389:11: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  389 |       tmp = strstr(outs, "%{");
+      |           ^
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c auth.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c fsio.c
+fsio.c: In function 'pr_fs_interpolate':
+fsio.c:2839:7: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2839 |   ptr = strchr(path, '/');
+      |       ^
+fsio.c: In function 'pr_fsio_smkdir2':
+fsio.c:4486:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 4486 |     ptr = strrchr(path, '/');
+      |         ^
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c mkhome.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c ctrls.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c event.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c var.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c throttle.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c session.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c trace.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c encode.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c proctitle.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c filter.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c pidfile.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c env.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c random.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c version.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c rlimit.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c wtmp.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c json.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c jot.c
+jot.c: In function 'get_meta_basename':
+jot.c:655:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  655 |     ptr = strrchr(path, '/');
+      |         ^
+jot.c: In function 'get_meta_transfer_failure':
+jot.c:936:17: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  936 |             ptr = strchr(resp_msg, '.');
+      |                 ^
+jot.c: In function 'parse_unknown_id':
+jot.c:2572:7: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2572 |   ptr = strchr(text + 1, '}');
+      |       ^
+jot.c: In function 'parse_long_id':
+jot.c:2595:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2595 |     ptr = strchr(text + 5, '}');
+      |         ^
+jot.c:2651:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2651 |     ptr = strchr(text + 6, '}');
+      |         ^
+jot.c:2667:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2667 |     ptr = strchr(text + 5, '}');
+      |         ^
+jot.c:2693:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2693 |     ptr = strchr(text + 6, '}');
+      |         ^
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c memcache.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c redis.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c error.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c ftpdctl.c
+srcdir=. ./glue.sh mod_core.o mod_xfer.o mod_rlimit.o mod_auth_unix.o mod_auth_file.o mod_auth.o mod_ls.o mod_log.o mod_site.o mod_delay.o mod_facts.o mod_tls.o mod_cap.o
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c module_glue.c
+make[1]: Leaving directory '/build/work/proftpd/build/modules'
+test -z """" -a -z """" || (cd modules/ && make shared)
+make[1]: Leaving directory '/build/work/proftpd/build/src'
+test -f ./module-libs.txt || touch ./module-libs.txt
+gcc -Wl,-L./lib,-L./lib  -rdynamic  -o ftpdctl src/ftpdctl.o src/pool.o src/str.o src/netaddr.o src/json.o src/log.o src/ctrls.o lib/prbase.a -lidn2 -lcrypt  -pthread  -lssl -lcrypto -lcap  -lssl -lcrypto  
+/bin/sh ./libtool --mode=link --tag=CC gcc -Wl,-L./lib,-L./lib  -rdynamic   -o proftpd src/main.o src/timers.o src/sets.o src/pool.o src/privs.o src/str.o src/table.o src/regexp.o src/configdb.o src/dirtree.o src/expr.o src/signals.o src/support.o src/netaddr.o src/inet.o src/child.o src/parser.o src/log.o src/lastlog.o src/xferlog.o src/bindings.o src/netacl.o src/class.o src/scoreboard.o src/hel
+libtool: link: gcc -Wl,-L./lib -Wl,-L./lib -rdynamic -o proftpd src/main.o src/timers.o src/sets.o src/pool.o src/privs.o src/str.o src/table.o src/regexp.o src/configdb.o src/dirtree.o src/expr.o src/signals.o src/support.o src/netaddr.o src/inet.o src/child.o src/parser.o src/log.o src/lastlog.o src/xferlog.o src/bindings.o src/netacl.o src/class.o src/scoreboard.o src/help.o src/feat.o src/neti
+if [ ! -f /build/work/proftpd/stage/etc/proftpd/proftpd.conf ] ; then \
+	/usr/bin/install -c -o root -g root -m 0644 \
+	           ./sample-configurations/basic.conf \
+       	           /build/work/proftpd/stage/etc/proftpd/proftpd.conf ; \
+fi
+/usr/bin/install -c  -o root -g root -m 0755 ./proftpd /build/work/proftpd/stage/usr/sbin/proftpd
+test -z """" -a -z """" -a -z """" || (cd modules/ && make install)
+cd contrib/ && make install-utils
+if [ -f /build/work/proftpd/stage/usr/sbin/in.proftpd ] ; then \
+	rm -f /build/work/proftpd/stage/usr/sbin/in.proftpd ; \
+fi
+/usr/bin/install -c -o root -g root -m 0644 ./src/ftpdctl.8    /build/work/proftpd/stage/usr/share/man/man8
+/usr/bin/install -c -o root -g root -m 0644 ./src/proftpd.8    /build/work/proftpd/stage/usr/share/man/man8
+ln -s ./proftpd /build/work/proftpd/stage/usr/sbin/in.proftpd
+cd lib/ && make install
+make[1]: Entering directory '/build/work/proftpd/build/contrib'
+/usr/bin/install -c -o root -g root -m 0755 ./ftpasswd /build/work/proftpd/stage/usr/bin/ftpasswd
+/usr/bin/install -c -o root -g root -m 0755 ./ftpmail /build/work/proftpd/stage/usr/bin/ftpmail
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpasswd.1 /build/work/proftpd/stage/usr/share/man/man1
+/usr/bin/install -c -o root -g root -m 0755 ./ftpquota /build/work/proftpd/stage/usr/bin/ftpquota
+chown -h root:root /build/work/proftpd/stage/usr/sbin/in.proftpd
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpmail.1  /build/work/proftpd/stage/usr/share/man/man1
+make[1]: Entering directory '/build/work/proftpd/build/lib'
+make[1]: Nothing to be done for 'install'.
+make[1]: Leaving directory '/build/work/proftpd/build/lib'
+make[1]: Leaving directory '/build/work/proftpd/build/contrib'
+/usr/bin/install -c  -o root -g root -m 0755  ./ftpcount /build/work/proftpd/stage/usr/bin/ftpcount
+/usr/bin/install -c -o root -g root -m 0644 ./config.h /build/work/proftpd/stage/usr/include/proftpd/config.h
+/usr/bin/install -c  -o root -g root -m 0755  ./ftpdctl  /build/work/proftpd/stage/usr/bin/ftpdctl
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpquota.1 /build/work/proftpd/stage/usr/share/man/man1
+/usr/bin/install -c -o root -g root -m 0644 ./Make.rules /build/work/proftpd/stage/usr/include/proftpd/Make.rules
+/usr/bin/install -c  -o root -g root -m 0755 ./ftpscrub /build/work/proftpd/stage/usr/sbin/ftpscrub
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpscrub.8 /build/work/proftpd/stage/usr/share/man/man8
+cd include/ && make install
+/usr/bin/install -c  -o root -g root -m 0755 ./ftpshut  /build/work/proftpd/stage/usr/sbin/ftpshut
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpshut.8  /build/work/proftpd/stage/usr/share/man/man8
+/usr/bin/install -c  -o root -g root -m 0755  ./ftptop   /build/work/proftpd/stage/usr/bin/ftptop
+make[1]: Entering directory '/build/work/proftpd/build/include'
+(cd . && /usr/bin/install -c -o root -g root -m 0644 *.h /build/work/proftpd/stage/usr/include/proftpd/)
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpcount.1 /build/work/proftpd/stage/usr/share/man/man1
+/usr/bin/install -c  -o root -g root -m 0755  ./ftpwho   /build/work/proftpd/stage/usr/bin/ftpwho
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftptop.1   /build/work/proftpd/stage/usr/share/man/man1
+(cd .. && /usr/bin/install -c -o root -g root -m 0644 *.h /build/work/proftpd/stage/usr/include/proftpd/)
+/usr/bin/install -c -o root -g root -m 0755 ./src/prxs /build/work/proftpd/stage/usr/bin/prxs
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpwho.1   /build/work/proftpd/stage/usr/share/man/man1
+make[1]: Leaving directory '/build/work/proftpd/build/include'
+test -z """" || (cd locale/ && make install)
+/usr/bin/install -c -o root -g root -m 0644 ./src/proftpd.conf.5 /build/work/proftpd/stage/usr/share/man/man5
+/usr/bin/install -c -o root -g root -m 0644 ./src/xferlog.5    /build/work/proftpd/stage/usr/share/man/man5
+/usr/bin/install -c -o root -g root -m 0644 ./proftpd.pc /build/work/proftpd/stage/usr/lib/pkgconfig/proftpd.pc
+emperor-build: proftpd: files in /usr/sbin are not allowed
