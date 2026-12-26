@@ -1,0 +1,7 @@
+libx11
+libxcursor
+libxi
+libxinerama
+libxrandr
+libxkbcommon
+libglvnd

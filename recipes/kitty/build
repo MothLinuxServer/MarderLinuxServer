@@ -1,0 +1,7 @@
+python3 "$recipe/vendor.py" "$SOURCES" "$recipe/sources"
+export GOCACHE="$PWD/../cache" GOPATH="$PWD/../gopath" GOTOOLCHAIN=local GOPROXY=off GOSUMDB=off GOFLAGS=-mod=vendor
+export LDFLAGS="$LDFLAGS -Wl,-z,stack-size=2097152"
+export CFLAGS="$CFLAGS -Wno-error=overflow"
+python3 setup.py linux-package --ignore-compiler-warnings --update-check-interval=0
+mkdir -p "$1/usr"
+cp -a linux-package/. "$1/usr/"
