@@ -1,0 +1,5 @@
+make -C src -j "$JOBS" all
+mkdir -p "$1/usr/bin"
+for game in jewels sudoku mines reversi checkers battleship rabbithole sos pipes fifteen memoblocks fisher muncher miketron redsquare darrt snakeduel tugow revenge trsr sjump scissor; do
+    install -m 755 "src/$game" "$1/usr/bin/nbsd-$game"
+done

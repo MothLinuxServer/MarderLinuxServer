@@ -1,0 +1,3 @@
+./configure $options --without-setgid
+make -j "$JOBS"
+make DESTDIR="$1" install
