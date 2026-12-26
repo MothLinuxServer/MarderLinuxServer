@@ -1,0 +1,4 @@
+status: ok
+version: 1.9-1
+package: jo-1.9-1-x86_64.emperor.tar.zst, 25469 bytes, 5 files
+program: /usr/bin/jo --version gives 255: /usr/bin/jo: invalid option -- '-'

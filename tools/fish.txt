@@ -1,5 +1,5 @@
 status: failed
-version: 4.9.3-2
+version: 4.9.3-3
 failed at: build
 
 == check of the recipe
@@ -16,12 +16,34 @@ Installing rust 1.100.1-1
 Installing cmake 4.5.2-1
 == sources
 == build
-Traceback (most recent call last):
-  File "/build/repo/recipes/fish/git-vendor.py", line 4, in <module>
-    vendor.mkdir()
-    ~~~~~~~~~~~~^^
-  File "/usr/lib/python3.14/pathlib/__init__.py", line 1011, in mkdir
-    os.mkdir(self, mode)
-    ~~~~~~~~^^^^^^^^^^^^
-FileExistsError: [Errno 17] File exists: '/build/work/fish/build/vendor'
+-- The C compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Trying to use PCRE2 from the system
+-- Found Rust: /usr/bin/rustc
+CMake Error at cmake/Install.cmake:74 (install):
+  install SCRIPT given invalid argument:
+
+    SCRIPT: missing required value
+Call Stack (most recent call first):
+  cmake/Install.cmake:121 (fish_try_create_dirs)
+  CMakeLists.txt:104 (include)
+
+
+-- The following features have been enabled:
+
+ * Translation, message localization (requires gettext)
+
+-- The following REQUIRED packages have been found:
+
+ * Rust
+
+-- The following features have been disabled:
+
+ * Documentation, user manual and documentation
+
+-- Configuring incomplete, errors occurred!
 emperor-build: fish: build failed
