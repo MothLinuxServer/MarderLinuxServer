@@ -1,0 +1,6 @@
+status: failed
+version: 7.2.2-2
+failed at: check of the recipe
+
+== check of the recipe
+python-psutil: there is no recipe python-setuptools in builddepends

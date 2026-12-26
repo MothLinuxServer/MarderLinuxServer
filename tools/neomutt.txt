@@ -1,10 +1,16 @@
 status: failed
-version: 20260616-2
+version: 20260616-3
 failed at: build
 
 == check of the recipe
 == packages for building
-Already installed.
+  libxml2 2.15.4-1
+  libxslt 1.1.45-1
+2 packages, 1.0 MB to fetch at most
+Fetching libxml2 2.15.4-1
+Fetching libxslt 1.1.45-1
+Installing libxml2 2.15.4-1
+Installing libxslt 1.1.45-1
 == sources
 == build
 autosetup/jimsh0.c: In function 'aio_cmd_gets':
@@ -59,7 +65,9 @@ Checking libs for getaddrinfo_a...none needed
 Checking libs for nanosleep...none needed
 Checking for struct stat.st_atim.tv_nsec...ok
 Checking for struct tm.tm_gmtoff...ok
-Checking for xsltproc...no
-Error: Unable to find xsltproc. Install package: libxslt / xsltproc.
+Checking for xsltproc...ok
+Checking for xmlcatalog...ok
+Checking for DocBook DTDs and Stylesheets...
+Error: Install DocBook DTDs and Stylesheets or './configure --disable-doc'
 Try: 'configure --help' for options
 emperor-build: neomutt: build failed

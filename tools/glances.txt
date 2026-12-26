@@ -1,0 +1,4 @@
+status: ok
+version: 5.0.1-1
+package: glances-5.0.1-1-any.emperor.tar.zst, 717410 bytes, 327 files
+program: /usr/bin/glances --version gives 0: Glances version:	5.0.1

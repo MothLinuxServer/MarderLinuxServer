@@ -1,9 +1,11 @@
-commit ec69ee47761b14190422e32efbc8187d7fdd0c10
-ok 115, failed 3
+commit 7dddcf681b7e49e2b848c99731d4b97287555464
+ok 116, failed 5
 
-failed lynx 2.9.2-2 failed at: sources
-failed neomutt 20260616-2 failed at: build
-failed w3m 0.5.6-1 failed at: test in a clean system
+failed lynx 2.9.3-1 failed at: test in a clean system
+failed neomutt 20260616-3 failed at: build
+failed python-psutil 7.2.2-2 failed at: check of the recipe
+failed ranger 1.9.4-1 failed at: test in a clean system
+failed w3m 0.5.6-2 failed at: test in a clean system
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok age 1.4.0-1 
@@ -38,6 +40,7 @@ ok fzf 0.76.0-1
 ok gc 8.2.12-1 
 ok git-crypt 0.7.0-1 
 ok git-lfs 3.8.1-1 
+ok glances 5.0.1-1 
 ok iftop 1.0_pre4-1 
 ok inotify-tools 4.25.9.0-1 
 ok inxi 3.3.39.1-2 
