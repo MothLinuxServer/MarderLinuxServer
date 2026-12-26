@@ -1,0 +1,11 @@
+glibc
+bzip2
+xz
+zstd
+libtool
+sqlite
+icu
+curl
+zlib
+lua
+readline

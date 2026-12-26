@@ -1,0 +1,3 @@
+./configure $options --without-gtk --without-gtk3 --without-python --without-board3d --without-libcurl
+make -j "$JOBS"
+make DESTDIR="$1" install
