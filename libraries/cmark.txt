@@ -1,0 +1,4 @@
+status: ok
+version: 0.31.2-1
+package: cmark-0.31.2-1-x86_64.emperor.tar.zst, 109823 bytes, 13 files
+program: /usr/bin/cmark --version gives 0: cmark 0.31.2 - CommonMark converter

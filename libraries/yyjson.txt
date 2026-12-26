@@ -1,0 +1,3 @@
+status: ok
+version: 0.13.0-1
+package: yyjson-0.13.0-1-x86_64.emperor.tar.zst, 165983 bytes, 6 files

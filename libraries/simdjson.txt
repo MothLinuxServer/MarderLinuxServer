@@ -1,0 +1,3 @@
+status: ok
+version: 5.2.0-1
+package: simdjson-5.2.0-1-x86_64.emperor.tar.zst, 606050 bytes, 9 files

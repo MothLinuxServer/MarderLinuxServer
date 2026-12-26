@@ -1,6 +1,7 @@
-commit 171b4c1f92886c54039e4a1f5555ef194e5fca38
-ok 86, failed 0
+commit 4d5c20012ac3296fa43eb9395e76ee3d63d7ba7b
+ok 90, failed 1
 
+failed uchardet 0.0.8-1 failed at: build
 ok abseil-cpp 20260817.0-1 
 ok boehm-gc 8.2.12-1 
 ok c-ares 1.34.9-1 
@@ -8,6 +9,7 @@ ok catch2 3.16.1-1
 ok cereal 1.3.2-1 
 ok cli11 2.7.2-1 
 ok clinfo 3.0.23.01.25-1 
+ok cmark 0.31.2-1 
 ok cxxopts 3.3.1-1 
 ok eigen 5.0.1-3 
 ok fftw 3.3.11-3 
@@ -75,6 +77,8 @@ ok ruby 4.0.10-1
 ok sdl2-compat 2.32.76-3 
 ok sdl3 3.4.22-3 
 ok sfml 2.6.1-3 
+ok simde 0.8.4-1 
+ok simdjson 5.2.0-1 
 ok soxr 0.1.3-1 
 ok spdlog 1.17.0-2 
 ok speex 1.2.1-1 
@@ -87,3 +91,4 @@ ok util-macros 1.20.2-1
 ok vulkan-tools 1.4.372-3 
 ok vulkan-utility-libraries 1.4.372-3 
 ok x265 4.3-1 
+ok yyjson 0.13.0-1 
