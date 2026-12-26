@@ -1,0 +1,4 @@
+python-pip
+python-setuptools
+python-wheel
+python-setuptools-scm

@@ -1,0 +1,6 @@
+python-pip
+python-setuptools
+python-cython
+python-wheel
+libusb
+systemd-libs
