@@ -1,0 +1,7 @@
+meson
+ninja
+pkgconf
+vala
+gobject-introspection
+gettext
+python

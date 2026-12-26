@@ -1,0 +1,3 @@
+./configure $options --disable-static
+make
+make DESTDIR="$1" install
