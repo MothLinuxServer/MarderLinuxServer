@@ -5,3 +5,4 @@ girara
 sqlite
 file
 gtk4
+json-glib

@@ -1,3 +1,5 @@
 meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dauto_features=disabled -Dlibpng=enabled -Dlibjpeg=enabled
 meson compile -C build
 meson install -C build --destdir "$1" --no-rebuild
+
+find "$1" -type f -exec grep -Il "^#!/bin/sh" {} + | while IFS= read -r file; do sed -i "1s|/bin/sh|/usr/bin/sh|" "$file"; done

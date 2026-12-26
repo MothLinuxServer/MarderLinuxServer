@@ -3,3 +3,4 @@ ninja
 pkgconf
 gtk4
 girara
+json-glib
