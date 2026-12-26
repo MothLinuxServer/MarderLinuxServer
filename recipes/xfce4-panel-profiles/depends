@@ -1,4 +1,4 @@
 python
-python-gobject
+python-pygobject
 gtk3
 xfce4-panel
