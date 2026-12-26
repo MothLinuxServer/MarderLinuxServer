@@ -1,0 +1,14 @@
+make linux MYCFLAGS="$CFLAGS -fPIC" MYLIBS=-ldl
+gcc -shared -Wl,-soname,liblua5.4.so.5.4 -o src/liblua5.4.so.5.4 -Wl,--whole-archive src/liblua.a -Wl,--no-whole-archive -lm -ldl
+install -D -m 755 src/liblua5.4.so.5.4 "$1/usr/lib/liblua5.4.so.5.4"
+ln -s liblua5.4.so.5.4 "$1/usr/lib/liblua5.4.so"
+install -D -m 644 -t "$1/usr/include/lua5.4" src/lua.h src/luaconf.h src/lualib.h src/lauxlib.h src/lua.hpp
+mkdir -p "$1/usr/lib/pkgconfig"
+cat > "$1/usr/lib/pkgconfig/lua5.4.pc" <<EOF
+Name: Lua
+Description: Lua language
+Version: $version
+Libs: -llua5.4 -lm -ldl
+Cflags: -I/usr/include/lua5.4
+EOF
+ln -s lua5.4.pc "$1/usr/lib/pkgconfig/lua-5.4.pc"

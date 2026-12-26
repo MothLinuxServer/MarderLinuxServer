@@ -1,0 +1,4 @@
+cmake
+ninja
+sdl2-compat
+libpng

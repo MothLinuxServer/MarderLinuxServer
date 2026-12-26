@@ -7,5 +7,5 @@ sqlite
 icu
 curl
 zlib
-lua
+lua54
 readline
