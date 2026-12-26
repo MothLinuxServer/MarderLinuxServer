@@ -1,3 +1,5 @@
+find . -name stdlib.in.h -exec sed -i '/_GL_EXTERN_C void \*bsearch/i #undef bsearch' {} +
+export CFLAGS="$CFLAGS -std=gnu17"
 ./configure $options
 make -j "$JOBS"
 make DESTDIR="$1" install
