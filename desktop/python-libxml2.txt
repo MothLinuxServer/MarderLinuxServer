@@ -1,0 +1,28 @@
+status: failed
+version: 2.15.4-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  libxml2 2.15.4-1
+1 packages, 0.7 MB to fetch at most
+Fetching libxml2 2.15.4-1
+Installing libxml2 2.15.4-1
+== sources
+== build
+The Meson build system
+Version: 1.13.1
+Source dir: /build/work/python-libxml2/build
+Build dir: /build/work/python-libxml2/build/build
+Build type: native build
+Project name: libxml2
+Project version: 2.15.4
+C compiler for the host machine: cc (gcc 16.2.0 "cc (GCC) 16.2.0")
+C linker for the host machine: cc ld.bfd 2.47.20260726
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+
+meson.build:19:4: ERROR: Program or command 'git' not found or not executable
+
+A full log can be found at /build/work/python-libxml2/build/build/meson-logs/meson-log.txt
+emperor-build: python-libxml2: build failed

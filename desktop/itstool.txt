@@ -1,0 +1,7 @@
+status: failed
+version: 2.0.7-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-libxml2 is not installed

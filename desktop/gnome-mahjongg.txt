@@ -1,124 +1,124 @@
 status: failed
-version: 51.2-2
+version: 51.2-3
 failed at: build
 
- 2398 |         Match** _tmp2_;
-      |                 ^~~~~~
-tests/test-game.p/game.c:2396:14: warning: variable '_matches_size_' set but not used [-Wunused-but-set-variable=]
- 2396 |         gint _matches_size_;
-      |              ^~~~~~~~~~~~~~
-tests/test-game.p/game.c: In function 'game_find_matches':
-tests/test-game.p/game.c:2603:46: warning: unused variable '_match_collection_size_' [-Wunused-variable]
- 2603 |                                         gint _match_collection_size_ = 0;
-      |                                              ^~~~~~~~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c:2589:41: warning: variable '_tmp10_' set but not used [-Wunused-but-set-variable=]
- 2589 |                                 Match** _tmp10_;
-      |                                         ^~~~~~~
-tests/test-game.p/game.c:2586:38: warning: variable '_submatches_size_' set but not used [-Wunused-but-set-variable=]
- 2586 |                                 gint _submatches_size_;
-      |                                      ^~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c:2571:22: warning: unused variable '_t_collection_size_' [-Wunused-variable]
- 2571 |                 gint _t_collection_size_ = 0;
-      |                      ^~~~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c: In function 'game_find_matches_for_tile':
-tests/test-game.p/game.c:2735:22: warning: unused variable '_t_collection_size_' [-Wunused-variable]
- 2735 |                 gint _t_collection_size_ = 0;
-      |                      ^~~~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c: In function 'game_redraw_all_tiles':
-tests/test-game.p/game.c:2814:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
- 2814 |                 gint _tile_collection_size_ = 0;
-      |                      ^~~~~~~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c: In function 'game_get_complete':
-tests/test-game.p/game.c:3308:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
- 3308 |                 gint _tile_collection_size_ = 0;
-      |                      ^~~~~~~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c: In function 'game_get_can_shuffle':
-tests/test-game.p/game.c:3356:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
- 3356 |                 gint _tile_collection_size_ = 0;
-      |                      ^~~~~~~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c: In function 'game_get_can_redo':
-tests/test-game.p/game.c:3407:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
- 3407 |                 gint _tile_collection_size_ = 0;
-      |                      ^~~~~~~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c: In function 'game_get_all_tiles_unblocked':
-tests/test-game.p/game.c:3473:22: warning: unused variable '_tile_collection_size_' [-Wunused-variable]
- 3473 |                 gint _tile_collection_size_ = 0;
-      |                      ^~~~~~~~~~~~~~~~~~~~~~
-tests/test-game.p/game.c: In function 'game_get_n_tiles':
-tests/test-game.p/game.c:3510:16: warning: variable '_tmp0_' set but not used [-Wunused-but-set-variable=]
- 3510 |         Tile** _tmp0_;
-      |                ^~~~~~
-tests/test-game.p/game.c: In function 'game_iterator_next':
-tests/test-game.p/game.c:3610:16: warning: variable '_tmp1_' set but not used [-Wunused-but-set-variable=]
- 3610 |         Tile** _tmp1_;
-      |                ^~~~~~
-tests/test-game.p/game.c: In function 'game_iterator_get':
-tests/test-game.p/game.c:3626:14: warning: variable '_tmp1__length1' set but not used [-Wunused-but-set-variable=]
- 3626 |         gint _tmp1__length1;
-      |              ^~~~~~~~~~~~~~
-[108/124] Compiling C object tests/test-map.p/meson-generated_test-map.c.o
-tests/test-map.p/test-map.c: In function 'test_load_maps':
-tests/test-map.p/test-map.c:470:14: warning: variable '_tmp175__length2' set but not used [-Wunused-but-set-variable=]
-  470 |         gint _tmp175__length2;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:469:14: warning: variable '_tmp175__length1' set but not used [-Wunused-but-set-variable=]
-  469 |         gint _tmp175__length1;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:451:14: warning: variable '_tmp158__length2' set but not used [-Wunused-but-set-variable=]
-  451 |         gint _tmp158__length2;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:450:14: warning: variable '_tmp158__length1' set but not used [-Wunused-but-set-variable=]
-  450 |         gint _tmp158__length1;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:432:14: warning: variable '_tmp141__length2' set but not used [-Wunused-but-set-variable=]
-  432 |         gint _tmp141__length2;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:431:14: warning: variable '_tmp141__length1' set but not used [-Wunused-but-set-variable=]
-  431 |         gint _tmp141__length1;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:413:14: warning: variable '_tmp124__length2' set but not used [-Wunused-but-set-variable=]
-  413 |         gint _tmp124__length2;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:412:14: warning: variable '_tmp124__length1' set but not used [-Wunused-but-set-variable=]
-  412 |         gint _tmp124__length1;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:394:14: warning: variable '_tmp107__length2' set but not used [-Wunused-but-set-variable=]
-  394 |         gint _tmp107__length2;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:393:14: warning: variable '_tmp107__length1' set but not used [-Wunused-but-set-variable=]
-  393 |         gint _tmp107__length1;
-      |              ^~~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:375:14: warning: variable '_tmp90__length2' set but not used [-Wunused-but-set-variable=]
-  375 |         gint _tmp90__length2;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:374:14: warning: variable '_tmp90__length1' set but not used [-Wunused-but-set-variable=]
-  374 |         gint _tmp90__length1;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:356:14: warning: variable '_tmp73__length2' set but not used [-Wunused-but-set-variable=]
-  356 |         gint _tmp73__length2;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:355:14: warning: variable '_tmp73__length1' set but not used [-Wunused-but-set-variable=]
-  355 |         gint _tmp73__length1;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:337:14: warning: variable '_tmp56__length2' set but not used [-Wunused-but-set-variable=]
-  337 |         gint _tmp56__length2;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:336:14: warning: variable '_tmp56__length1' set but not used [-Wunused-but-set-variable=]
-  336 |         gint _tmp56__length1;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:318:14: warning: variable '_tmp39__length2' set but not used [-Wunused-but-set-variable=]
-  318 |         gint _tmp39__length2;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:317:14: warning: variable '_tmp39__length1' set but not used [-Wunused-but-set-variable=]
-  317 |         gint _tmp39__length1;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:299:14: warning: variable '_tmp22__length2' set but not used [-Wunused-but-set-variable=]
-  299 |         gint _tmp22__length2;
-      |              ^~~~~~~~~~~~~~~
-tests/test-map.p/test-map.c:298:14: warning: variable '_tmp22__length1' set but not used [-Wunused-but-set-variable=]
-  298 |         gint _tmp22__length1;
-      |              ^~~~~~~~~~~~~~~
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Configuring org.gnome.Mahjongg.gschema.xml using configuration
+Configuring org.gnome.Mahjongg.service using configuration
+Configuring org.gnome.Mahjongg.desktop.in using configuration
+Program desktop-file-validate found: NO
+Configuring org.gnome.Mahjongg.metainfo.xml.in using configuration
+Program appstreamcli found: NO
+Configuring org.gnome.Mahjongg.gresource.xml using configuration
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Dependency gio-2.0 for host machine found: YES 2.90.3 (cached)
+Program /usr/bin/glib-compile-schemas found: YES (/usr/bin/glib-compile-schemas)
+Program gtk4-update-icon-cache found: YES (/usr/bin/gtk4-update-icon-cache)
+Program update-desktop-database found: NO
+WARNING: Program update-desktop-database was not found, installation without DESTDIR will fail
+Build targets in project: 101
+
+gnome-mahjongg 51.2
+
+  User defined options
+    buildtype: release
+    libdir   : lib
+    prefix   : /usr
+    wrap_mode: nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+ninja: Entering directory `/build/work/gnome-mahjongg/build/build'
+[1/110] Building translation po/ab/LC_MESSAGES/gnome-mahjongg-ab.mo
+[2/110] Building translation po/af/LC_MESSAGES/gnome-mahjongg-af.mo
+[3/110] Building translation po/am/LC_MESSAGES/gnome-mahjongg-am.mo
+[4/110] Building translation po/an/LC_MESSAGES/gnome-mahjongg-an.mo
+[5/110] Building translation po/ar/LC_MESSAGES/gnome-mahjongg-ar.mo
+[6/110] Building translation po/as/LC_MESSAGES/gnome-mahjongg-as.mo
+[7/110] Building translation po/ast/LC_MESSAGES/gnome-mahjongg-ast.mo
+[8/110] Building translation po/az/LC_MESSAGES/gnome-mahjongg-az.mo
+[9/110] Building translation po/be/LC_MESSAGES/gnome-mahjongg-be.mo
+[10/110] Building translation po/bg/LC_MESSAGES/gnome-mahjongg-bg.mo
+[11/110] Building translation po/bn/LC_MESSAGES/gnome-mahjongg-bn.mo
+[12/110] Building translation po/bn_IN/LC_MESSAGES/gnome-mahjongg-bn_IN.mo
+[13/110] Building translation po/br/LC_MESSAGES/gnome-mahjongg-br.mo
+[14/110] Building translation po/bs/LC_MESSAGES/gnome-mahjongg-bs.mo
+[15/110] Building translation po/ca/LC_MESSAGES/gnome-mahjongg-ca.mo
+[16/110] Building translation po/ca@valencia/LC_MESSAGES/gnome-mahjongg-ca@valencia.mo
+[17/110] Building translation po/ckb/LC_MESSAGES/gnome-mahjongg-ckb.mo
+[18/110] Building translation po/cs/LC_MESSAGES/gnome-mahjongg-cs.mo
+[19/110] Building translation po/cy/LC_MESSAGES/gnome-mahjongg-cy.mo
+[20/110] Building translation po/da/LC_MESSAGES/gnome-mahjongg-da.mo
+[21/110] Building translation po/de/LC_MESSAGES/gnome-mahjongg-de.mo
+[22/110] Building translation po/dz/LC_MESSAGES/gnome-mahjongg-dz.mo
+[23/110] Building translation po/el/LC_MESSAGES/gnome-mahjongg-el.mo
+[24/110] Building translation po/en_CA/LC_MESSAGES/gnome-mahjongg-en_CA.mo
+[25/110] Building translation po/en_GB/LC_MESSAGES/gnome-mahjongg-en_GB.mo
+[26/110] Building translation po/en@shaw/LC_MESSAGES/gnome-mahjongg-en@shaw.mo
+[27/110] Building translation po/eo/LC_MESSAGES/gnome-mahjongg-eo.mo
+[28/110] Building translation po/es/LC_MESSAGES/gnome-mahjongg-es.mo
+[29/110] Building translation po/et/LC_MESSAGES/gnome-mahjongg-et.mo
+[30/110] Building translation po/eu/LC_MESSAGES/gnome-mahjongg-eu.mo
+[31/110] Building translation po/fa/LC_MESSAGES/gnome-mahjongg-fa.mo
+[32/110] Building translation po/fi/LC_MESSAGES/gnome-mahjongg-fi.mo
+[33/110] Building translation po/fr/LC_MESSAGES/gnome-mahjongg-fr.mo
+[34/110] Building translation po/fur/LC_MESSAGES/gnome-mahjongg-fur.mo
+[35/110] Building translation po/ga/LC_MESSAGES/gnome-mahjongg-ga.mo
+[36/110] Building translation po/gl/LC_MESSAGES/gnome-mahjongg-gl.mo
+[37/110] Merging translations for data/org.gnome.Mahjongg.metainfo.xml
+[38/110] Building translation po/gu/LC_MESSAGES/gnome-mahjongg-gu.mo
+[39/110] Generating data/resources_h with a custom command
+[40/110] Building translation po/he/LC_MESSAGES/gnome-mahjongg-he.mo
+[41/110] Building translation po/hi/LC_MESSAGES/gnome-mahjongg-hi.mo
+[42/110] Building translation po/hr/LC_MESSAGES/gnome-mahjongg-hr.mo
+[43/110] Building translation po/hu/LC_MESSAGES/gnome-mahjongg-hu.mo
+[44/110] Building translation po/id/LC_MESSAGES/gnome-mahjongg-id.mo
+[45/110] Building translation po/is/LC_MESSAGES/gnome-mahjongg-is.mo
+[46/110] Building translation po/it/LC_MESSAGES/gnome-mahjongg-it.mo
+[47/110] Building translation po/ja/LC_MESSAGES/gnome-mahjongg-ja.mo
+[48/110] Building translation po/ka/LC_MESSAGES/gnome-mahjongg-ka.mo
+[49/110] Building translation po/kab/LC_MESSAGES/gnome-mahjongg-kab.mo
+[50/110] Building translation po/kk/LC_MESSAGES/gnome-mahjongg-kk.mo
+[51/110] Building translation po/km/LC_MESSAGES/gnome-mahjongg-km.mo
+[52/110] Building translation po/kn/LC_MESSAGES/gnome-mahjongg-kn.mo
+[53/110] Building translation po/ko/LC_MESSAGES/gnome-mahjongg-ko.mo
+[54/110] Building translation po/ku/LC_MESSAGES/gnome-mahjongg-ku.mo
+[55/110] Building translation po/lt/LC_MESSAGES/gnome-mahjongg-lt.mo
+[56/110] Building translation po/lv/LC_MESSAGES/gnome-mahjongg-lv.mo
+[57/110] Building translation po/mai/LC_MESSAGES/gnome-mahjongg-mai.mo
+[58/110] Building translation po/mk/LC_MESSAGES/gnome-mahjongg-mk.mo
+[59/110] Building translation po/ml/LC_MESSAGES/gnome-mahjongg-ml.mo
+[60/110] Building translation po/mn/LC_MESSAGES/gnome-mahjongg-mn.mo
+[61/110] Building translation po/mr/LC_MESSAGES/gnome-mahjongg-mr.mo
+[62/110] Building translation po/ms/LC_MESSAGES/gnome-mahjongg-ms.mo
+[63/110] Building translation po/nb/LC_MESSAGES/gnome-mahjongg-nb.mo
+[64/110] Building translation po/ne/LC_MESSAGES/gnome-mahjongg-ne.mo
+[65/110] Building translation po/nl/LC_MESSAGES/gnome-mahjongg-nl.mo
+[66/110] Building translation po/nn/LC_MESSAGES/gnome-mahjongg-nn.mo
+[67/110] Building translation po/oc/LC_MESSAGES/gnome-mahjongg-oc.mo
+[68/110] Building translation po/or/LC_MESSAGES/gnome-mahjongg-or.mo
+[69/110] Building translation po/pa/LC_MESSAGES/gnome-mahjongg-pa.mo
+[70/110] Building translation po/pl/LC_MESSAGES/gnome-mahjongg-pl.mo
+[71/110] Building translation po/pt/LC_MESSAGES/gnome-mahjongg-pt.mo
+[72/110] Building translation po/pt_BR/LC_MESSAGES/gnome-mahjongg-pt_BR.mo
+[73/110] Building translation po/ro/LC_MESSAGES/gnome-mahjongg-ro.mo
+[74/110] Building translation po/ru/LC_MESSAGES/gnome-mahjongg-ru.mo
+[75/110] Building translation po/rw/LC_MESSAGES/gnome-mahjongg-rw.mo
+[76/110] Building translation po/si/LC_MESSAGES/gnome-mahjongg-si.mo
+[77/110] Building translation po/sk/LC_MESSAGES/gnome-mahjongg-sk.mo
+[78/110] Building translation po/sl/LC_MESSAGES/gnome-mahjongg-sl.mo
+[79/110] Generating data/resources_c with a custom command
+[80/110] Building translation po/sq/LC_MESSAGES/gnome-mahjongg-sq.mo
+[81/110] Compiling Vala source ../src/config.vapi ../src/game.vala ../src/game-save.vala ../src/game-view.vala ../src/gnome-mahjongg.vala ../src/history.vala ../src/map.vala ../src/pause-overlay.vala ../src/rules-dialog.vala ../src/score-dialog.vala ../src/window.vala
+FAILED: [code=1] src/gnome-mahjongg.p/game.c src/gnome-mahjongg.p/game-save.c src/gnome-mahjongg.p/game-view.c src/gnome-mahjongg.p/gnome-mahjongg.c src/gnome-mahjongg.p/history.c src/gnome-mahjongg.p/map.c src/gnome-mahjongg.p/pause-overlay.c src/gnome-mahjongg.p/rules-dialog.c src/gnome-mahjongg.p/score-dialog.c src/gnome-mahjongg.p/window.c 
+valac --depfile src/gnome-mahjongg.depfile -C --pkg librsvg-2.0 --pkg libadwaita-1 --pkg gtk4 --pkg glib-2.0 --target-glib 2.72.0 --color=always --directory src/gnome-mahjongg.p --basedir ../src --gresources=data/org.gnome.Mahjongg.gresource.xml --gresourcesdir=/build/work/gnome-mahjongg/build/data --gresourcesdir=data --gresourcesdir=../data --pkg=posix ../src/config.vapi ../src/game.vala ../src/
+error: Package `librsvg-2.0' not found in specified Vala API directories or GObject-Introspection GIR directories
+Compilation failed: 1 error(s), 0 warning(s)
+[82/110] Compiling C object src/gnome-mahjongg.p/meson-generated_.._.._data_resources.c.o
 ninja: build stopped: subcommand failed.
 INFO: autodetecting backend as ninja
-INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/gnome-mahjongg/build/build
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/work/gnome-mahjongg/build/build -j 2
 emperor-build: gnome-mahjongg: build failed
