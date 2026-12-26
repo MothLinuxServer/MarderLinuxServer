@@ -1,0 +1,3 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dcairo=enabled -Ddoctool=disabled -Dtests=false
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild

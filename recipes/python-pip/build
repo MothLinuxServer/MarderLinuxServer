@@ -1,0 +1,16 @@
+site=$(python3 -c 'import sysconfig; print(sysconfig.get_path("purelib"))')
+mkdir -p "$1$site" "$1/usr/bin"
+cp -R src/pip "$1$site/"
+cat > "$1/usr/bin/pip" <<'EOF'
+#!/usr/bin/python3
+import sys
+from pip._internal.cli.main import main
+sys.exit(main())
+EOF
+chmod 755 "$1/usr/bin/pip"
+ln -s pip "$1/usr/bin/pip3"
+
+
+mkdir -p "$1$site/pip-$version.dist-info"
+printf 'Metadata-Version: 2.1\nName: pip\nVersion: %s\n' "$version" > "$1$site/pip-$version.dist-info/METADATA"
+printf '[console_scripts]\npip = pip._internal.cli.main:main\npip3 = pip._internal.cli.main:main\n' > "$1$site/pip-$version.dist-info/entry_points.txt"

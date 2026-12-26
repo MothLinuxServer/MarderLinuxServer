@@ -1,0 +1,7 @@
+glibc
+gcc-libs
+glib
+libffi
+cairo
+python
+python-setuptools

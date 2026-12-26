@@ -1,0 +1,9 @@
+meson
+ninja
+pkgconf
+bison
+flex
+glib
+libffi
+cairo
+python-setuptools

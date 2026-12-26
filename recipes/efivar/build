@@ -1,2 +1,2 @@
-make libdir=/usr/lib bindir=/usr/bin HOST_MARCH=
-make libdir=/usr/lib bindir=/usr/bin DESTDIR="$1" HOST_MARCH= install
+make -C src libdir=/usr/lib bindir=/usr/bin HOST_MARCH=
+make -C src libdir=/usr/lib bindir=/usr/bin DESTDIR="$1" HOST_MARCH= install
