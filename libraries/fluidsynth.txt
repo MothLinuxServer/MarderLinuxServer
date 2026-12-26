@@ -1,0 +1,124 @@
+status: failed
+version: 2.6.3-1
+failed at: build
+
+Fetching alsa-lib 1.2.16.1-1
+Fetching libsndfile 1.2.2-1
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
+Fetching cmake 4.5.2-1
+Installing alsa-topology-conf 1.2.5.1-1
+Installing alsa-ucm-conf 1.2.16.1-1
+Installing alsa-lib 1.2.16.1-1
+Installing libsndfile 1.2.2-1
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
+Installing cmake 4.5.2-1
+No schema files found: doing nothing.
+== sources
+== build
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Checking whether system has ANSI C header files
+-- Looking for 8 include files dlfcn.h, ..., float.h
+-- Looking for 8 include files dlfcn.h, ..., float.h - found
+-- Performing Test memchrExists
+-- Performing Test memchrExists - Success
+-- Performing Test freeExists
+-- Performing Test freeExists - Success
+-- ANSI C header files - found
+-- Looking for include file unistd.h
+-- Looking for include file unistd.h - found
+-- Looking for DIR in sys/stat.h;sys/types.h;dirent.h
+-- Looking for DIR in sys/stat.h;sys/types.h;dirent.h - found
+-- Looking for stdio.h
+-- Looking for stdio.h - found
+-- Looking for math.h
+-- Looking for math.h - found
+-- Looking for errno.h
+-- Looking for errno.h - found
+-- Looking for stdarg.h
+-- Looking for stdarg.h - found
+-- Looking for sys/mman.h
+-- Looking for sys/mman.h - found
+-- Looking for sys/time.h
+-- Looking for sys/time.h - found
+-- Looking for fcntl.h
+-- Looking for fcntl.h - found
+-- Looking for sys/socket.h
+-- Looking for sys/socket.h - found
+-- Looking for netinet/in.h
+-- Looking for netinet/in.h - found
+-- Looking for netinet/tcp.h
+-- Looking for netinet/tcp.h - found
+-- Looking for arpa/inet.h
+-- Looking for arpa/inet.h - found
+-- Looking for limits.h
+-- Looking for limits.h - found
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Looking for signal.h
+-- Looking for signal.h - found
+-- Looking for getopt.h
+-- Looking for getopt.h - found
+-- Check size of long long
+-- Check size of long long - done
+-- Performing Test _have_inline
+-- Performing Test _have_inline - Success
+-- Performing Test _have_vla
+-- Performing Test _have_vla - Success
+-- Performing Test HAVE_INCOMPATIBLE_POINTER_TYPES
+-- Performing Test HAVE_INCOMPATIBLE_POINTER_TYPES - Success
+The 'gcem' submodule directory seems to be empty or incomplete. Attempting to download gcem from Github.
+CMake Error at cmake_admin/FindGCEM.cmake:46 (file):
+  file DOWNLOAD cannot compute hash on failed download
+
+    from url: "https://github.com/kthohr/gcem/archive/012ae73c6d0a2cb09ffe86475f5c6fba3926e200.zip"
+    status: [6;"Could not resolve hostname"]
+Call Stack (most recent call first):
+  CMakeLists.txt:370 (find_package)
+
+
+CMake Error at cmake_admin/FindGCEM.cmake:56 (message):
+  Failed to download GCEM from
+  https://github.com/kthohr/gcem/archive/012ae73c6d0a2cb09ffe86475f5c6fba3926e200.zip
+  (status code: 6).
+
+  Either checkout git submodules (run: git submodule update --init) or
+  download manually from:
+
+  
+  https://github.com/kthohr/gcem/archive/012ae73c6d0a2cb09ffe86475f5c6fba3926e200.zip
+
+  and extract its contents into the 'gcem' directory in the repository root.
+
+  Log output (if any):
+
+  Could not resolve host: github.com
+
+  Could not resolve host: github.com
+
+  Could not resolve: github.com:443
+
+  closing connection #0
+
+
+
+Call Stack (most recent call first):
+  CMakeLists.txt:370 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+emperor-build: fluidsynth: build failed

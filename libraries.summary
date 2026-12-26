@@ -1,7 +1,9 @@
-commit f1461ed0cbd8906e0863702757dfbecdca107500
-ok 77, failed 0
+commit 95b3d850e00fcf055f05f6f0b525ae6a1fd6b46f
+ok 81, failed 1
 
+failed fluidsynth 2.6.3-1 failed at: build
 ok abseil-cpp 20260817.0-1 
+ok boehm-gc 8.2.12-1 
 ok c-ares 1.34.9-1 
 ok catch2 3.16.1-1 
 ok cereal 1.3.2-1 
@@ -12,6 +14,7 @@ ok eigen 5.0.1-3
 ok fftw 3.3.11-3 
 ok flac 1.5.0-1 
 ok freetds 1.5.14-1 
+ok giflib 6.1.3-1 
 ok glfw 3.5.1-2 
 ok grpc 1.85.4-3 
 ok gsl 2.8-2 
@@ -19,6 +22,7 @@ ok gtest 1.18.0-1
 ok hdf5 2.2.0-4 
 ok hiredis 1.3.0-2 
 ok imath 3.2.3-1 
+ok libao 1.2.2-1 
 ok libaom 3.15.3-1 
 ok libavif 1.4.2-1 
 ok libb2 0.98.1-2 
@@ -71,6 +75,7 @@ ok sdl3 3.4.22-3
 ok sfml 2.6.1-3 
 ok soxr 0.1.3-1 
 ok spdlog 1.17.0-2 
+ok speex 1.2.1-1 
 ok speexdsp 1.2.1-1 
 ok tinyxml2 11.0.0-1 
 ok tomlplusplus 3.4.0-1 

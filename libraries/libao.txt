@@ -1,0 +1,3 @@
+status: ok
+version: 1.2.2-1
+package: libao-1.2.2-1-x86_64.emperor.tar.zst, 60175 bytes, 47 files

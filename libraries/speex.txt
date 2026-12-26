@@ -1,0 +1,5 @@
+status: ok
+version: 1.2.1-1
+package: speex-1.2.1-1-x86_64.emperor.tar.zst, 503389 bytes, 16 files
+program: /usr/bin/speexdec --version gives 0: speexdec (Speex decoder) version 1.2.1 (compiled Jan  1 1970)
+program: /usr/bin/speexenc --version gives 0: speexenc (Speex encoder) version 1.2.1 (compiled Jan  1 1970)
