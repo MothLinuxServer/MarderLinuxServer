@@ -1,13 +1,10 @@
-commit acf35ba5022d39594585b8b24d6eab31feb28a25
-ok 178, failed 9
+commit 67057ab0a802ab93b23fd254befe203a9caeb3e4
+ok 180, failed 6
 
-failed audacity 3.7.8-3 failed at: test in a clean system
 failed blueman 2.4.6-2 failed at: packages for building
-failed gimp 3.2.4-2 failed at: build
+failed gimp 3.2.4-3 failed at: build
 failed gtk3-introspection 3.24.52-2 failed at: build
 failed gtksourceview4 4.8.4-2 failed at: packages for building
-failed inkscape 1.4.2-3 failed at: build
-failed libmspub 0.1.5-4 failed at: build
 failed meld 3.24.1-2 failed at: packages for building
 failed xfce4-notes-plugin 1.12.0-1 failed at: packages for building
 ok at-spi2-core-introspection 2.62.2-2 
@@ -35,6 +32,7 @@ ok gegl 0.4.70-1
 ok gexiv2 0.14.6-1 
 ok ghostscript 10.08.0-3 
 ok glib-introspection 2.90.3-2 
+ok glib-networking 2.90.1-1 
 ok glibmm 2.90.0-1 
 ok glibmm2 2.66.10-1 
 ok gobject-introspection 1.86.0-1 
@@ -76,6 +74,7 @@ ok libid3tag 0.16.4-1
 ok liblouis 3.40.0-2 
 ok libmaxminddb 1.13.3-1 
 ok libmpdclient 2.27-1 
+ok libmspub 0.1.5-5 
 ok libmypaint 1.6.1-1 
 ok libnotify 0.8.9-1 
 ok libpaper 2.2.8-1 
