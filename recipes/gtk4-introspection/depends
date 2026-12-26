@@ -1,0 +1,5 @@
+gtk4
+graphene-introspection
+glib-introspection
+gdk-pixbuf-introspection
+pango-introspection

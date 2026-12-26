@@ -1,0 +1,13 @@
+meson
+ninja
+pkgconf
+gobject-introspection
+glib-introspection
+graphene-introspection
+gdk-pixbuf-introspection
+pango-introspection
+wayland-protocols
+python
+gettext
+perl
+libdrm

@@ -5,3 +5,7 @@ vala
 gobject-introspection
 gettext
 python
+glib-introspection
+gtk4-introspection
+pango-introspection
+gdk-pixbuf-introspection

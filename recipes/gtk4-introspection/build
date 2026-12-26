@@ -1,0 +1,10 @@
+meson setup build --prefix=/usr --libdir=lib --buildtype=release --wrap-mode=nodownload -Dintrospection=enabled -Ddocumentation=false -Dman-pages=false -Dbuild-tests=false -Dbuild-testsuite=false -Dbuild-demos=false -Dbuild-examples=false -Dmedia-gstreamer=disabled -Dprint-cups=disabled -Dprint-cpdb=disabled -Dvulkan=disabled -Dcloudproviders=disabled -Dsysprof=disabled -Dtracker=disabled -Dcolord=disabled -Daccesskit=disabled
+meson compile -C build
+meson install -C build --destdir "$1" --no-rebuild
+python3 - "$1" <<'PY'
+import pathlib,sys
+root=pathlib.Path(sys.argv[1])
+for p in root.rglob('*'):
+    if p.is_file() or p.is_symlink():
+        if not str(p).endswith(('.gir','.typelib')): p.unlink()
+PY

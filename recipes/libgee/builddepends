@@ -2,3 +2,4 @@ make
 pkgconf
 vala
 gobject-introspection
+glib-introspection
