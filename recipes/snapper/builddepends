@@ -1,0 +1,15 @@
+autoconf
+automake
+libtool
+gettext
+pkgconf
+boost
+libxml2
+acl
+zlib
+dbus
+json-c
+btrfs-progs
+util-linux
+pam
+systemd-libs

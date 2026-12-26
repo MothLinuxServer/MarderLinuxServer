@@ -1,4 +1,5 @@
-sed -i '/git2log --update --changelog changelog/d' Makefile
+export HWINFO_VERSION="$version"
+export LIBDIR=/usr/lib
 printf "%s\n" "$version" > VERSION
 make -j1 static
 cp src/libhd*.a .

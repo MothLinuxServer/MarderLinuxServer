@@ -1,0 +1,7 @@
+glibc
+gcc-libs
+boost
+libxml2
+acl
+zlib
+btrfs-progs

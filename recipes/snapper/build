@@ -1,0 +1,9 @@
+autoreconf -fi
+ac_cv_path_BTRFS_BIN=/usr/bin/btrfs ./configure $options --disable-doc --disable-zypp --disable-lvm --with-pam-security=/usr/lib/security
+make
+make DESTDIR="$1" install
+rm -rf "$1/etc/cron.daily" "$1/etc/cron.hourly" "$1/etc/cron.weekly"
+mkdir -p "$1/usr/lib/systemd/system-preset"
+for unit in "$1"/usr/lib/systemd/system/snapper*.service "$1"/usr/lib/systemd/system/snapper*.timer; do
+    if [ -f "$unit" ]; then printf 'disable %s\n' "${unit##*/}"; fi
+done > "$1/usr/lib/systemd/system-preset/80-snapper.preset"

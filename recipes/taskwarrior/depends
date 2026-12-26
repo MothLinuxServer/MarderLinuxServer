@@ -2,3 +2,4 @@ glibc
 gcc-libs
 util-linux
 gnutls
+perl
