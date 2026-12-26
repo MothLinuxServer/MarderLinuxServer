@@ -1,9 +1,7 @@
 status: failed
-version: 0.3.56-2
+version: 0.3.56-3
 failed at: test in a clean system
 
-mv -f exfat/.deps/partclone_exfat-io.Tpo exfat/.deps/partclone_exfat-io.Po
-/bin/sh ../libtool  --tag=CC   --mode=link gcc -DFAT -O2 -pipe -Wall   -o partclone.fat partclone_fat-main.o partclone_fat-partclone.o partclone_fat-progress.o partclone_fat-json_status.o partclone_fat-checksum.o partclone_fat-fatclone.o torrent_helper.o  -lssl -lcrypto -lz -lzstd  -lcom_err -lpthread   
 mv -f exfat/.deps/partclone_exfat-time.Tpo exfat/.deps/partclone_exfat-time.Po
 /bin/sh ../libtool  --tag=CC   --mode=link gcc -D_FILE_OFFSET_BITS=64   -O2 -pipe -Wall   -o partclone.ntfsfixboot ntfsfixboot.o   -lcom_err -lpthread   
 libtool: link: gcc -DFAT -O2 -pipe -Wall -o partclone.fat partclone_fat-main.o partclone_fat-partclone.o partclone_fat-progress.o partclone_fat-json_status.o partclone_fat-checksum.o partclone_fat-fatclone.o torrent_helper.o  -lssl -lcrypto -lz -lzstd -lcom_err -lpthread
@@ -79,7 +77,7 @@ make[1]: Leaving directory '/build/work/partclone/build/tests'
 make[1]: Entering directory '/build/work/partclone/build'
 make[1]: Nothing to be done for 'install-exec-am'.
 make[1]: Leaving directory '/build/work/partclone/build'
-/build/output/partclone-0.3.56-2-x86_64.emperor.tar.zst
+/build/output/partclone-0.3.56-3-x86_64.emperor.tar.zst
 == test in a clean system
   zlib 1.4-1
   file 5.48-1
@@ -90,8 +88,9 @@ make[1]: Leaving directory '/build/work/partclone/build'
   util-linux 2.42.4-3
   e2fsprogs 1.47.4-1
   ntfs-3g 2026.11.30-2
-  partclone 0.3.56-2
-10 packages, 8.8 MB to fetch at most
+  openssl 3.5.10-1
+  partclone 0.3.56-3
+11 packages, 12.2 MB to fetch at most
 Installing zlib 1.4-1
 Installing file 5.48-1
 Installing libxcrypt 4.5.2-1
@@ -101,24 +100,25 @@ Installing systemd-libs 263-6
 Installing util-linux 2.42.4-3
 Installing e2fsprogs 1.47.4-1
 Installing ntfs-3g 2026.11.30-2
-Installing partclone 0.3.56-2
+Installing openssl 3.5.10-1
+Installing partclone 0.3.56-3
 Installed without conflicts.
 missing library: /usr/bin/partclone.chkimg
-/usr/bin/partclone.chkimg: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.chkimg: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/partclone.dd
-/usr/bin/partclone.dd: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.dd: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/partclone.exfat
-/usr/bin/partclone.exfat: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.exfat: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/partclone.extfs
-/usr/bin/partclone.extfs: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.extfs: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/partclone.fat
-/usr/bin/partclone.fat: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.fat: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/partclone.imager
-/usr/bin/partclone.imager: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.imager: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/partclone.info
-/usr/bin/partclone.info: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.info: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/partclone.ntfs
-/usr/bin/partclone.ntfs: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.ntfs: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 missing library: /usr/bin/partclone.restore
-/usr/bin/partclone.restore: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+/usr/bin/partclone.restore: error while loading shared libraries: libzstd.so.1: cannot open shared object file: No such file or directory
 Add the packages with these files to depends.

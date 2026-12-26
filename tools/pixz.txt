@@ -1,0 +1,4 @@
+status: ok
+version: 1.0.7-1
+package: pixz-1.0.7-1-x86_64.emperor.tar.zst, 20014 bytes, 2 files
+program: /usr/bin/pixz --version gives 2: /usr/bin/pixz: invalid option -- '-'

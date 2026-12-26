@@ -1,14 +1,15 @@
-commit 046ad9780ceb255e13ea498f4ab957eefef4c78d
-ok 93, failed 3
+commit 98ba7ea555678e3c11074d8f4b1157f8e7b17d9f
+ok 95, failed 3
 
-failed bzip3 1.5.5-1 failed at: test in a clean system
-failed partclone 0.3.56-2 failed at: test in a clean system
-failed the-silver-searcher 2.2.0-1 failed at: check of the recipe
+failed partclone 0.3.56-3 failed at: test in a clean system
+failed the-silver-searcher 2.2.0-2 failed at: build
+failed zopfli 1.0.3_git20260213-1 failed at: build
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
 ok bat 0.27.0-2 
 ok bmon 5.0-1 
+ok bzip3 1.5.5-2 
 ok cabextract 1.12-2 
 ok ck 0.7.2-1 
 ok cmatrix 2.0-1 
@@ -65,6 +66,7 @@ ok perl-io-tty 1.20-1
 ok perl-ipc-run 20260402.0-1 
 ok perl-timedate 2.40-1 
 ok pigz 2.8-2 
+ok pixz 1.0.7-1 
 ok plocate 1.1.25-5 
 ok plzip 1.13-2 
 ok powertop 2.15-2 
