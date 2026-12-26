@@ -1,0 +1,124 @@
+status: failed
+version: 3.1.6-1
+failed at: build
+
+    inlined from 'nl_add_attr_ip6' at sysdep/linux/netlink.c:712:3,
+    inlined from 'nl_add_attr_ipa' at sysdep/linux/netlink.c:721:5,
+    inlined from 'nl_send_route' at sysdep/linux/netlink.c:1546:5:
+sysdep/linux/netlink.c:666:5: warning: writing 16 bytes into a region of size 12 [-Wstringop-overflow=]
+  666 |     memcpy(RTA_DATA(a), data, dlen);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+sysdep/linux/netlink.c: In function 'nl_send_route':
+sysdep/linux/netlink.c:1461:21: note: at offset [4, 16] into destination object 'h' of size 16
+ 1461 |     struct nlmsghdr h;
+      |                     ^
+CC -o obj/sysdep/unix/io.o -c sysdep/unix/io.c
+CC -o obj/sysdep/unix/io-loop.o -c sysdep/unix/io-loop.c
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from sysdep/unix/io.c:38:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from sysdep/unix/io-loop.c:17:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+CC -o obj/sysdep/unix/krt.o -c sysdep/unix/krt.c
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from sysdep/unix/krt.c:54:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+CC -o obj/sysdep/unix/log.o -c sysdep/unix/log.c
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from sysdep/unix/log.c:26:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+CC -o obj/sysdep/unix/main.o -c sysdep/unix/main.c
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from sysdep/unix/main.c:26:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+CC -o obj/sysdep/unix/random.o -c sysdep/unix/random.c
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from sysdep/unix/random.c:17:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+CC -o obj/sysdep/unix/domain.o -c sysdep/unix/domain.c
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from ./lib/timer.h:13,
+                 from sysdep/unix/domain.c:20:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+CC -o obj/client/commands.o -c client/commands.c
+CC -o obj/client/util.o -c client/util.c
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from client/commands.c:13:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from client/util.c:13:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+CC -o obj/client/client.o -c client/client.c
+CC -o obj/client/birdcl.o -c client/birdcl.c
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from client/client.c:33:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from client/birdcl.c:19:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+CC -o obj/client/birdc.o -c client/birdc.c
+LD -pthread -o bird obj/conf/cf-parse.tab.o obj/conf/cf-lex.o obj/conf/conf.o obj/filter/filter.o obj/filter/data.o obj/filter/f-util.o obj/filter/tree.o obj/filter/trie.o obj/filter/inst-gen.o obj/lib/a-path.o obj/lib/a-set.o obj/lib/bitmap.o obj/lib/bitops.o obj/lib/blake2s.o obj/lib/blake2b.o obj/lib/checksum.o obj/lib/defer.o obj/lib/event.o obj/lib/flowspec.o obj/lib/idm.o obj/lib/ip.o obj/li
+In file included from ./lib/ip.h:13,
+                 from ./nest/bird.h:14,
+                 from client/birdc.c:18:
+./lib/string.h: In function 'xbasename':
+./lib/string.h:50:13: warning: initialization discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+   50 |   char *s = strrchr(str, '/');
+      |             ^~~~~~~
+LD -pthread -o birdcl obj/client/commands.o obj/client/util.o obj/client/client.o obj/client/birdcl.o
+LD -pthread -o birdc obj/client/commands.o obj/client/util.o obj/client/client.o obj/client/birdc.o -lreadline -lncurses
+/usr/bin/install -c -d /build/work/bird/stage//usr/bin /build/work/bird/stage//etc/bird /build/work/bird/stage//var/run
+for BIN in bird birdcl birdc ; do								\
+	/usr/bin/install -c ./$BIN /build/work/bird/stage//usr/bin/$BIN ;		\
+done
+if ! test -f /build/work/bird/stage//etc/bird/bird.conf ; then						\
+	/usr/bin/install -c -m 644 ./doc/bird.conf.example /build/work/bird/stage//etc/bird/bird.conf ;	\
+else											\
+	echo "Not overwriting old bird.conf" ;						\
+fi
+emperor-build: bird: files in /var/run are not allowed
