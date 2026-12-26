@@ -1,0 +1,16 @@
+status: failed
+version: 20260616-1
+failed at: build
+
+== check of the recipe
+== packages for building
+Already installed.
+== sources
+== build
+No installed jimsh or tclsh, building local bootstrap jimsh0
+./configure: line 4: /build/work/neomutt/build/autosetup/jimsh0.c: In function 'aio_cmd_gets':
+./autosetup/jimsh0.c:2617:12: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2617 |         nl = memchr(pt + offset, '\n', len - offset);
+      |            ^
+/build/work/neomutt/build/jimsh0: No such file or directory
+emperor-build: neomutt: build failed

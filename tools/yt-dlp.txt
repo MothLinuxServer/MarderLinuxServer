@@ -1,0 +1,4 @@
+status: ok
+version: 2026.12.12-1
+package: yt-dlp-2026.12.12-1-x86_64.emperor.tar.zst, 2043838 bytes, 1052 files
+program: /usr/bin/yt-dlp --version gives 0: 2026.12.12

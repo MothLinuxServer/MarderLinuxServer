@@ -1,8 +1,9 @@
-commit 2d185a440984ae915656eece01e40e870e37c929
-ok 110, failed 2
+commit 0172c9eb31a93f06de364f3486e8439622909baf
+ok 112, failed 3
 
-failed calcurse 4.9.1-1 failed at: test in a clean system
-failed weechat 4.10.0-2 failed at: build
+failed lynx 2.9.2-1 failed at: test in a clean system
+failed neomutt 20260616-1 failed at: build
+failed weechat 4.10.0-3 failed at: build
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok age 1.4.0-1 
@@ -11,6 +12,7 @@ ok bat 0.27.0-2
 ok bmon 5.0-1 
 ok bzip3 1.5.5-2 
 ok cabextract 1.12-2 
+ok calcurse 4.9.1-2 
 ok ck 0.7.2-1 
 ok clzip 1.16-1 
 ok cmatrix 2.0-1 
@@ -111,5 +113,6 @@ ok vifm 0.14.5-4
 ok whois 5.6.6-1 
 ok xxhash 0.8.3-1 
 ok yq 4.4.5-1 
+ok yt-dlp 2026.12.12-1 
 ok zopfli 1.0.3_git20260213-2 
 ok zoxide 0.9.9-1 
