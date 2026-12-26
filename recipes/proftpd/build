@@ -1,0 +1,4 @@
+./configure --prefix=/usr --sysconfdir=/etc/proftpd --localstatedir=/var --disable-nls --with-modules=mod_tls
+make -j "$JOBS"
+make DESTDIR="$1" install
+if [ -f "$1/etc/proftpd/proftpd.conf" ]; then sed -i 's/^ServerType.*/ServerType inetd/; s/^#ServerIdent.*/ServerIdent off/' "$1/etc/proftpd/proftpd.conf"; fi

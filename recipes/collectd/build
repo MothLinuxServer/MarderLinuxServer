@@ -1,0 +1,4 @@
+./configure --prefix=/usr --sysconfdir=/etc --localstatedir=/var --disable-all-plugins --enable-cpu --enable-memory --enable-load --enable-uptime --enable-logfile --enable-unixsock --without-libperl --without-python
+make -j "$JOBS"
+make DESTDIR="$1" install
+rm -rf "$1/etc/init.d" "$1/usr/lib/systemd"

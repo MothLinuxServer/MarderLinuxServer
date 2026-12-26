@@ -2,3 +2,5 @@ glibc
 openssl
 libnl
 file
+
+systemd-libs
