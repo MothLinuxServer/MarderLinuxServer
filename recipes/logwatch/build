@@ -1,0 +1,7 @@
+mkdir -p "$1/usr/share/logwatch" "$1/etc/logwatch"
+cp -R scripts lib "$1/usr/share/logwatch/"
+cp -R conf "$1/usr/share/logwatch/default.conf"
+install -D -m 644 LICENSE "$1/usr/share/licenses/logwatch/LICENSE"
+install -D -m 644 logwatch.8 "$1/usr/share/man/man8/logwatch.8"
+mkdir -p "$1/usr/bin"
+ln -s ../share/logwatch/scripts/logwatch.pl "$1/usr/bin/logwatch"

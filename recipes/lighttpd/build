@@ -1,0 +1,3 @@
+./configure $options --with-openssl --with-pcre2 --with-zlib
+make -j "$JOBS"
+make DESTDIR="$1" install

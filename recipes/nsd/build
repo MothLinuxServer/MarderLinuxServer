@@ -1,0 +1,5 @@
+./configure $options --with-ssl=/usr --with-libevent=/usr --with-user=nsd --with-configdir=/etc/nsd
+make -j "$JOBS"
+make DESTDIR="$1" install
+install -d "$1/usr/lib/sysusers.d"
+printf 'u nsd - "NSD DNS server" /var/lib/nsd\n' > "$1/usr/lib/sysusers.d/nsd.conf"
