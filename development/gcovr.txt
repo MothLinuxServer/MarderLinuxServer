@@ -1,0 +1,7 @@
+status: failed
+version: 8.3-1
+failed at: packages for building
+
+== check of the recipe
+== packages for building
+python-colorlog is not installed
