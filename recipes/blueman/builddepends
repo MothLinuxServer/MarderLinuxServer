@@ -12,3 +12,4 @@ gtk3-introspection
 bluez
 dbus
 polkit
+python-cython

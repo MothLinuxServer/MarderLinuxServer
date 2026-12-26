@@ -1,0 +1,6 @@
+glibc
+ncurses
+wayland
+cairo
+pango
+libxkbcommon

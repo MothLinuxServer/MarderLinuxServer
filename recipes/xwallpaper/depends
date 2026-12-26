@@ -1,0 +1,8 @@
+glibc
+pixman
+libxcb
+xcb-util
+xcb-util-image
+libjpeg-turbo
+libpng
+libxpm

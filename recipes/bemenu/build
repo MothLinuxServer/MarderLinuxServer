@@ -1,0 +1,2 @@
+make -j "$JOBS" clients curses wayland PREFIX=/usr libdir=/lib
+make DESTDIR="$1" PREFIX=/usr libdir=/lib install-base install-curses install-wayland

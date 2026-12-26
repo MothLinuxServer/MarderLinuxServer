@@ -1,0 +1,3 @@
+./configure $options --disable-valadoc --without-cgraph
+make -j "$JOBS"
+make DESTDIR="$1" install
