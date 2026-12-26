@@ -1,0 +1,3 @@
+status: ok
+version: 20260817.0-1
+package: abseil-cpp-20260817.0-1-x86_64.emperor.tar.zst, 1472714 bytes, 723 files

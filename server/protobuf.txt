@@ -1,0 +1,6 @@
+status: ok
+version: 31.1-1
+package: protobuf-31.1-1-x86_64.emperor.tar.zst, 5625749 bytes, 308 files
+program: /usr/bin/protoc-31.1.0 --version gives 0: libprotoc 31.1
+program: /usr/bin/protoc-gen-upb-31.1.0 --version gives 1: /usr/bin/protoc-gen-upb-31.1.0: Unknown option: --version
+program: /usr/bin/protoc-gen-upbdefs-31.1.0 --version gives 1: /usr/bin/protoc-gen-upbdefs-31.1.0: Unknown option: --version
