@@ -1,0 +1,3 @@
+status: ok
+version: 7.15-1
+package: logwatch-7.15-1-any.emperor.tar.zst, 402502 bytes, 342 files

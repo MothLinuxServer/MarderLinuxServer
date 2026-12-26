@@ -1,0 +1,124 @@
+status: failed
+version: 4.15.4-1
+failed at: build
+
+checking for working vfork... (cached) yes
+checking for GNU libc compatible malloc... yes
+checking for declarations of fseeko and ftello... yes
+checking for -I. option for large files... none needed
+checking size of void*... 8
+checking size of off_t... 8
+checking for getrandom... yes
+checking for arc4random... yes
+checking for arc4random_uniform... yes
+checking for library containing setusercontext... no
+checking for tzset... yes
+checking for alarm... yes
+checking for chroot... yes
+checking for dup2... yes
+checking for endpwent... yes
+checking for gethostname... yes
+checking for memset... yes
+checking for memcpy... yes
+checking for pwrite... yes
+checking for socket... yes
+checking for strcasecmp... yes
+checking for strchr... yes
+checking for strdup... yes
+checking for strerror... yes
+checking for strncasecmp... yes
+checking for strtol... yes
+checking for writev... yes
+checking for getaddrinfo... yes
+checking for getnameinfo... yes
+checking for freeaddrinfo... yes
+checking for gai_strerror... yes
+checking for sigaction... yes
+checking for sigprocmask... yes
+checking for strptime... yes
+checking for strftime... yes
+checking for localtime_r... yes
+checking for setusercontext... no
+checking for glob... yes
+checking for initgroups... yes
+checking for setresuid... yes
+checking for setreuid... yes
+checking for setresgid... yes
+checking for setregid... yes
+checking for getpwnam... yes
+checking for mmap... yes
+checking for ppoll... yes
+checking for clock_gettime... yes
+checking for accept4... yes
+checking for getifaddrs... yes
+checking for struct mmsghdr... yes
+checking for sched.h... yes
+checking for sys/cpuset.h... no
+checking for cpu_set_t... yes
+checking for cpuset_t... no
+checking for cpuid_t... no
+checking for cpuset_create... no
+checking for cpuset_destroy... no
+checking for cpuset_zero... no
+checking for cpuset_set... no
+checking for cpuset_clr... no
+checking for cpuset_isset... no
+checking for cpuset_size... no
+checking for sysconf... yes
+checking whether CPU_OR works with three arguments... yes
+checking for sched_setaffinity... yes
+checking for basename... yes
+checking for inet_aton... yes
+checking for inet_pton... yes
+checking for inet_ntop... yes
+checking for snprintf... yes
+checking for strlcat... yes
+checking for strlcpy... yes
+checking for strptime... (cached) yes
+checking for b64_pton... no
+checking for b64_ntop... no
+checking for pselect... yes
+checking for memmove... yes
+checking for setproctitle... no
+checking for explicit_bzero... yes
+checking for reallocarray... yes
+checking whether reallocarray is declared... yes
+checking for pselect prototype in sys/select.h... yes
+checking for ctime_r prototype in time.h... yes
+checking for struct timespec... yes
+checking for SSL... found in /usr
+checking if libssl needs libdl... no
+checking for EVP_sha256 in -lcrypto... yes
+checking for openssl/ssl.h... yes
+checking for openssl/err.h... yes
+checking for openssl/rand.h... yes
+checking for openssl/ocsp.h... yes
+checking for openssl/core_names.h... yes
+checking for openssl/x509v3.h... yes
+checking for HMAC_CTX_reset... yes
+checking for HMAC_CTX_new... yes
+checking for EVP_cleanup... no
+checking for ERR_load_crypto_strings... no
+checking for OPENSSL_init_crypto... yes
+checking for CRYPTO_memcmp... yes
+checking for EC_KEY_new_by_curve_name... yes
+checking for EVP_MAC_CTX_new... yes
+checking for EVP_MAC_CTX_set_params... yes
+checking for EVP_MAC_CTX_get_mac_size... yes
+checking for SHA1_Init... yes
+checking for ASN1_STRING_get0_data... yes
+checking for EVP_PKEY_get0_type_name... yes
+checking if SHA1_Init is deprecated... yes
+checking whether SSL_CTX_set_ecdh_auto is declared... yes
+checking whether SSL_CTX_set_tmp_ecdh is declared... yes
+checking whether TLS1_3_VERSION is declared... yes
+checking for OPENSSL_init_ssl... yes
+checking for SSL_get1_peer_certificate... yes
+checking for SSL_CTX_set_security_level... yes
+checking for ERR_load_SSL_strings... yes
+checking for SSL_CTX_set_session_id_context... yes
+checking if ERR_load_SSL_strings is deprecated... yes
+checking for protoc... no
+checking for protoc-c... no
+configure: error: The protoc or protoc-c program was not found. It is needed for dnstap, use --disable-dnstap, or install protobuf-c to provide protoc or protoc-c
+emperor-build: nsd: build failed

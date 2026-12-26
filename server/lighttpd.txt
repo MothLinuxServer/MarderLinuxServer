@@ -1,0 +1,14 @@
+status: failed
+version: 1.4.85-1
+failed at: build
+
+== check of the recipe
+== packages for building
+  pcre2 10.50-1
+1 packages, 1.4 MB to fetch at most
+Fetching pcre2 10.50-1
+Installing pcre2 10.50-1
+== sources
+== build
+/build/repo/recipes/lighttpd/build: line 1: ./configure: No such file or directory
+emperor-build: lighttpd: build failed

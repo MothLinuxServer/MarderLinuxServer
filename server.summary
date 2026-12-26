@@ -1,6 +1,10 @@
-commit 1c6308cdd772f61fa17edea6ee9497816057a19e
-ok 96, failed 0
+commit 765c315625357de0d55ea5a2ed1776c98bafda5e
+ok 98, failed 3
 
+failed dhcpcd 10.5.3-1 failed at: build
+failed lighttpd 1.4.85-1 failed at: build
+failed nsd 4.15.4-1 failed at: build
+ok acme.sh 3.1.8-1 
 ok acpica 20250807-1 
 ok apparmor 4.1.8-2 
 ok apparmor-profiles 4.1.8-1 
@@ -47,6 +51,7 @@ ok libsoup3 3.6.6-1
 ok libtpms 0.10.3-1 
 ok libvirt 12.10.0-6 
 ok libvirt-glib 5.0.0-1 
+ok logwatch 7.15-1 
 ok lxc 7.0.0-3 
 ok monit 5.35.2-2 
 ok msmtp 1.8.34-1 
