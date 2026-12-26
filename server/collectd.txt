@@ -1,5 +1,5 @@
 status: failed
-version: 5.12.0-2
+version: 5.12.0-3
 failed at: build
 
   CC       src/utils/format_graphite/format_graphite.lo
@@ -16,13 +16,13 @@ failed at: build
   CCLD     uptime.la
 cd buildperl && /usr/bin/perl Makefile.PL PREFIX=/usr
   CCLD     libcollectdclient.la
-Warning: prerequisite YAML::Any 0 not found.
   CCLD     libheap.la
   CCLD     libavltree.la
+Warning: prerequisite YAML::Any 0 not found.
+  CCLD     libcommon.la
 Generating a Unix-style Makefile
 Writing Makefile for Collectd
 Writing MYMETA.yml and MYMETA.json
-  CCLD     libcommon.la
   CCLD     liboconfig.la
   CCLD     libformat_graphite.la
   CCLD     libformat_json.la
@@ -38,8 +38,8 @@ make[2]: Entering directory '/build/work/collectd/build/buildperl'
   CCLD     collectd
   CCLD     libcmds.la
 cp Collectd/Plugins/OpenVZ.pm blib/lib/Collectd/Plugins/OpenVZ.pm
-cp Collectd.pm blib/lib/Collectd.pm
 cp Collectd/Unixsock.pm blib/lib/Collectd/Unixsock.pm
+cp Collectd.pm blib/lib/Collectd.pm
 Manifying 1 pod document
 make[2]: Leaving directory '/build/work/collectd/build/buildperl'
   CCLD     unixsock.la
@@ -56,52 +56,52 @@ make[3]: Entering directory '/build/work/collectd/build/buildperl'
  /usr/bin/mkdir -p '/build/work/collectd/stage/usr/share/man/man5'
  /usr/bin/mkdir -p '/build/work/collectd/stage/usr/share/man/man1'
  /usr/bin/mkdir -p '/build/work/collectd/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 src/libcollectdclient/libcollectdclient.pc '/build/work/collectd/stage/usr/lib/pkgconfig'
  /usr/bin/install -c -m 644 src/collectd.1 src/collectdctl.1 src/collectdmon.1 src/collectd-nagios.1 src/collectd-tg.1 '/build/work/collectd/stage/usr/share/man/man1'
  /usr/bin/install -c -m 644 src/collectd.conf.5 src/collectd-email.5 src/collectd-exec.5 src/collectd-java.5 src/collectd-lua.5 src/collectd-perl.5 src/collectd-python.5 src/collectd-snmp.5 src/collectd-threshold.5 src/collectd-unixsock.5 src/types.db.5 '/build/work/collectd/stage/usr/share/man/man5'
- /usr/bin/install -c -m 644 src/libcollectdclient/libcollectdclient.pc '/build/work/collectd/stage/usr/lib/pkgconfig'
  /usr/bin/mkdir -p '/build/work/collectd/stage/usr/include/collectd'
- /usr/bin/mkdir -p '/build/work/collectd/stage/usr/lib'
- /bin/sh ./libtool   --mode=install /usr/bin/install -c   libcollectdclient.la '/build/work/collectd/stage/usr/lib'
  /usr/bin/mkdir -p '/build/work/collectd/stage/usr/lib/collectd'
- /bin/sh ./libtool   --mode=install /usr/bin/install -c   cpu.la load.la logfile.la memory.la unixsock.la uptime.la '/build/work/collectd/stage/usr/lib/collectd'
  /usr/bin/install -c -m 644 src/libcollectdclient/collectd/client.h src/libcollectdclient/collectd/lcc_features.h src/libcollectdclient/collectd/network_buffer.h src/libcollectdclient/collectd/network.h src/libcollectdclient/collectd/network_parse.h src/libcollectdclient/collectd/server.h src/libcollectdclient/collectd/types.h '/build/work/collectd/stage/usr/include/collectd'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/lib'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   cpu.la load.la logfile.la memory.la unixsock.la uptime.la '/build/work/collectd/stage/usr/lib/collectd'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libcollectdclient.la '/build/work/collectd/stage/usr/lib'
  /usr/bin/mkdir -p '/build/work/collectd/stage/usr/sbin'
   /bin/sh ./libtool   --mode=install /usr/bin/install -c collectd collectdmon '/build/work/collectd/stage/usr/sbin'
-libtool: install: /usr/bin/install -c .libs/libcollectdclient.so.1.1.0 /build/work/collectd/stage/usr/lib/libcollectdclient.so.1.1.0
-libtool: install: (cd /build/work/collectd/stage/usr/lib && { ln -s -f libcollectdclient.so.1.1.0 libcollectdclient.so.1 || { rm -f libcollectdclient.so.1 && ln -s libcollectdclient.so.1.1.0 libcollectdclient.so.1; }; })
-libtool: install: (cd /build/work/collectd/stage/usr/lib && { ln -s -f libcollectdclient.so.1.1.0 libcollectdclient.so || { rm -f libcollectdclient.so && ln -s libcollectdclient.so.1.1.0 libcollectdclient.so; }; })
-libtool: install: /usr/bin/install -c .libs/libcollectdclient.lai /build/work/collectd/stage/usr/lib/libcollectdclient.la
 libtool: install: /usr/bin/install -c .libs/cpu.so /build/work/collectd/stage/usr/lib/collectd/cpu.so
 libtool: install: /usr/bin/install -c .libs/cpu.lai /build/work/collectd/stage/usr/lib/collectd/cpu.la
-libtool: warning: remember to run 'libtool --finish /usr/lib'
 libtool: install: /usr/bin/install -c .libs/load.so /build/work/collectd/stage/usr/lib/collectd/load.so
- /usr/bin/mkdir -p '/build/work/collectd/stage/usr/bin'
 libtool: install: /usr/bin/install -c .libs/load.lai /build/work/collectd/stage/usr/lib/collectd/load.la
-libtool: install: /usr/bin/install -c collectd /build/work/collectd/stage/usr/sbin/collectd
 libtool: install: /usr/bin/install -c .libs/logfile.so /build/work/collectd/stage/usr/lib/collectd/logfile.so
 libtool: install: /usr/bin/install -c .libs/logfile.lai /build/work/collectd/stage/usr/lib/collectd/logfile.la
-libtool: install: /usr/bin/install -c collectdmon /build/work/collectd/stage/usr/sbin/collectdmon
-  /bin/sh ./libtool   --mode=install /usr/bin/install -c collectd-nagios collectd-tg collectdctl '/build/work/collectd/stage/usr/bin'
 libtool: install: /usr/bin/install -c .libs/memory.so /build/work/collectd/stage/usr/lib/collectd/memory.so
+libtool: install: /usr/bin/install -c .libs/libcollectdclient.so.1.1.0 /build/work/collectd/stage/usr/lib/libcollectdclient.so.1.1.0
 libtool: install: /usr/bin/install -c .libs/memory.lai /build/work/collectd/stage/usr/lib/collectd/memory.la
+libtool: install: /usr/bin/install -c collectd /build/work/collectd/stage/usr/sbin/collectd
+libtool: install: (cd /build/work/collectd/stage/usr/lib && { ln -s -f libcollectdclient.so.1.1.0 libcollectdclient.so.1 || { rm -f libcollectdclient.so.1 && ln -s libcollectdclient.so.1.1.0 libcollectdclient.so.1; }; })
 libtool: install: /usr/bin/install -c .libs/unixsock.so /build/work/collectd/stage/usr/lib/collectd/unixsock.so
+libtool: install: (cd /build/work/collectd/stage/usr/lib && { ln -s -f libcollectdclient.so.1.1.0 libcollectdclient.so || { rm -f libcollectdclient.so && ln -s libcollectdclient.so.1.1.0 libcollectdclient.so; }; })
 libtool: install: /usr/bin/install -c .libs/unixsock.lai /build/work/collectd/stage/usr/lib/collectd/unixsock.la
+libtool: install: /usr/bin/install -c collectdmon /build/work/collectd/stage/usr/sbin/collectdmon
+libtool: install: /usr/bin/install -c .libs/libcollectdclient.lai /build/work/collectd/stage/usr/lib/libcollectdclient.la
 libtool: install: /usr/bin/install -c .libs/uptime.so /build/work/collectd/stage/usr/lib/collectd/uptime.so
 libtool: install: /usr/bin/install -c .libs/uptime.lai /build/work/collectd/stage/usr/lib/collectd/uptime.la
-Manifying 1 pod document
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+ /usr/bin/mkdir -p '/build/work/collectd/stage/usr/bin'
 libtool: warning: remember to run 'libtool --finish /usr/lib/collectd'
+Manifying 1 pod document
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c collectd-nagios collectd-tg collectdctl '/build/work/collectd/stage/usr/bin'
 Appending installation info to /build/work/collectd/stage/usr/lib/perl5/core_perl/perllocal.pod
 libtool: warning: 'libcollectdclient.la' has not been installed in '/usr/lib'
 libtool: install: /usr/bin/install -c .libs/collectd-nagios /build/work/collectd/stage/usr/bin/collectd-nagios
-libtool: warning: 'libcollectdclient.la' has not been installed in '/usr/lib'
-libtool: install: /usr/bin/install -c .libs/collectd-tg /build/work/collectd/stage/usr/bin/collectd-tg
 libtool: warning: 'libcollectdclient.la' has not been installed in '/usr/lib'
 Installing /build/work/collectd/stage/usr/lib/perl5/site_perl/Collectd.pm
 Installing /build/work/collectd/stage/usr/lib/perl5/site_perl/Collectd/Unixsock.pm
 Installing /build/work/collectd/stage/usr/lib/perl5/site_perl/Collectd/Plugins/OpenVZ.pm
 Installing /build/work/collectd/stage/usr/share/man/man3/Collectd::Unixsock.3
-libtool: install: /usr/bin/install -c .libs/collectdctl /build/work/collectd/stage/usr/bin/collectdctl
+libtool: install: /usr/bin/install -c .libs/collectd-tg /build/work/collectd/stage/usr/bin/collectd-tg
 make[3]: Leaving directory '/build/work/collectd/build/buildperl'
+libtool: warning: 'libcollectdclient.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/collectdctl /build/work/collectd/stage/usr/bin/collectdctl
 make  install-exec-hook
 make[3]: Entering directory '/build/work/collectd/build'
 /bin/sh /build/work/collectd/build/build-aux/install-sh -d /build/work/collectd/stage/var/run
@@ -121,4 +121,4 @@ fi; \
 make[3]: Leaving directory '/build/work/collectd/build'
 make[2]: Leaving directory '/build/work/collectd/build'
 make[1]: Leaving directory '/build/work/collectd/build'
-emperor-build: collectd: files in /usr/sbin are not allowed
+emperor-build: collectd: files in /var/run are not allowed

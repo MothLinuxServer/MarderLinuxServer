@@ -1,7 +1,13 @@
 status: failed
-version: 1.3.9g-2
+version: 1.3.9g-3
 failed at: test in a clean system
 
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c filter.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c pidfile.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c env.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c random.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c version.c
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c rlimit.c
 gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c wtmp.c
 gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c json.c
 gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c jot.c
@@ -32,10 +38,10 @@ jot.c:2693:9: warning: assignment discards 'const' qualifier from pointer target
       |         ^
 gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c memcache.c
 gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c redis.c
-srcdir=. ./glue.sh mod_core.o mod_xfer.o mod_rlimit.o mod_auth_unix.o mod_auth_file.o mod_auth.o mod_ls.o mod_log.o mod_site.o mod_delay.o mod_facts.o mod_tls.o mod_cap.o
 gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c error.c
-gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c module_glue.c
 gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c ftpdctl.c
+srcdir=. ./glue.sh mod_core.o mod_xfer.o mod_rlimit.o mod_auth_unix.o mod_auth_file.o mod_auth.o mod_ls.o mod_log.o mod_site.o mod_delay.o mod_facts.o mod_tls.o mod_cap.o
+gcc -DHAVE_CONFIG_H  -DLINUX  -I.. -I../include -I../include  -g2 -O2 -pipe -Wall -fno-omit-frame-pointer -fno-strict-aliasing -c module_glue.c
 make[1]: Leaving directory '/build/work/proftpd/build/modules'
 test -z """" -a -z """" || (cd modules/ && make shared)
 make[1]: Leaving directory '/build/work/proftpd/build/src'
@@ -54,32 +60,32 @@ if [ -f /build/work/proftpd/stage/usr/sbin/in.proftpd ] ; then \
 	rm -f /build/work/proftpd/stage/usr/sbin/in.proftpd ; \
 fi
 cd contrib/ && make install-utils
-ln -s ./proftpd /build/work/proftpd/stage/usr/sbin/in.proftpd
 /usr/bin/install -c -o root -g root -m 0644 ./src/ftpdctl.8    /build/work/proftpd/stage/usr/share/man/man8
-cd lib/ && make install
-chown -h root:root /build/work/proftpd/stage/usr/sbin/in.proftpd
+ln -s ./proftpd /build/work/proftpd/stage/usr/sbin/in.proftpd
 /usr/bin/install -c -o root -g root -m 0644 ./src/proftpd.8    /build/work/proftpd/stage/usr/share/man/man8
-/usr/bin/install -c -o root -g root -m 0644 ./config.h /build/work/proftpd/stage/usr/include/proftpd/config.h
+chown -h root:root /build/work/proftpd/stage/usr/sbin/in.proftpd
+cd lib/ && make install
 /usr/bin/install -c -o root -g root -m 0644 ./utils/ftpasswd.1 /build/work/proftpd/stage/usr/share/man/man1
 make[1]: Entering directory '/build/work/proftpd/build/contrib'
 /usr/bin/install -c -o root -g root -m 0755 ./ftpasswd /build/work/proftpd/stage/usr/bin/ftpasswd
+/usr/bin/install -c -o root -g root -m 0644 ./config.h /build/work/proftpd/stage/usr/include/proftpd/config.h
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpmail.1  /build/work/proftpd/stage/usr/share/man/man1
 /usr/bin/install -c -o root -g root -m 0644 ./Make.rules /build/work/proftpd/stage/usr/include/proftpd/Make.rules
+/usr/bin/install -c -o root -g root -m 0755 ./ftpmail /build/work/proftpd/stage/usr/bin/ftpmail
+/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpquota.1 /build/work/proftpd/stage/usr/share/man/man1
+cd include/ && make install
+/usr/bin/install -c -o root -g root -m 0755 ./ftpquota /build/work/proftpd/stage/usr/bin/ftpquota
 make[1]: Entering directory '/build/work/proftpd/build/lib'
 make[1]: Nothing to be done for 'install'.
 make[1]: Leaving directory '/build/work/proftpd/build/lib'
-/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpmail.1  /build/work/proftpd/stage/usr/share/man/man1
-/usr/bin/install -c -o root -g root -m 0755 ./ftpmail /build/work/proftpd/stage/usr/bin/ftpmail
-cd include/ && make install
-/usr/bin/install -c -o root -g root -m 0644 ./utils/ftpquota.1 /build/work/proftpd/stage/usr/share/man/man1
-/usr/bin/install -c -o root -g root -m 0755 ./ftpquota /build/work/proftpd/stage/usr/bin/ftpquota
 /usr/bin/install -c -o root -g root -m 0644 ./utils/ftpscrub.8 /build/work/proftpd/stage/usr/share/man/man8
 make[1]: Leaving directory '/build/work/proftpd/build/contrib'
 /usr/bin/install -c  -o root -g root -m 0755  ./ftpcount /build/work/proftpd/stage/usr/bin/ftpcount
-make[1]: Entering directory '/build/work/proftpd/build/include'
-(cd . && /usr/bin/install -c -o root -g root -m 0644 *.h /build/work/proftpd/stage/usr/include/proftpd/)
 /usr/bin/install -c -o root -g root -m 0644 ./utils/ftpshut.8  /build/work/proftpd/stage/usr/share/man/man8
 /usr/bin/install -c  -o root -g root -m 0755  ./ftpdctl  /build/work/proftpd/stage/usr/bin/ftpdctl
 /usr/bin/install -c -o root -g root -m 0644 ./utils/ftpcount.1 /build/work/proftpd/stage/usr/share/man/man1
+make[1]: Entering directory '/build/work/proftpd/build/include'
+(cd . && /usr/bin/install -c -o root -g root -m 0644 *.h /build/work/proftpd/stage/usr/include/proftpd/)
 /usr/bin/install -c  -o root -g root -m 0755 ./ftpscrub /build/work/proftpd/stage/usr/sbin/ftpscrub
 /usr/bin/install -c -o root -g root -m 0644 ./utils/ftptop.1   /build/work/proftpd/stage/usr/share/man/man1
 /usr/bin/install -c  -o root -g root -m 0755 ./ftpshut  /build/work/proftpd/stage/usr/sbin/ftpshut
@@ -93,32 +99,26 @@ test -z """" || (cd locale/ && make install)
 (cd .. && /usr/bin/install -c -o root -g root -m 0644 *.h /build/work/proftpd/stage/usr/include/proftpd/)
 make[1]: Leaving directory '/build/work/proftpd/build/include'
 /usr/bin/install -c -o root -g root -m 0644 ./proftpd.pc /build/work/proftpd/stage/usr/lib/pkgconfig/proftpd.pc
-/build/output/proftpd-1.3.9g-2-x86_64.emperor.tar.zst
+/build/output/proftpd-1.3.9g-3-x86_64.emperor.tar.zst
 == test in a clean system
   openssl 3.5.10-1
   libcap 2.78-1
-  proftpd 1.3.9g-2
-3 packages, 3.5 MB to fetch at most
+  libunistring 1.5-1
+  libidn2 2.3.8-1
+  ncurses 6.6-1
+  libxcrypt 4.5.2-1
+  proftpd 1.3.9g-3
+7 packages, 5.6 MB to fetch at most
 Installing openssl 3.5.10-1
 Installing libcap 2.78-1
-Installing proftpd 1.3.9g-2
+Installing libunistring 1.5-1
+Installing libidn2 2.3.8-1
+Installing ncurses 6.6-1
+Installing libxcrypt 4.5.2-1
+Installing proftpd 1.3.9g-3
 Installed without conflicts.
 missing program: /usr/bin/ftpasswd needs /usr/bin/perl
-missing library: /usr/bin/ftpcount
-/usr/bin/ftpcount: error while loading shared libraries: libidn2.so.0: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ftpdctl
-/usr/bin/ftpdctl: error while loading shared libraries: libidn2.so.0: cannot open shared object file: No such file or directory
 missing program: /usr/bin/ftpmail needs /usr/bin/perl
 missing program: /usr/bin/ftpquota needs /usr/bin/perl
-missing library: /usr/bin/ftpscrub
-/usr/bin/ftpscrub: error while loading shared libraries: libidn2.so.0: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ftpshut
-/usr/bin/ftpshut: error while loading shared libraries: libidn2.so.0: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ftptop
-/usr/bin/ftptop: error while loading shared libraries: libncursesw.so.6: cannot open shared object file: No such file or directory
-missing library: /usr/bin/ftpwho
-/usr/bin/ftpwho: error while loading shared libraries: libidn2.so.0: cannot open shared object file: No such file or directory
-missing library: /usr/bin/proftpd
-/usr/bin/proftpd: error while loading shared libraries: libcrypt.so.2: cannot open shared object file: No such file or directory
 missing program: /usr/bin/prxs needs /usr/bin/perl
 Add the packages with these files to depends.

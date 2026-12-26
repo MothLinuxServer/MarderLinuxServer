@@ -1,0 +1,4 @@
+status: ok
+version: 2.1.1-1
+package: liblognorm-2.1.1-1-x86_64.emperor.tar.zst, 108314 bytes, 8 files
+program: /usr/bin/lognormalizer --version gives 1: /usr/bin/lognormalizer: invalid option -- '-'

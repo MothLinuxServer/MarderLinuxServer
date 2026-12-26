@@ -1,9 +1,9 @@
-commit 38d906aab27b00500ffc8bbad2f7e5f5696b48f9
-ok 114, failed 3
+commit 7c4644774fe283b947c2ff6392c63d6ac01dee6b
+ok 116, failed 3
 
-failed collectd 5.12.0-2 failed at: build
-failed proftpd 1.3.9g-2 failed at: test in a clean system
-failed rsyslog 8.2610.0-1 failed at: build
+failed collectd 5.12.0-3 failed at: build
+failed proftpd 1.3.9g-3 failed at: test in a clean system
+failed rsyslog 8.2610.0-2 failed at: build
 ok acme.sh 3.1.8-1 
 ok acpica 20250807-1 
 ok apparmor 4.1.8-2 
@@ -46,6 +46,7 @@ ok libfastjson 1.2304.0-1
 ok libiscsi 1.19.0-2 
 ok libisoburn 1.5.8-2 
 ok libisofs 1.5.8-1 
+ok liblognorm 2.1.1-1 
 ok libmd 1.3.0-1 
 ok libnfs 7.0.0-1 
 ok libnsl 2.0.1-1 
@@ -57,6 +58,7 @@ ok libsoup3 3.6.6-1
 ok libtpms 0.10.3-1 
 ok libvirt 12.10.0-6 
 ok libvirt-glib 5.0.0-1 
+ok libyaml 0.2.7-1 
 ok lighttpd 1.4.85-3 
 ok logwatch 7.15-1 
 ok lxc 7.0.0-3 
