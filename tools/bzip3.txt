@@ -1,0 +1,124 @@
+status: failed
+version: 1.5.5-1
+failed at: test in a clean system
+
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by gcc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... /usr/bin/nm -B
+checking the name lister (/usr/bin/nm -B) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to x86_64-pc-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... file
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for ranlib... ranlib
+checking for ar... ar
+checking for archiver @FILE support... @
+checking for strip... strip
+checking command to parse /usr/bin/nm -B output from gcc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if gcc supports -fno-rtti -fno-exceptions... no
+checking for gcc option to produce PIC... -fPIC -DPIC
+checking if gcc PIC flag -fPIC -DPIC works... yes
+checking if gcc static flag -static works... yes
+checking if gcc supports -c -o file.o... yes
+checking if gcc supports -c -o file.o... (cached) yes
+checking whether the gcc linker (/usr/bin/ld -m elf_x86_64) supports shared libraries... yes
+checking whether -lc should be explicitly linked in... no
+checking dynamic linker characteristics... GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... yes
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... yes
+checking whether to build static libraries... no
+checking for pkg-config... /usr/bin/pkg-config
+checking pkg-config is at least version 0.9.0... yes
+checking for C/C++ restrict keyword... __restrict__
+checking how to run the C preprocessor... gcc -E
+checking for egrep -e... (cached) /usr/bin/grep -E
+checking for pthread.h... yes
+checking whether gcc is Clang... no
+checking whether pthreads work with "-pthread" and "-lpthread"... yes
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking whether more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+configure: skipping compiler feature detection, using '-O2 -pipe -pthread -DPTHREAD'
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking for date... /usr/bin/date
+checking for build time... 01 January 1970
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating bzip3.pc
+config.status: creating bzip3.1
+config.status: creating bz3grep.1
+config.status: creating bz3less.1
+config.status: creating bz3more.1
+config.status: creating bz3most.1
+config.status: executing depfiles commands
+config.status: executing libtool commands
+make  all-am
+make[1]: Entering directory '/build/work/bzip3/build'
+  CC       src/bzip3-main.o
+  CC       src/libbz3.lo
+  CCLD     libbzip3.la
+  CCLD     bzip3
+make[1]: Leaving directory '/build/work/bzip3/build'
+make  install-am
+make[1]: Entering directory '/build/work/bzip3/build'
+make[2]: Entering directory '/build/work/bzip3/build'
+ /usr/bin/mkdir -p '/build/work/bzip3/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/bzip3/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/bzip3/stage/usr/include'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libbzip3.la '/build/work/bzip3/stage/usr/lib'
+ /usr/bin/mkdir -p '/build/work/bzip3/stage/usr/share/man/man1'
+ /usr/bin/install -c -m 644 include/libbz3.h '/build/work/bzip3/stage/usr/include'
+ /usr/bin/install -c bz3cat bz3more bz3less bz3most bz3grep bunzip3 '/build/work/bzip3/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/bzip3/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 bzip3.pc '/build/work/bzip3/stage/usr/lib/pkgconfig'
+ /usr/bin/install -c -m 644 bzip3.1 bz3cat.1 bz3more.1 bz3less.1 bz3most.1 bz3grep.1 bunzip3.1 '/build/work/bzip3/stage/usr/share/man/man1'
+libtool: install: /usr/bin/install -c .libs/libbzip3.so.1.0.0 /build/work/bzip3/stage/usr/lib/libbzip3.so.1.0.0
+libtool: install: (cd /build/work/bzip3/stage/usr/lib && { ln -s -f libbzip3.so.1.0.0 libbzip3.so.1 || { rm -f libbzip3.so.1 && ln -s libbzip3.so.1.0.0 libbzip3.so.1; }; })
+libtool: install: (cd /build/work/bzip3/stage/usr/lib && { ln -s -f libbzip3.so.1.0.0 libbzip3.so || { rm -f libbzip3.so && ln -s libbzip3.so.1.0.0 libbzip3.so; }; })
+libtool: install: /usr/bin/install -c .libs/libbzip3.lai /build/work/bzip3/stage/usr/lib/libbzip3.la
+libtool: warning: remember to run 'libtool --finish /usr/lib'
+ /usr/bin/mkdir -p '/build/work/bzip3/stage/usr/bin'
+  /bin/sh ./libtool   --mode=install /usr/bin/install -c bzip3 '/build/work/bzip3/stage/usr/bin'
+libtool: warning: 'libbzip3.la' has not been installed in '/usr/lib'
+libtool: install: /usr/bin/install -c .libs/bzip3 /build/work/bzip3/stage/usr/bin/bzip3
+make[2]: Leaving directory '/build/work/bzip3/build'
+make[1]: Leaving directory '/build/work/bzip3/build'
+/build/output/bzip3-1.5.5-1-x86_64.emperor.tar.zst
+== test in a clean system
+  bzip3 1.5.5-1
+1 packages, 0.0 MB to fetch at most
+Installing bzip3 1.5.5-1
+Installed without conflicts.
+missing program: /usr/bin/bunzip3 needs /bin/sh
+missing program: /usr/bin/bz3cat needs /usr/bin/sh
+missing program: /usr/bin/bz3grep needs /usr/bin/sh
+missing program: /usr/bin/bz3less needs /usr/bin/sh
+missing program: /usr/bin/bz3more needs /usr/bin/sh
+missing program: /usr/bin/bz3most needs /usr/bin/sh
+Add the packages with these files to depends.

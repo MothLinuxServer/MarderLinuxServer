@@ -1,41 +1,4 @@
-status: failed
-version: 1.13-1
-failed at: build
-
-== check of the recipe
-== packages for building
-Already installed.
-== sources
-== build
-
-creating config.status
-creating Makefile
-VPATH = .
-prefix = /usr
-exec_prefix = $(prefix)
-bindir = $(exec_prefix)/bin
-datarootdir = $(prefix)/share
-infodir = $(datarootdir)/info
-mandir = $(datarootdir)/man
-CXX = g++
-CPPFLAGS = 
-CXXFLAGS = -Wall -W -O2
-LDFLAGS = 
-LIBS = -llz -lpthread
-MAKEINFO = makeinfo
-OK. Now you can run make.
-If make fails, check that the compression library lzlib is correctly installed
-(see INSTALL).
-g++  -Wall -W -O2 -c -o arg_parser.o arg_parser.cc
-g++  -Wall -W -O2 -c -o lzip_index.o lzip_index.cc
-g++  -Wall -W -O2 -c -o list.o list.cc
-g++  -Wall -W -O2 -c -o compress.o compress.cc
-g++  -Wall -W -O2 -c -o dec_stdout.o dec_stdout.cc
-g++  -Wall -W -O2 -c -o dec_stream.o dec_stream.cc
-g++  -Wall -W -O2  -c -o decompress.o decompress.cc
-g++  -Wall -W -O2 -DPROGVERSION=\"1.13\" -c -o main.o main.cc
-g++ -Wall -W -O2  -o plzip arg_parser.o lzip_index.o list.o compress.o dec_stdout.o dec_stream.o decompress.o main.o -llz -lpthread
-/usr/bin/ld: cannot find -llz: No such file or directory
-collect2: error: ld returned 1 exit status
-make: *** [Makefile:48: plzip] Error 1
-emperor-build: plzip: build failed
+status: ok
+version: 1.13-2
+package: plzip-1.13-2-x86_64.emperor.tar.zst, 75329 bytes, 4 files
+program: /usr/bin/plzip --version gives 0: plzip 1.13

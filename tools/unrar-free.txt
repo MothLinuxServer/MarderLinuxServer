@@ -1,0 +1,4 @@
+status: ok
+version: 0.8.0-1
+package: unrar-free-0.8.0-1-x86_64.emperor.tar.zst, 57004 bytes, 5 files
+program: /usr/bin/unrar-free --version gives 7: 

@@ -1,0 +1,6 @@
+status: failed
+version: 2.2.0-1
+failed at: check of the recipe
+
+== check of the recipe
+the-silver-searcher: there is no recipe pcre in depends

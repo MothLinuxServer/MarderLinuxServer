@@ -1,14 +1,29 @@
 status: failed
-version: 0.3.56-1
-failed at: build
+version: 0.3.56-2
+failed at: test in a clean system
 
+mv -f exfat/.deps/partclone_exfat-io.Tpo exfat/.deps/partclone_exfat-io.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -DFAT -O2 -pipe -Wall   -o partclone.fat partclone_fat-main.o partclone_fat-partclone.o partclone_fat-progress.o partclone_fat-json_status.o partclone_fat-checksum.o partclone_fat-fatclone.o torrent_helper.o  -lssl -lcrypto -lz -lzstd  -lcom_err -lpthread   
+mv -f exfat/.deps/partclone_exfat-time.Tpo exfat/.deps/partclone_exfat-time.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -D_FILE_OFFSET_BITS=64   -O2 -pipe -Wall   -o partclone.ntfsfixboot ntfsfixboot.o   -lcom_err -lpthread   
+libtool: link: gcc -DFAT -O2 -pipe -Wall -o partclone.fat partclone_fat-main.o partclone_fat-partclone.o partclone_fat-progress.o partclone_fat-json_status.o partclone_fat-checksum.o partclone_fat-fatclone.o torrent_helper.o  -lssl -lcrypto -lz -lzstd -lcom_err -lpthread
+mv -f exfat/.deps/partclone_exfat-mount.Tpo exfat/.deps/partclone_exfat-mount.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -DNTFS3G -O2 -pipe -Wall   -o partclone.ntfs partclone_ntfs-main.o partclone_ntfs-partclone.o partclone_ntfs-progress.o partclone_ntfs-json_status.o partclone_ntfs-checksum.o partclone_ntfs-ntfsclone-ng.o torrent_helper.o -lntfs-3g  -lssl -lcrypto -lz -lzstd  -lcom_err -lpthread   
+libtool: link: gcc -D_FILE_OFFSET_BITS=64 -O2 -pipe -Wall -o partclone.ntfsfixboot ntfsfixboot.o  -lcom_err -lpthread
+libtool: link: gcc -DNTFS3G -O2 -pipe -Wall -o partclone.ntfs partclone_ntfs-main.o partclone_ntfs-partclone.o partclone_ntfs-progress.o partclone_ntfs-json_status.o partclone_ntfs-checksum.o partclone_ntfs-ntfsclone-ng.o torrent_helper.o  -lntfs-3g -lssl -lcrypto -lz -lzstd -lcom_err -lpthread
+mv -f exfat/.deps/partclone_exfat-node.Tpo exfat/.deps/partclone_exfat-node.Po
+/bin/sh ../libtool  --tag=CC   --mode=link gcc -DEXFAT -D_GNU_SOURCE -std=c99 -O2 -pipe -Wall   -o partclone.exfat partclone_exfat-main.o partclone_exfat-partclone.o partclone_exfat-progress.o partclone_exfat-json_status.o partclone_exfat-checksum.o partclone_exfat-exfatclone.o exfat/partclone_exfat-cluster.o exfat/partclone_exfat-utf.o exfat/partclone_exfat-utils.o exfat/partclone_exfat-lookup.o 
+libtool: link: gcc -DEXFAT -D_GNU_SOURCE -std=c99 -O2 -pipe -Wall -o partclone.exfat partclone_exfat-main.o partclone_exfat-partclone.o partclone_exfat-progress.o partclone_exfat-json_status.o partclone_exfat-checksum.o partclone_exfat-exfatclone.o exfat/partclone_exfat-cluster.o exfat/partclone_exfat-utf.o exfat/partclone_exfat-utils.o exfat/partclone_exfat-lookup.o exfat/partclone_exfat-io.o exf
+make[2]: Leaving directory '/build/work/partclone/build/src'
+Making all in docs
+make[2]: Entering directory '/build/work/partclone/build/docs'
+/bin/sh: line 1: xsltproc: command not found
 /bin/sh: line 1: xsltproc: command not found
 /bin/sh: line 1: xsltproc: command not found
 make[2]: [Makefile:629: partclone.info.8] Error 127 (ignored)
 /bin/sh: line 1: xsltproc: command not found
 make[2]: [Makefile:629: partclone.chkimg.8] Error 127 (ignored)
 make[2]: [Makefile:629: partclone.dd.8] Error 127 (ignored)
-/bin/sh: line 1: xsltproc: command not found
 make[2]: [Makefile:629: partclone.restore.8] Error 127 (ignored)
 /bin/sh: line 1: xsltproc: command not found
 make[2]: [Makefile:629: partclone.8] Error 127 (ignored)
@@ -22,40 +37,14 @@ make[2]: Leaving directory '/build/work/partclone/build/tests'
 make[2]: Entering directory '/build/work/partclone/build'
 make[2]: Leaving directory '/build/work/partclone/build'
 make[1]: Leaving directory '/build/work/partclone/build'
-Making install in po
+Making install-exec in po
 make[1]: Entering directory '/build/work/partclone/build/po'
-installing de.gmo as /build/work/partclone/stage/usr/share/locale/de/LC_MESSAGES/partclone.mo
-installing fr_FR.gmo as /build/work/partclone/stage/usr/share/locale/fr_FR/LC_MESSAGES/partclone.mo
-installing ka.gmo as /build/work/partclone/stage/usr/share/locale/ka/LC_MESSAGES/partclone.mo
-installing pt_BR.gmo as /build/work/partclone/stage/usr/share/locale/pt_BR/LC_MESSAGES/partclone.mo
-installing ru.gmo as /build/work/partclone/stage/usr/share/locale/ru/LC_MESSAGES/partclone.mo
-installing vi.gmo as /build/work/partclone/stage/usr/share/locale/vi/LC_MESSAGES/partclone.mo
-installing zh_CN.gmo as /build/work/partclone/stage/usr/share/locale/zh_CN/LC_MESSAGES/partclone.mo
-installing zh_TW.gmo as /build/work/partclone/stage/usr/share/locale/zh_TW/LC_MESSAGES/partclone.mo
-if test "partclone" = "gettext-tools"; then \
-  /usr/bin/mkdir -p /build/work/partclone/stage/usr/share/gettext/po; \
-  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
-    /usr/bin/install -c -m 644 ./$file \
-		    /build/work/partclone/stage/usr/share/gettext/po/$file; \
-  done; \
-  for file in Makevars; do \
-    rm -f /build/work/partclone/stage/usr/share/gettext/po/$file; \
-  done; \
-else \
-  : ; \
-fi
+make[1]: Nothing to be done for 'install-exec'.
 make[1]: Leaving directory '/build/work/partclone/build/po'
-Making install in src
+Making install-exec in src
 make[1]: Entering directory '/build/work/partclone/build/src'
-make[2]: Entering directory '/build/work/partclone/build/src'
  /usr/bin/mkdir -p '/build/work/partclone/stage/usr/bin'
- /usr/bin/mkdir -p '/build/work/partclone/stage/usr/share/bash-completion/completions'
- /usr/bin/install -c -m 644 partclone-completion '/build/work/partclone/stage/usr/share/bash-completion/completions'
   /bin/sh ../libtool   --mode=install /usr/bin/install -c partclone.info partclone.dd partclone.restore partclone.chkimg partclone.imager partclone.extfs partclone.exfat partclone.fat partclone.ntfsfixboot partclone.ntfs '/build/work/partclone/stage/usr/bin'
-make  install-data-hook
-make[3]: Entering directory '/build/work/partclone/build/src'
-mv /build/work/partclone/stage/usr/share/bash-completion/completions/partclone-completion /build/work/partclone/stage/usr/share/bash-completion/completions/partclone
-make[3]: Leaving directory '/build/work/partclone/build/src'
 libtool: install: /usr/bin/install -c partclone.info /build/work/partclone/stage/usr/bin/partclone.info
 libtool: install: /usr/bin/install -c partclone.dd /build/work/partclone/stage/usr/bin/partclone.dd
 libtool: install: /usr/bin/install -c partclone.restore /build/work/partclone/stage/usr/bin/partclone.restore
@@ -67,7 +56,7 @@ libtool: install: /usr/bin/install -c partclone.fat /build/work/partclone/stage/
 libtool: install: /usr/bin/install -c partclone.ntfsfixboot /build/work/partclone/stage/usr/bin/partclone.ntfsfixboot
 libtool: install: /usr/bin/install -c partclone.ntfs /build/work/partclone/stage/usr/bin/partclone.ntfs
 make  install-exec-hook
-make[3]: Entering directory '/build/work/partclone/build/src'
+make[2]: Entering directory '/build/work/partclone/build/src'
 ln -s -f partclone.extfs /build/work/partclone/stage/usr/bin/partclone.ext2
 ln -s -f partclone.extfs /build/work/partclone/stage/usr/bin/partclone.ext3
 ln -s -f partclone.extfs /build/work/partclone/stage/usr/bin/partclone.ext4
@@ -77,48 +66,59 @@ ln -s -f partclone.fat /build/work/partclone/stage/usr/bin/partclone.fat12
 ln -s -f partclone.fat /build/work/partclone/stage/usr/bin/partclone.fat16
 ln -s -f partclone.fat /build/work/partclone/stage/usr/bin/partclone.fat32
 ln -s -f partclone.fat /build/work/partclone/stage/usr/bin/partclone.vfat
-make[3]: Leaving directory '/build/work/partclone/build/src'
 make[2]: Leaving directory '/build/work/partclone/build/src'
 make[1]: Leaving directory '/build/work/partclone/build/src'
-Making install in docs
+Making install-exec in docs
 make[1]: Entering directory '/build/work/partclone/build/docs'
-/bin/sh: line 1: xsltproc: command not found
-/bin/sh: line 1: xsltproc: command not found
-make[1]: [Makefile:629: partclone.info.8] Error 127 (ignored)
-/bin/sh: line 1: xsltproc: command not found
-/bin/sh: line 1: xsltproc: command not found
-make[1]: [Makefile:629: partclone.chkimg.8] Error 127 (ignored)
-make[1]: [Makefile:629: partclone.dd.8] Error 127 (ignored)
-make[1]: [Makefile:629: partclone.restore.8] Error 127 (ignored)
-/bin/sh: line 1: xsltproc: command not found
-make[1]: [Makefile:629: partclone.8] Error 127 (ignored)
-/bin/sh: line 1: xsltproc: command not found
-make[1]: [Makefile:629: partclone.ntfsfixboot.8] Error 127 (ignored)
-make[2]: Entering directory '/build/work/partclone/build/docs'
-make[2]: Nothing to be done for 'install-exec-am'.
-/bin/sh: line 1: xsltproc: command not found
-/bin/sh: line 1: xsltproc: command not found
-make[2]: [Makefile:629: partclone.info.8] Error 127 (ignored)
-/bin/sh: line 1: xsltproc: command not found
-/bin/sh: line 1: xsltproc: command not found
-make[2]: [Makefile:629: partclone.chkimg.8] Error 127 (ignored)
-make[2]: [Makefile:629: partclone.dd.8] Error 127 (ignored)
-make[2]: [Makefile:629: partclone.restore.8] Error 127 (ignored)
-/bin/sh: line 1: xsltproc: command not found
-make[2]: [Makefile:629: partclone.8] Error 127 (ignored)
-/bin/sh: line 1: xsltproc: command not found
-make[2]: [Makefile:629: partclone.ntfsfixboot.8] Error 127 (ignored)
- /usr/bin/mkdir -p '/build/work/partclone/stage/usr/share/man/man8'
- /usr/bin/install -c -m 644 ./partclone.info.8 ./partclone.chkimg.8 ./partclone.dd.8 ./partclone.restore.8 ./partclone.8 partclone.imager.8 partclone.extfs.8 partclone.ext2.8 partclone.ext3.8 partclone.ext4.8 partclone.ext4dev.8 partclone.exfat.8 partclone.fat.8 partclone.vfat.8 partclone.fat12.8 partclone.fat16.8 partclone.fat32.8 partclone.ntfs.8 ./partclone.ntfsfixboot.8 partclone.ntfsreloc.8 '
-install: cannot stat './partclone.info.8': No such file or directory
-install: cannot stat './partclone.chkimg.8': No such file or directory
-install: cannot stat './partclone.dd.8': No such file or directory
-install: cannot stat './partclone.restore.8': No such file or directory
-install: cannot stat './partclone.8': No such file or directory
-install: cannot stat './partclone.ntfsfixboot.8': No such file or directory
-make[2]: *** [Makefile:422: install-man8] Error 1
-make[2]: Leaving directory '/build/work/partclone/build/docs'
-make[1]: *** [Makefile:516: install-am] Error 2
+make[1]: Nothing to be done for 'install-exec'.
 make[1]: Leaving directory '/build/work/partclone/build/docs'
-make: *** [Makefile:488: install-recursive] Error 1
-emperor-build: partclone: build failed
+Making install-exec in tests
+make[1]: Entering directory '/build/work/partclone/build/tests'
+make[1]: Nothing to be done for 'install-exec'.
+make[1]: Leaving directory '/build/work/partclone/build/tests'
+make[1]: Entering directory '/build/work/partclone/build'
+make[1]: Nothing to be done for 'install-exec-am'.
+make[1]: Leaving directory '/build/work/partclone/build'
+/build/output/partclone-0.3.56-2-x86_64.emperor.tar.zst
+== test in a clean system
+  zlib 1.4-1
+  file 5.48-1
+  libxcrypt 4.5.2-1
+  ncurses 6.6-1
+  readline 8.3-2
+  systemd-libs 263-6
+  util-linux 2.42.4-3
+  e2fsprogs 1.47.4-1
+  ntfs-3g 2026.11.30-2
+  partclone 0.3.56-2
+10 packages, 8.8 MB to fetch at most
+Installing zlib 1.4-1
+Installing file 5.48-1
+Installing libxcrypt 4.5.2-1
+Installing ncurses 6.6-1
+Installing readline 8.3-2
+Installing systemd-libs 263-6
+Installing util-linux 2.42.4-3
+Installing e2fsprogs 1.47.4-1
+Installing ntfs-3g 2026.11.30-2
+Installing partclone 0.3.56-2
+Installed without conflicts.
+missing library: /usr/bin/partclone.chkimg
+/usr/bin/partclone.chkimg: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/partclone.dd
+/usr/bin/partclone.dd: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/partclone.exfat
+/usr/bin/partclone.exfat: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/partclone.extfs
+/usr/bin/partclone.extfs: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/partclone.fat
+/usr/bin/partclone.fat: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/partclone.imager
+/usr/bin/partclone.imager: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/partclone.info
+/usr/bin/partclone.info: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/partclone.ntfs
+/usr/bin/partclone.ntfs: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/bin/partclone.restore
+/usr/bin/partclone.restore: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
+Add the packages with these files to depends.
