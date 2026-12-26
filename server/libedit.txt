@@ -1,12 +1,3 @@
-status: failed
+status: ok
 version: 20260512.3.1-1
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-  libmd 1.3.0-1
-  libbsd 0.12.2-1
-2 packages, 0.2 MB to fetch at most
-Fetching libmd 1.3.0-1
-curl: (22) The requested URL returned error: 404
-emperor: cannot fetch libmd
+package: libedit-20260512.3.1-1-x86_64.emperor.tar.zst, 123930 bytes, 8 files

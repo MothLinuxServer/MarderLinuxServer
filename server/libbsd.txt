@@ -1,3 +1,3 @@
 status: ok
-version: 0.12.2-1
-package: libbsd-0.12.2-1-x86_64.emperor.tar.zst, 119388 bytes, 271 files
+version: 0.12.2-2
+package: libbsd-0.12.2-2-x86_64.emperor.tar.zst, 119388 bytes, 271 files

@@ -1,5 +1,5 @@
 status: failed
-version: 1.16-1
+version: 1.16-2
 failed at: build
 
 == check of the recipe
@@ -10,12 +10,15 @@ Fetching cmake 4.5.2-1
 Installing cmake 4.5.2-1
 == sources
 == build
-CMake Error: Unable to (re)create the private pkgRedirects directory:
-  /build/work/civetweb/build/build/CMakeFiles/pkgRedirects
-This may be caused by not having read/write access to the build directory.
-Try specifying a location with read/write access like:
-  cmake -B build
-If using a CMake presets file, ensure that preset parameter
-'binaryDir' expands to a writable directory.
+CMake Error at CMakeLists.txt:2 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 has been removed from CMake.
 
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+
+
+-- Configuring incomplete, errors occurred!
 emperor-build: civetweb: build failed
