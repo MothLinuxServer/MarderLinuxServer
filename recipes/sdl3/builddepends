@@ -1,0 +1,14 @@
+cmake
+pkgconf
+alsa-lib
+libx11
+libxext
+libxrandr
+libxcursor
+libxi
+libxfixes
+wayland
+wayland-protocols
+libxkbcommon
+libglvnd
+xorgproto

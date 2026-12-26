@@ -1,0 +1,12 @@
+glibc
+gcc-libs
+alsa-lib
+libx11
+libxext
+libxrandr
+libxcursor
+libxi
+libxfixes
+wayland
+libxkbcommon
+libglvnd

@@ -1,0 +1,9 @@
+cmake
+ninja
+qt6-base
+qt6-tools
+sdl2-compat
+extra-cmake-modules
+libx11
+libxtst
+gzip

@@ -1,0 +1,4 @@
+cmake -S . -B build -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_LIBDIR=lib -DSDL2COMPAT_TESTS=OFF -DSDL2COMPAT_STATIC=OFF
+cmake --build build
+DESTDIR="$1" cmake --install build
+sed -i '1s|^#!/bin/sh|#!/usr/bin/bash|' "$1/usr/bin/sdl2-config"
