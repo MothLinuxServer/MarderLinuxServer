@@ -10,3 +10,4 @@ libx11
 libxcb
 libxkbcommon
 glu
+glslang

@@ -4,3 +4,4 @@ glib
 libffi
 cairo
 python
+python-setuptools
