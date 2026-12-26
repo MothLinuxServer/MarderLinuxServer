@@ -5,3 +5,5 @@ libjpeg-turbo
 libpng
 zlib
 freetype
+xz
+bzip2
