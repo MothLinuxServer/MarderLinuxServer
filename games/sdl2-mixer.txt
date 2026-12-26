@@ -1,5 +1,5 @@
 status: failed
-version: 2.8.2-1
+version: 2.8.2-2
 failed at: build
 
 == check of the recipe
@@ -85,14 +85,13 @@ Installing cmake 4.5.2-1
 -- Looking for fork
 -- Looking for fork - found
 -- Enabled ogg music: using stb_vorbis
--- Using system FluidSynth
+-- Using system WavPack
 CMake Error at /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
-  Could NOT find FluidSynth (missing: FluidSynth_LIBRARY
-  FluidSynth_INCLUDE_PATH)
+  Could NOT find wavpack (missing: wavpack_LIBRARY wavpack_INCLUDE_PATH)
 Call Stack (most recent call first):
   /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
-  cmake/FindFluidSynth.cmake:28 (find_package_handle_standard_args)
-  CMakeLists.txt:799 (find_package)
+  cmake/Findwavpack.cmake:22 (find_package_handle_standard_args)
+  CMakeLists.txt:879 (find_package)
 
 
 -- Configuring incomplete, errors occurred!

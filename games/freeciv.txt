@@ -1,34 +1,7 @@
 status: failed
-version: 3.2.6-3
+version: 3.2.6-4
 failed at: build
 
-Has header "stdint.h" : YES 
-Has header "sys/types.h" : YES 
-Has header "sys/time.h" : YES 
-Has header "sys/socket.h" : YES 
-Has header "sys/select.h" : YES 
-Has header "netinet/in.h" : YES 
-Has header "dirent.h" : YES 
-Has header "stdbool.h" : YES 
-Has header "winsock2.h" : NO 
-Has header "arpa/inet.h" : YES 
-Has header "direct.h" : NO 
-Has header "dlfcn.h" : YES 
-Has header "execinfo.h" : YES 
-Has header "fcntl.h" : YES 
-Has header "time.h" : YES 
-Has header "libgen.h" : YES 
-Has header "memory.h" : YES 
-Has header "netdb.h" : YES 
-Has header "pwd.h" : YES 
-Has header "signal.h" : YES 
-Has header "stdlib.h" : YES 
-Has header "strings.h" : YES 
-Has header "string.h" : YES 
-Has header "sys/file.h" : YES 
-Has header "sys/ioctl.h" : YES 
-Has header "sys/random.h" : YES 
-Has header "sys/signal.h" : YES 
 Has header "sys/stat.h" : YES 
 Has header "sys/termio.h" : NO 
 Has header "sys/uio.h" : YES 
@@ -108,17 +81,44 @@ Library z found: YES
 Has header "zlib.h" : YES 
 Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
 Run-time dependency icu-uc found: YES 78.3
+Run-time dependency lua-5.4 found: YES 5.4.9
 Did not find CMake 'cmake'
 Found CMake: NO
-Run-time dependency lua-5.4 found: NO  (tried pkg-config and cmake)
-Run-time dependency lua-54 found: NO  (tried pkg-config and cmake)
-Run-time dependency lua54 found: NO  (tried pkg-config and cmake)
-Run-time dependency lua5.4 found: NO  (tried pkg-config and cmake)
 Run-time dependency magickwand found: NO  (tried pkg-config and cmake)
 Run-time dependency magickwand found: NO  (tried pkg-config and cmake)
 Run-time dependency magickwand-6.q16hdri found: NO  (tried pkg-config and cmake)
+Checking if "ip_mreqn" compiles: YES 
+Checking for function "iconv" : YES 
+Checking if "iconv const" compiles: NO 
+Checking if "size_t printf as %zu" compiles: YES 
+Checking if "__builtin_unreachable()" compiles: YES 
+qmake6 found: NO need ['>= 6', '< 7']
+Run-time dependency qt6 (modules: Core, Gui, Widgets) found: NO  (tried pkg-config and config-tool)
+Has header "libintl.h" : YES 
+Library sqlite3 found: YES
+Library curl found: YES
+Library m found: YES
+Checking if "curl mime API" compiles: YES 
+Checking if "C++20 capture this" compiles: YES 
+Checking if "zero-byte malloc()" runs: YES
+Configuring fc_config.h using configuration
+Configuring freeciv_config.h using configuration
+Configuring liblua_config.h using configuration
+Configuring freeciv.6 using configuration
+Configuring freeciv-client.6 using configuration
+Configuring freeciv-manual.6 using configuration
+Configuring freeciv-modpack.6 using configuration
+Configuring freeciv-ruledit.6 using configuration
+Configuring freeciv-ruleup.6 using configuration
+Configuring freeciv-server.6 using configuration
+Program python3 found: YES (/usr/bin/python3)
+Program sh found: YES (/usr/bin/sh)
+Program gzip found: YES (/usr/bin/gzip)
+Run-time dependency threads found: YES
+Run-time dependency gtk+-3.0 found: NO  (tried pkg-config and cmake)
+Run-time dependency gtk4 found: NO  (tried pkg-config and cmake)
 
-meson.build:753:2: ERROR: Problem encountered: Syslua requested but not found.
+meson.build:4246:4: ERROR: Problem encountered: Qt6 >= 6.0 required for ruledit in Qt6 mode, but not found
 
 A full log can be found at /build/work/freeciv/build/build/meson-logs/meson-log.txt
 emperor-build: freeciv: build failed

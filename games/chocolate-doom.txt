@@ -1,7 +1,12 @@
-status: failed
-version: 3.1.1-2
-failed at: packages for building
-
-== check of the recipe
-== packages for building
-sdl2-mixer is not installed
+status: ok
+version: 3.1.1-3
+package: chocolate-doom-3.1.1-3-x86_64.emperor.tar.zst, 1114875 bytes, 80 files
+program: /usr/bin/chocolate-doom --version gives 0: Chocolate Doom 3.1.1
+program: /usr/bin/chocolate-doom-setup --version gives 0: Chocolate Doom 3.1.1
+program: /usr/bin/chocolate-heretic --version gives 0: Chocolate Doom 3.1.1
+program: /usr/bin/chocolate-heretic-setup --version gives 0: Chocolate Doom 3.1.1
+program: /usr/bin/chocolate-hexen --version gives 0: Chocolate Doom 3.1.1
+program: /usr/bin/chocolate-hexen-setup --version gives 0: Chocolate Doom 3.1.1
+program: /usr/bin/chocolate-server --version gives 0: Chocolate Doom 3.1.1
+program: /usr/bin/chocolate-strife --version gives 0: Chocolate Doom 3.1.1
+program: /usr/bin/chocolate-strife-setup --version gives 0: Chocolate Doom 3.1.1

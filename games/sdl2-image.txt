@@ -1,0 +1,78 @@
+status: failed
+version: 2.8.8-1
+failed at: sources
+
+== check of the recipe
+== packages for building
+  alsa-topology-conf 1.2.5.1-1
+  alsa-ucm-conf 1.2.16.1-1
+  alsa-lib 1.2.16.1-1
+  libxau 1.0.12-1
+  libxdmcp 1.1.5-1
+  libxcb 1.17.0-1
+  xorgproto 2026.1-1
+  libx11 1.8.14-1
+  libxext 1.3.7-1
+  libxrender 0.9.13-1
+  libxrandr 1.5.5-1
+  libxfixes 6.0.2-1
+  libxcursor 1.2.3-1
+  libxi 1.8.4-1
+  libxml2 2.15.4-1
+  wayland 1.26.0-1
+  xkeyboard-config 2.49-1
+  libxkbcommon 1.13.3-2
+  libglvnd 1.7.1-1
+  sdl3 3.4.22-3
+  sdl2-compat 2.32.76-3
+  libpng 1.6.59-2
+  cmake 4.5.2-1
+23 packages, 31.3 MB to fetch at most
+Fetching alsa-topology-conf 1.2.5.1-1
+Fetching alsa-ucm-conf 1.2.16.1-1
+Fetching alsa-lib 1.2.16.1-1
+Fetching libxau 1.0.12-1
+Fetching libxdmcp 1.1.5-1
+Fetching libxcb 1.17.0-1
+Fetching xorgproto 2026.1-1
+Fetching libx11 1.8.14-1
+Fetching libxext 1.3.7-1
+Fetching libxrender 0.9.13-1
+Fetching libxrandr 1.5.5-1
+Fetching libxfixes 6.0.2-1
+Fetching libxcursor 1.2.3-1
+Fetching libxi 1.8.4-1
+Fetching libxml2 2.15.4-1
+Fetching wayland 1.26.0-1
+Fetching xkeyboard-config 2.49-1
+Fetching libxkbcommon 1.13.3-2
+Fetching libglvnd 1.7.1-1
+Fetching sdl3 3.4.22-3
+Fetching sdl2-compat 2.32.76-3
+Fetching libpng 1.6.59-2
+Fetching cmake 4.5.2-1
+Installing alsa-topology-conf 1.2.5.1-1
+Installing alsa-ucm-conf 1.2.16.1-1
+Installing alsa-lib 1.2.16.1-1
+Installing libxau 1.0.12-1
+Installing libxdmcp 1.1.5-1
+Installing libxcb 1.17.0-1
+Installing xorgproto 2026.1-1
+Installing libx11 1.8.14-1
+Installing libxext 1.3.7-1
+Installing libxrender 0.9.13-1
+Installing libxrandr 1.5.5-1
+Installing libxfixes 6.0.2-1
+Installing libxcursor 1.2.3-1
+Installing libxi 1.8.4-1
+Installing libxml2 2.15.4-1
+Installing wayland 1.26.0-1
+Installing xkeyboard-config 2.49-1
+Installing libxkbcommon 1.13.3-2
+Installing libglvnd 1.7.1-1
+Installing sdl3 3.4.22-3
+Installing sdl2-compat 2.32.76-3
+Installing libpng 1.6.59-2
+Installing cmake 4.5.2-1
+== sources
+wrong checksum: https://github.com/libsdl-org/SDL_image/releases/download/release-2.8.8/SDL2_image-2.8.8.tar.gz has 2213b56fdaff2220d0e38c8e420cbe1a83c87374190cba8c70af2156097ce30a

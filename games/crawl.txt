@@ -1,5 +1,5 @@
 status: failed
-version: 0.34.1-2
+version: 0.34.1-3
 failed at: build
 
 == check of the recipe
@@ -13,7 +13,97 @@ Installing lua 5.5.1-1
 Installing python-yaml 6.0.5-1
 == sources
 == build
-make: Entering directory '/build/work/crawl/build'
-make: *** source: No such file or directory.  Stop.
-make: Leaving directory '/build/work/crawl/build'
+make: Entering directory '/build/work/crawl/build/crawl-ref/source'
+Package lua5.4 was not found in the pkg-config search path.
+Perhaps you should add the directory containing `lua5.4.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'lua5.4' not found
+cat: util/release_ver: No such file or directory
+make: git: No such file or directory
+  * If you experience any problems building Crawl, please take a second look
+  * at INSTALL.md: the solution to your problem just might be in there!
+util/art-data.pl
+    * rebuilding crawl: new build flags or prefix
+python3 util/mon-gen.py dat/mons/ util/mon-gen/ mon-data.h
+TRACK_CFLAGS = x86_64-moth-linux-gnu-gcc x86_64-moth-linux-gnu-g++ -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1 -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I. -DWIZARD -DASSERTS -DCLU
+python3 util/species-gen.py dat/species/ util/species-gen/ species-data.h aptitudes.h species-groups.h species-type.h
+OLD_CFLAGS   =  #EOL
+python3 util/job-gen.py dat/jobs/ util/job-gen/ job-data.h job-groups.h job-type.h
+    Generating art-data.h
+    Generating art-enum.h
+    Generating dc-unrand.txt
+    Generating tiledef-unrand.cc
+python3 util/form-gen.py dat/forms/ util/form-gen/ transformation.h form-data.h
+python3 util/status-icon-sizes-gen.py rltiles/icon-sizes.txt
+util/gen-mi-enum
+util/cmd-name.pl
+make[1]: Entering directory '/build/work/crawl/build/crawl-ref/source/util'
+    YACC levcomp.tab.cc
+levcomp.ypp:43.1-7: warning: POSIX Yacc does not support %expect [-Wyacc]
+   43 | %expect 2
+      | ^~~~~~~
+util/gen-luatags.pl
+./util/FAQ2html.pl dat/database/FAQ.txt ../docs/FAQ.html
+util/unrest.pl <../docs/crawl_manual.rst >../docs/crawl_manual.txt
+cp ../docs/quickstart.md ../docs/quickstart.txt
+python3 util/configure.py "x86_64-moth-linux-gnu-g++" -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS
+make -C rltiles all ARCH=x86_64-moth-linux-gnu NO_PKGCONFIG= TILES=
+make[1]: Entering directory '/build/work/crawl/build/crawl-ref/source/rltiles'
+    * rebuilding tilegen: new build flags or prefix
+    HOSTCXX tool/tile_colour.o
+make[1]: Leaving directory '/build/work/crawl/build/crawl-ref/source/util'
+    HOSTCXX tool/tile.o
+    HOSTCXX tool/tile_page.o
+make[1]: Entering directory '/build/work/crawl/build/crawl-ref/source/util'
+    LEX levcomp.lex.cc
+make[1]: Leaving directory '/build/work/crawl/build/crawl-ref/source/util'
+    HOSTCXX tool/tile_list_processor.o
+./util/gen-apt.pl ../docs/aptitudes.txt ../docs/template/apt-tmpl.txt species-data.h aptitudes.h util/gen-apt.pl
+./util/gen-apt.pl ../docs/aptitudes-wide.txt ../docs/template/apt-tmpl-wide.txt species-data.h aptitudes.h util/gen-apt.pl
+    HOSTCXX tool/main.o
+util/gen-mst.pl
+    HOSTLINK tool/tilegen.elf
+    GEN tiledef-main.h
+    GEN tiledef-dngn.h
+    GEN tiledef-floor.h
+    GEN tiledef-wall.h
+    GEN tiledef-feat.h
+    GEN tiledef-player.h
+    GEN tiledef-gui.h
+    GEN tiledef-icons.h
+make[1]: Leaving directory '/build/work/crawl/build/crawl-ref/source/rltiles'
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+x86_64-moth-linux-gnu-g++ -std=c++11 -O2 -O2 -pipe -DLUA_COMPAT_OPENLIB=1    -Wall -Wformat-security -Wundef -Wextra -Wno-missing-field-initializers -Wno-implicit-fallthrough -Wno-type-limits -Wno-uninitialized  -Wno-array-bounds -Wmissing-declarations -Wredundant-decls -Wno-parentheses -Wwrite-strings -Wshadow -pedantic -Wuninitialized -Iutil -I.     -DWIZARD -DASSERTS  -DCLUA_BINDINGS -DSAVE_DIR
+clua.cc: In member function 'void CLua::init_lua()':
+clua.cc:782:38: error: too few arguments to function 'lua_State* lua_newstate(lua_Alloc, void*, unsigned int)'
+  782 |     _state = managed_vm? lua_newstate(_clua_allocator, this) : luaL_newstate();
+      |                          ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+In file included from clua.h:4,
+                 from clua.cc:3:
+/usr/include/lua.h:163:21: note: declared here
+  163 | LUA_API lua_State *(lua_newstate) (lua_Alloc f, void *ud, unsigned seed);
+      |                     ^~~~~~~~~~~~
+make: *** [Makefile:1802: clua.o] Error 1
+make: *** Waiting for unfinished jobs....
+make: Leaving directory '/build/work/crawl/build/crawl-ref/source'
 emperor-build: crawl: build failed
