@@ -1,0 +1,4 @@
+status: ok
+version: 1.16-1
+package: lunzip-1.16-1-x86_64.emperor.tar.zst, 40046 bytes, 3 files
+program: /usr/bin/lunzip --version gives 0: lunzip 1.16

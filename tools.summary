@@ -1,9 +1,7 @@
-commit 98ba7ea555678e3c11074d8f4b1157f8e7b17d9f
-ok 95, failed 3
+commit a70c645e7a32e0bf56c70da6048386b9ae8da643
+ok 99, failed 1
 
-failed partclone 0.3.56-3 failed at: test in a clean system
-failed the-silver-searcher 2.2.0-2 failed at: build
-failed zopfli 1.0.3_git20260213-1 failed at: build
+failed the-silver-searcher 2.2.0-3 failed at: build
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok autoconf-archive 2026.11.11-1 
@@ -48,7 +46,9 @@ ok ltrace 0.7.3-1
 ok lua-lpeg 1.1.0-1 
 ok lua-luv 1.53.0.1-2 
 ok luajit 2.1_p20251030-1 
+ok lunzip 1.16-1 
 ok lzip 1.26-1 
+ok lziprecover 1.26-1 
 ok lzlib 1.16-2 
 ok lzop 1.04-1 
 ok mc 4.8.33-2 
@@ -61,6 +61,7 @@ ok newt 0.52.25-1
 ok nload 0.7.4-1 
 ok nnn 5.2-1 
 ok parallel 20261022-4 
+ok partclone 0.3.56-4 
 ok pass 1.7.4-2 
 ok perl-io-tty 1.20-1 
 ok perl-ipc-run 20260402.0-1 
@@ -98,4 +99,5 @@ ok vifm 0.14.5-4
 ok whois 5.6.6-1 
 ok xxhash 0.8.3-1 
 ok yq 4.4.5-1 
+ok zopfli 1.0.3_git20260213-2 
 ok zoxide 0.9.9-1 

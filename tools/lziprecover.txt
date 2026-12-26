@@ -1,0 +1,4 @@
+status: ok
+version: 1.26-1
+package: lziprecover-1.26-1-x86_64.emperor.tar.zst, 194363 bytes, 4 files
+program: /usr/bin/lziprecover --version gives 0: lziprecover 1.26

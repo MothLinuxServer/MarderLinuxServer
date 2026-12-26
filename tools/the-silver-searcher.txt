@@ -1,5 +1,5 @@
 status: failed
-version: 2.2.0-2
+version: 2.2.0-3
 failed at: build
 
 checking whether make supports nested variables... yes
@@ -96,13 +96,6 @@ In file included from src/util.h:5,
       |         ^~~
 /build/repo/recipes/the-silver-searcher/pcre.h:45:9: note: use option '-std=c99', '-std=gnu99', '-std=c11' or '-std=gnu11' to compile your code
 In file included from src/options.h:7,
-                 from src/print.c:9:
-/build/repo/recipes/the-silver-searcher/pcre.h: In function 'pcre_exec':
-/build/repo/recipes/the-silver-searcher/pcre.h:45:9: error: 'for' loop initial declarations are only allowed in C99 or C11 mode
-   45 |         for (int i = 0; i < pairs * 2; ++i) vector[i] = (int)positions[i];
-      |         ^~~
-/build/repo/recipes/the-silver-searcher/pcre.h:45:9: note: use option '-std=c99', '-std=gnu99', '-std=c11' or '-std=gnu11' to compile your code
-In file included from src/options.h:7,
                  from src/ignore.c:11:
 /build/repo/recipes/the-silver-searcher/pcre.h: In function 'pcre_exec':
 /build/repo/recipes/the-silver-searcher/pcre.h:45:9: error: 'for' loop initial declarations are only allowed in C99 or C11 mode
@@ -110,7 +103,7 @@ In file included from src/options.h:7,
       |         ^~~
 /build/repo/recipes/the-silver-searcher/pcre.h:45:9: note: use option '-std=c99', '-std=gnu99', '-std=c11' or '-std=gnu11' to compile your code
 In file included from src/options.h:7,
-                 from src/options.c:15:
+                 from src/print.c:9:
 /build/repo/recipes/the-silver-searcher/pcre.h: In function 'pcre_exec':
 /build/repo/recipes/the-silver-searcher/pcre.h:45:9: error: 'for' loop initial declarations are only allowed in C99 or C11 mode
    45 |         for (int i = 0; i < pairs * 2; ++i) vector[i] = (int)positions[i];
@@ -118,6 +111,13 @@ In file included from src/options.h:7,
 /build/repo/recipes/the-silver-searcher/pcre.h:45:9: note: use option '-std=c99', '-std=gnu99', '-std=c11' or '-std=gnu11' to compile your code
 make: *** [Makefile:494: src/log.o] Error 1
 make: *** Waiting for unfinished jobs....
+In file included from src/options.h:7,
+                 from src/options.c:15:
+/build/repo/recipes/the-silver-searcher/pcre.h: In function 'pcre_exec':
+/build/repo/recipes/the-silver-searcher/pcre.h:45:9: error: 'for' loop initial declarations are only allowed in C99 or C11 mode
+   45 |         for (int i = 0; i < pairs * 2; ++i) vector[i] = (int)positions[i];
+      |         ^~~
+/build/repo/recipes/the-silver-searcher/pcre.h:45:9: note: use option '-std=c99', '-std=gnu99', '-std=c11' or '-std=gnu11' to compile your code
 make: *** [Makefile:494: src/ignore.o] Error 1
 make: *** [Makefile:494: src/print.o] Error 1
 make: *** [Makefile:494: src/options.o] Error 1
