@@ -1,6 +1,7 @@
 status: failed
-version: 3.1.1-1
-failed at: check of the recipe
+version: 3.1.1-2
+failed at: packages for building
 
 == check of the recipe
-chocolate-doom: there is no recipe sdl2 in depends
+== packages for building
+sdl2-mixer is not installed

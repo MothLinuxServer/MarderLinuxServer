@@ -1,6 +1,19 @@
 status: failed
-version: 0.34.1-1
-failed at: check of the recipe
+version: 0.34.1-2
+failed at: build
 
 == check of the recipe
-crawl: there is no recipe unzip in builddepends
+== packages for building
+  lua 5.5.1-1
+  python-yaml 6.0.5-1
+2 packages, 0.3 MB to fetch at most
+Fetching lua 5.5.1-1
+Fetching python-yaml 6.0.5-1
+Installing lua 5.5.1-1
+Installing python-yaml 6.0.5-1
+== sources
+== build
+make: Entering directory '/build/work/crawl/build'
+make: *** source: No such file or directory.  Stop.
+make: Leaving directory '/build/work/crawl/build'
+emperor-build: crawl: build failed

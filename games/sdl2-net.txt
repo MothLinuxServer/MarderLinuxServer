@@ -1,0 +1,3 @@
+status: ok
+version: 2.2.0-1
+package: sdl2-net-2.2.0-1-x86_64.emperor.tar.zst, 21742 bytes, 9 files

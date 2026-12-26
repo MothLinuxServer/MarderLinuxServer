@@ -1,10 +1,10 @@
-commit fa21e92220ce3b64161fa954c10cdf9d0034ea36
-ok 61, failed 4
+commit 54c6a53c3f34c8c6e11d9c413a3e5c147630c469
+ok 63, failed 4
 
-failed chocolate-doom 3.1.1-1 failed at: check of the recipe
-failed crawl 0.34.1-1 failed at: check of the recipe
-failed freeciv 3.2.6-2 failed at: build
-failed vitetris 0.59.1-1 failed at: build
+failed chocolate-doom 3.1.1-2 failed at: packages for building
+failed crawl 0.34.1-2 failed at: build
+failed freeciv 3.2.6-3 failed at: build
+failed sdl2-mixer 2.8.2-1 failed at: build
 ok angband 4.2.5-2 
 ok bastet 0.43.2-1 
 ok bsd-games 3.3-2 
@@ -56,6 +56,7 @@ ok pugixml 1.15-1
 ok retroarch 1.22.2-3 
 ok scummvm 2026.3.0-2 
 ok sdl2-compat 2.32.76-3 
+ok sdl2-net 2.2.0-1 
 ok sdl2-ttf 2.24.0-1 
 ok sdl3 3.4.22-3 
 ok sfml 2.6.1-4 
@@ -64,5 +65,6 @@ ok sndio 1.11.0-4
 ok spdlog 1.17.0-2 
 ok speexdsp 1.2.1-1 
 ok tintin 2.02.61-1 
+ok vitetris 0.59.1-2 
 ok xboard 4.9.1-2 
 ok xxhash 0.8.3-1 

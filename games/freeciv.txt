@@ -1,25 +1,124 @@
 status: failed
-version: 3.2.6-2
+version: 3.2.6-3
 failed at: build
 
-== check of the recipe
-== packages for building
-  icu 78.3-1
-  lua 5.5.1-1
-2 packages, 14.4 MB to fetch at most
-Fetching icu 78.3-1
-Fetching lua 5.5.1-1
-Installing icu 78.3-1
-Installing lua 5.5.1-1
-== sources
-== build
-The Meson build system
-Version: 1.13.1
-Source dir: /build/work/freeciv/build
-Build dir: /build/work/freeciv/build/build
-Build type: native build
+Has header "stdint.h" : YES 
+Has header "sys/types.h" : YES 
+Has header "sys/time.h" : YES 
+Has header "sys/socket.h" : YES 
+Has header "sys/select.h" : YES 
+Has header "netinet/in.h" : YES 
+Has header "dirent.h" : YES 
+Has header "stdbool.h" : YES 
+Has header "winsock2.h" : NO 
+Has header "arpa/inet.h" : YES 
+Has header "direct.h" : NO 
+Has header "dlfcn.h" : YES 
+Has header "execinfo.h" : YES 
+Has header "fcntl.h" : YES 
+Has header "time.h" : YES 
+Has header "libgen.h" : YES 
+Has header "memory.h" : YES 
+Has header "netdb.h" : YES 
+Has header "pwd.h" : YES 
+Has header "signal.h" : YES 
+Has header "stdlib.h" : YES 
+Has header "strings.h" : YES 
+Has header "string.h" : YES 
+Has header "sys/file.h" : YES 
+Has header "sys/ioctl.h" : YES 
+Has header "sys/random.h" : YES 
+Has header "sys/signal.h" : YES 
+Has header "sys/stat.h" : YES 
+Has header "sys/termio.h" : NO 
+Has header "sys/uio.h" : YES 
+Has header "sys/utsname.h" : YES 
+Has header "sys/wait.h" : YES 
+Has header "termios.h" : YES 
+Has header "vfork.h" : NO 
+Checking for function "fork" : YES 
+Checking for function "vfork" : YES 
+Checking for function "backtrace" : YES 
+Checking for function "bind" : YES 
+Checking for function "clock_gettime" : YES 
+Checking for function "connect" : YES 
+Checking for function "fdopen" : YES 
+Checking for function "fopen_s" : NO 
+Checking for function "fileno" : YES 
+Checking for function "flock" : YES 
+Checking for function "getentropy" : YES 
+Checking for function "gettimeofday" : YES 
+Checking for function "ftime" : YES 
+Checking for function "gethostbyname" : YES 
+Checking for function "getline" : YES 
+Checking for function "getnameinfo" : YES 
+Checking for function "getpwuid" : YES 
+Checking for function "inet_aton" : YES 
+Checking for function "inet_ntop" : YES 
+Checking for function "inet_pton" : YES 
+Checking for function "opendir" : YES 
+Checking for function "putenv" : YES 
+Checking for function "getcwd" : YES 
+Checking for function "select" : YES 
+Checking for function "setenv" : YES 
+Checking for function "snooze" : NO 
+Checking for function "strcasecoll" : NO 
+Checking for function "strcasestr" : YES 
+Checking for function "strcoll" : YES 
+Checking for function "strerror" : YES 
+Checking for function "stricoll" : NO 
+Checking for function "strstr" : YES 
+Checking for function "uname" : YES 
+Checking for function "nanosleep" : YES 
+Checking for function "usleep" : YES 
+Checking for function "vprintf" : YES 
+Checking for function "vsnprintf" : YES 
+Checking for function "_mkdir" : NO 
+Checking for function "_strcoll" : NO 
+Checking for function "_stricoll" : NO 
+Checking for function "fcntl" : YES 
+Checking for function "ioctl" : YES 
+Checking for function "va_copy" : YES 
+Checking for function "localtime_r" : YES 
+Checking for function "mkstemp" : YES 
+Checking for function "popen" : YES 
+Checking for function "pclose" : YES 
+Checking for function "_longjmp" : YES 
+Checking for function "_setjmp" : YES 
+Checking for function "gmtime_r" : YES 
+Checking for function "fseeko" : YES 
+Has header "unistd.h" : YES 
+Checking for function "BCryptGenRandom" : NO 
+Checking for function "getaddrinfo" : YES 
+Has header "libcharset.h" : NO 
+Library readline found: YES
+Checking for function "rl_completion_suppress_append" with dependency -lreadline: YES 
+Has header "bzlib.h" : YES 
+Library bz2 found: YES
+Has header "lzma.h" : YES 
+Library lzma found: YES
+Has header "zstd.h" : YES 
+Library zstd found: YES
+Checking if "c11 Static Assert" compiles: YES 
+Checking if "c++11 Static Assert" compiles: YES 
+Checking if "strlen() in static assert" compiles: YES 
+Checking if "c23 nullptr" compiles: YES 
+Checking if "cxx nullptr" compiles: YES 
+Library z found: YES
+Has header "zlib.h" : YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency icu-uc found: YES 78.3
+Did not find CMake 'cmake'
+Found CMake: NO
+Run-time dependency lua-5.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua-54 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua54 found: NO  (tried pkg-config and cmake)
+Run-time dependency lua5.4 found: NO  (tried pkg-config and cmake)
+Run-time dependency magickwand found: NO  (tried pkg-config and cmake)
+Run-time dependency magickwand found: NO  (tried pkg-config and cmake)
+Run-time dependency magickwand-6.q16hdri found: NO  (tried pkg-config and cmake)
 
-meson.build:2:0: ERROR: Option "nls" value disabled is not boolean (true or false).
+meson.build:753:2: ERROR: Problem encountered: Syslua requested but not found.
 
 A full log can be found at /build/work/freeciv/build/build/meson-logs/meson-log.txt
 emperor-build: freeciv: build failed
