@@ -2,5 +2,5 @@ util-macros
 xorgproto
 libx11
 libxmu
-libxbitmaps
+xbitmaps
 pkgconf
