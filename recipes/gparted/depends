@@ -1,0 +1,10 @@
+glibc
+gcc-libs
+gtkmm3
+glibmm
+libsigc++
+parted
+libxml2
+util-linux
+e2fsprogs
+bash

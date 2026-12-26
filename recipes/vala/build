@@ -1,3 +1,7 @@
 ./configure $options --disable-valadoc --without-cgraph
 make -j "$JOBS"
 make DESTDIR="$1" install
+for f in "$1"/usr/bin/vala-gen-introspect*; do
+    [ -f "$f" ] && [ ! -L "$f" ] || continue
+    sed -i '1s|^#!/bin/sh$|#!/usr/bin/bash|' "$f"
+done

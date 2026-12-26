@@ -1,0 +1,8 @@
+glibc
+sane-backends
+avahi
+libxml2
+gnutls
+libjpeg-turbo
+libpng
+libtiff

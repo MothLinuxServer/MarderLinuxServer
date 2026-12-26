@@ -1,0 +1,7 @@
+pkgconf
+gtkmm3
+glibmm
+libsigc++
+parted
+libxml2
+util-linux
