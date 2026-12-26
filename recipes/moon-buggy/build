@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -std=gnu17 -Wno-error=incompatible-pointer-types"
 grep -rlw --include='*.c' --include='*.h' key_name . | xargs -r sed -i 's/\<key_name\>/mb_key_name/g'
 ./configure $options --without-setgid
 make -j "$JOBS"

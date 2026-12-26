@@ -1,0 +1,2 @@
+make -C source -j "$JOBS" prefix=/usr BUILD_LUA= CONTRIBS= USE_LUAJIT= CFOTHERS="$CXXFLAGS -DLUA_COMPAT_OPENLIB=1"
+make -C source prefix=/usr BUILD_LUA= CONTRIBS= USE_LUAJIT= DESTDIR="$1" prefix_fp= bin_prefix="$1/usr/bin" install
