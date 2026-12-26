@@ -1,0 +1,2 @@
+mkdir -p "$1/usr/share/zsh/plugins/zsh-completions"
+cp -a src "$1/usr/share/zsh/plugins/zsh-completions/"

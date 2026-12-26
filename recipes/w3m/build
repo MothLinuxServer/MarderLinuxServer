@@ -2,3 +2,5 @@
 find . -name Makefile -exec sed -i 's|@mkdir_p@|mkdir -p|g' {} +
 make -j "$JOBS"
 make DESTDIR="$1" install
+
+find "$1" -type f -exec grep -Il "^#!/bin/sh" {} + | while IFS= read -r file; do sed -i "1s|/bin/sh|/usr/bin/sh|" "$file"; done

@@ -1,0 +1,2 @@
+mkdir -p "$1/usr/share/zsh/plugins/zsh-autosuggestions"
+install -m 644 zsh-autosuggestions.zsh "$1/usr/share/zsh/plugins/zsh-autosuggestions/"

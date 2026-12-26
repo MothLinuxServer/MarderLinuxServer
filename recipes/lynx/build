@@ -1,3 +1,0 @@
-./configure $options --with-ssl=/usr
-make -j "$JOBS"
-make DESTDIR="$1" install

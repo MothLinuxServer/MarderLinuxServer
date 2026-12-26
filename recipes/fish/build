@@ -1,0 +1,19 @@
+mkdir vendor-registry cargo git-sources
+while read -r url; do
+    name=${url##*/}
+    case $name in *.crate) ;; *) continue ;; esac
+    tar -xf "$SOURCES/$name" -C vendor-registry --no-same-owner
+    printf '{"files":{},"package":"%s"}' "$(sha256sum "$SOURCES/$name" | cut -d ' ' -f 1)" > "vendor-registry/${name%.crate}/.cargo-checksum.json"
+done < "$recipe/sources"
+mv vendor-registry vendor
+for hash in cf712bced280b217b6307edabc2089b3e57204ab 5917664c8f2e4928ef1e480ff5c13bbe1e226066 85b7afba1a9d9bd445779800e5bcafeb732e4421; do
+    mkdir "git-sources/$hash"
+    tar -xf "$SOURCES/$hash.tar.gz" -C "git-sources/$hash" --strip-components=1 --no-same-owner
+done
+python3 "$recipe/git-vendor.py" "$(cat "$recipe/git-crates.json")"
+cp "$recipe/cargo-config.toml" cargo/config.toml
+printf '\n[source.vendored-sources]\ndirectory = "%s/vendor"\n' "$PWD" >> cargo/config.toml
+export CARGO_HOME="$PWD/cargo" CARGO_NET_OFFLINE=true PCRE2_SYS_STATIC=0
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DBUILD_TESTING=OFF
+cmake --build build --parallel "$JOBS"
+DESTDIR="$1" cmake --install build
