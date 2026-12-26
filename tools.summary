@@ -1,10 +1,8 @@
-commit 563e1f99b93a57ddcc1594e03454985f57c84450
-ok 126, failed 4
+commit abf0ea2ca3b84b39a28418b6e0506aacf21f8f9e
+ok 128, failed 2
 
-failed ed 1.22.6-1 failed at: test in a clean system
-failed fish 4.9.3-3 failed at: build
-failed gengetopt 2.23.1-1 failed at: build
-failed sdcv 0.5.5-1 failed at: check of the recipe
+failed gengetopt 2.23.1-2 failed at: build
+failed sdcv 0.5.5-2 failed at: build
 ok abduco 0.6-1 
 ok acpi 1.8-1 
 ok age 1.4.0-1 
@@ -29,6 +27,7 @@ ok dmidecode 3.7-1
 ok dool 1.3.8-2 
 ok dos2unix 7.5.8-1 
 ok dtach 0.9-1 
+ok ed 1.22.6-2 
 ok emacs 31.1-3 
 ok entr 5.9-1 
 ok exiftool 13.68-2 
@@ -51,6 +50,7 @@ ok isync 1.5.1-2
 ok iw 6.17-2 
 ok jo 1.9-1 
 ok joe 4.8-1 
+ok jsoncpp 1.9.8-1 
 ok kakoune 2026.05.21-2 
 ok lazygit 0.67.0-1 
 ok libtermkey 0.22-1 

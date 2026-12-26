@@ -1,6 +1,115 @@
 status: failed
-version: 0.5.5-1
-failed at: check of the recipe
+version: 0.5.5-2
+failed at: build
 
 == check of the recipe
-sdcv: there is no recipe jsoncpp in depends
+== packages for building
+  elfutils 0.197-1
+  pcre2 10.50-1
+  glib 2.90.3-1
+3 packages, 6.5 MB to fetch at most
+Fetching elfutils 0.197-1
+Fetching pcre2 10.50-1
+Fetching glib 2.90.3-1
+Installing elfutils 0.197-1
+Installing pcre2 10.50-1
+Installing glib 2.90.3-1
+No schema files found: doing nothing.
+== sources
+== build
+CMake Warning (author) at CMakeLists.txt:1 (project):
+  cmake_minimum_required() should be called prior to this top-level project()
+  call.  Please see the cmake-commands(7) manual for usage documentation of
+  both commands.
+This warning is for project developers.  Use -Wno-author to suppress it.
+
+-- The C compiler identification is GNU 16.2.0
+-- The CXX compiler identification is GNU 16.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (deprecated) at CMakeLists.txt:3 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+CMake Warning (deprecated) at CMakeLists.txt:4 (cmake_policy):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Checking for one of the modules 'glib-2.0'
+-- Found GLib2: glib-2.0 /usr/include/glib-2.0;/usr/lib/glib-2.0/include;/usr/include
+-- Looking for include file glib/gregex.h
+-- Looking for include file glib/gregex.h - not found
+-- Looking for mmap
+-- Looking for mmap - found
+-- Looking for locale.h
+-- Looking for locale.h - found
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+CMake Warning (unused-cli):
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    CMAKE_INSTALL_LIBDIR
+
+
+-- Build files have been written to: /build/work/sdcv/build/build
+[1/8] Building CXX object CMakeFiles/sdcv.dir/src/readline.cpp.o
+[2/8] Building CXX object CMakeFiles/sdcv.dir/src/utils.cpp.o
+[3/8] Building CXX object CMakeFiles/sdcv.dir/src/dictziplib.cpp.o
+/build/work/sdcv/build/src/dictziplib.cpp: In member function 'int DictData::read_header(const std::string&, int)':
+/build/work/sdcv/build/src/dictziplib.cpp:119:22: warning: variable 'subLength' set but not used [-Wunused-but-set-variable=]
+  119 |     int extraLength, subLength;
+      |                      ^~~~~~~~~
+[4/8] Building CXX object CMakeFiles/sdcv.dir/src/stardict_lib.cpp.o
+FAILED: [code=1] CMakeFiles/sdcv.dir/src/stardict_lib.cpp.o 
+/usr/bin/c++ -DHAVE_CONFIG_H -DVERSION=\"0.5.5\" -I/usr/include/glib-2.0 -I/usr/lib/glib-2.0/include -I/build/work/sdcv/build/src/lib -I/build/work/sdcv/build/build -O2 -pipe -Wall -O3 -DNDEBUG -std=c++11 -MD -MT CMakeFiles/sdcv.dir/src/stardict_lib.cpp.o -MF CMakeFiles/sdcv.dir/src/stardict_lib.cpp.o.d -o CMakeFiles/sdcv.dir/src/stardict_lib.cpp.o -c /build/work/sdcv/build/src/stardict_lib.cpp
+/build/work/sdcv/build/src/stardict_lib.cpp: In member function 'bool Dict::LookupWithRule(GPatternSpec*, glong*, int)':
+/build/work/sdcv/build/src/stardict_lib.cpp:992:35: warning: 'gboolean g_pattern_match_string(GPatternSpec*, const gchar*)' is deprecated: Use 'g_pattern_spec_match_string' instead [-Wdeprecated-declarations]
+  992 |         if (g_pattern_match_string(pspec, get_key(i)))
+      |             ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/glib-2.0/glib.h:68,
+                 from /usr/include/glib-2.0/glib/gprintf.h:23,
+                 from /usr/include/glib-2.0/glib/gstdio.h:24,
+                 from /build/work/sdcv/build/src/stardict_lib.cpp:11:
+/usr/include/glib-2.0/glib/gpattern.h:57:15: note: declared here
+   57 | gboolean      g_pattern_match_string   (GPatternSpec *pspec,
+      |               ^~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/glib-2.0/glib/gstring.h:35,
+                 from /usr/include/glib-2.0/glib/giochannel.h:36,
+                 from /usr/include/glib-2.0/glib.h:56:
+/build/work/sdcv/build/src/stardict_lib.cpp: In member function 'bool Libs::LookupSimilarWord(const gchar*, std::set<long int>&, int)':
+/usr/include/glib-2.0/glib/gunicode.h:951:34: error: invalid conversion from 'const gchar*' {aka 'const char*'} to 'gchar*' {aka 'char*'} [-fpermissive]
+  951 | #define g_utf8_next_char(p) ((p) + g_utf8_skip[*(const guchar *)(p)])
+      |                             ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                  |
+      |                                  const gchar* {aka const char*}
+/build/work/sdcv/build/src/stardict_lib.cpp:1050:31: note: in expansion of macro 'g_utf8_next_char'
+ 1050 |             gchar *nextchar = g_utf8_next_char(sWord);
+      |                               ^~~~~~~~~~~~~~~~
+[5/8] Building CXX object CMakeFiles/sdcv.dir/src/sdcv.cpp.o
+[6/8] Building CXX object CMakeFiles/sdcv.dir/src/distance.cpp.o
+[7/8] Building CXX object CMakeFiles/sdcv.dir/src/libwrapper.cpp.o
+ninja: build stopped: subcommand failed.
+emperor-build: sdcv: build failed

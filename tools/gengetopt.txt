@@ -1,123 +1,123 @@
 status: failed
-version: 2.23.1-1
+version: 2.23.1-2
 failed at: build
 
-      -e 's|@''HAVE_LINK''@|1|g' \
-      -e 's|@''HAVE_LINKAT''@|1|g' \
-      -e 's|@''HAVE_PIPE''@|1|g' \
-      -e 's|@''HAVE_PIPE2''@|1|g' \
-      -e 's|@''HAVE_PREAD''@|1|g' \
-      -e 's|@''HAVE_PWRITE''@|1|g' \
-      -e 's|@''HAVE_READLINK''@|1|g' \
-      -e 's|@''HAVE_READLINKAT''@|1|g' \
-      -e 's|@''HAVE_SETHOSTNAME''@|1|g' \
-      -e 's|@''HAVE_SLEEP''@|1|g' \
-      -e 's|@''HAVE_SYMLINK''@|1|g' \
-      -e 's|@''HAVE_SYMLINKAT''@|1|g' \
-      -e 's|@''HAVE_UNLINKAT''@|1|g' \
-      -e 's|@''HAVE_USLEEP''@|1|g' \
-      -e 's|@''HAVE_DECL_ENVIRON''@|1|g' \
-      -e 's|@''HAVE_DECL_EXECVPE''@|1|g' \
-      -e 's|@''HAVE_DECL_FCHDIR''@|1|g' \
-      -e 's|@''HAVE_DECL_FDATASYNC''@|1|g' \
-      -e 's|@''HAVE_DECL_GETDOMAINNAME''@|1|g' \
-      -e 's|@''HAVE_DECL_GETLOGIN''@|1|g' \
-      -e 's|@''HAVE_DECL_GETLOGIN_R''@|1|g' \
-      -e 's|@''HAVE_DECL_GETPAGESIZE''@|1|g' \
-      -e 's|@''HAVE_DECL_GETUSERSHELL''@|1|g' \
-      -e 's|@''HAVE_DECL_SETHOSTNAME''@|1|g' \
-      -e 's|@''HAVE_DECL_TRUNCATE''@|1|g' \
-      -e 's|@''HAVE_DECL_TTYNAME_R''@|1|g' \
-      -e 's|@''HAVE_OS_H''@|0|g' \
-      -e 's|@''HAVE_SYS_PARAM_H''@|0|g' \
-      < unistd.h-t2 > unistd.h-t3
-rm -f stdlib.h-t1 stdlib.h-t2
-mv stdlib.h-t3 stdlib.h
-sed \
-      -e 's|@''REPLACE_ACCESS''@|0|g' \
-      -e 's|@''REPLACE_CHOWN''@|0|g' \
-      -e 's|@''REPLACE_CLOSE''@|0|g' \
-      -e 's|@''REPLACE_COPY_FILE_RANGE''@|0|g' \
-      -e 's|@''REPLACE_DUP''@|0|g' \
-      -e 's|@''REPLACE_DUP2''@|0|g' \
-      -e 's|@''REPLACE_DUP3''@|0|g' \
-      -e 's|@''REPLACE_EXECL''@|0|g' \
-      -e 's|@''REPLACE_EXECLE''@|0|g' \
-      -e 's|@''REPLACE_EXECLP''@|0|g' \
-      -e 's|@''REPLACE_EXECV''@|0|g' \
-      -e 's|@''REPLACE_EXECVE''@|0|g' \
-      -e 's|@''REPLACE_EXECVP''@|0|g' \
-      -e 's|@''REPLACE_EXECVPE''@|0|g' \
-      -e 's|@''REPLACE_FACCESSAT''@|0|g' \
-      -e 's|@''REPLACE_FCHDIR''@|0|g' \
-      -e 's|@''REPLACE_FCHOWNAT''@|0|g' \
-      -e 's|@''REPLACE_FDATASYNC''@|0|g' \
-      -e 's|@''REPLACE_FTRUNCATE''@|0|g' \
-      -e 's|@''REPLACE_GETCWD''@|0|g' \
-      -e 's|@''REPLACE_GETDOMAINNAME''@|0|g' \
-      -e 's|@''REPLACE_GETDTABLESIZE''@|0|g' \
-      -e 's|@''REPLACE_GETENTROPY''@|0|g' \
-      -e 's|@''REPLACE_GETLOGIN''@|0|g' \
-      -e 's|@''REPLACE_GETLOGIN_R''@|0|g' \
-      -e 's|@''REPLACE_GETGROUPS''@|0|g' \
-      -e 's|@''REPLACE_GETPAGESIZE''@|0|g' \
-      -e 's|@''REPLACE_GETPASS''@|0|g' \
-      -e 's|@''REPLACE_GETPASS_FOR_GETPASS_GNU''@|0|g' \
-      -e 's|@''REPLACE_GETUSERSHELL''@|0|g' \
-      -e 's|@''REPLACE_ISATTY''@|0|g' \
-      -e 's|@''REPLACE_LCHOWN''@|0|g' \
-      -e 's|@''REPLACE_LINK''@|0|g' \
-      -e 's|@''REPLACE_LINKAT''@|0|g' \
-      -e 's|@''REPLACE_LSEEK''@|0|g' \
-      -e 's|@''REPLACE_PIPE2''@|0|g' \
-      -e 's|@''REPLACE_PREAD''@|0|g' \
-      -e 's|@''REPLACE_PWRITE''@|0|g' \
-      -e 's|@''REPLACE_READ''@|0|g' \
-      -e 's|@''REPLACE_READLINK''@|0|g' \
-      -e 's|@''REPLACE_READLINKAT''@|0|g' \
-      -e 's|@''REPLACE_RMDIR''@|0|g' \
-      -e 's|@''REPLACE_SETHOSTNAME''@|0|g' \
-      -e 's|@''REPLACE_SLEEP''@|0|g' \
-      -e 's|@''REPLACE_SYMLINK''@|0|g' \
-      -e 's|@''REPLACE_SYMLINKAT''@|0|g' \
-      -e 's|@''REPLACE_TRUNCATE''@|0|g' \
-      -e 's|@''REPLACE_TTYNAME_R''@|0|g' \
-      -e 's|@''REPLACE_UNLINK''@|0|g' \
-      -e 's|@''REPLACE_UNLINKAT''@|0|g' \
-      -e 's|@''REPLACE_USLEEP''@|0|g' \
-      -e 's|@''REPLACE_WRITE''@|0|g' \
-      -e 's|@''UNISTD_H_HAVE_SYS_RANDOM_H''@|0|g' \
-      -e 's|@''UNISTD_H_HAVE_WINSOCK2_H''@|0|g' \
-      -e 's|@''UNISTD_H_HAVE_WINSOCK2_H_AND_USE_SOCKETS''@|0|g' \
-      -e '/definitions of _GL_FUNCDECL_RPL/r ./c++defs.h' \
-      -e '/definition of _GL_ARG_NONNULL/r ./arg-nonnull.h' \
-      -e '/definition of _GL_WARN_ON_USE/r ./warn-on-use.h' \
-      < unistd.h-t3 > unistd.h-t4
-rm -f unistd.h-t1 unistd.h-t2 unistd.h-t3
-mv unistd.h-t4 unistd.h
-make  all-recursive
-make[3]: Entering directory '/build/work/gengetopt/build/gl'
-make[4]: Entering directory '/build/work/gengetopt/build/gl'
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -O2 -pipe -MT libgnu_la-stdlib.lo 
-/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..     -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -O2 -pipe -MT libgnu_la-unistd.lo 
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -O2 -pipe -MT libgnu_la-unistd.lo -MD -MP -MF .deps/libgnu_la-uni
-libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unused-const-variable -Wno-unsuffixed-float-constants -Wno-error -O2 -pipe -MT libgnu_la-stdlib.lo -MD -MP -MF .deps/libgnu_la-std
+depbase=`echo free_list.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT free_list.lo -MD -MP -MF $depbase.Tpo -c -o free_list.lo free_list.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo free_multiple.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT free_multiple.lo -MD -MP -MF $depbase.Tpo -c -o free_multiple.lo free_multiple.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT free_list.lo -MD -MP -MF .deps/free_list.Tpo -c free_list.cc  -fPIC -DPIC -o .libs/free_list.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT free_multiple.lo -MD -MP -MF .deps/free_multiple.Tpo -c free_multiple.cc  -fPIC -DPIC -o .libs/free_multiple.o
+depbase=`echo free_string.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT free_string.lo -MD -MP -MF $depbase.Tpo -c -o free_string.lo free_string.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo generic_option.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT generic_option.lo -MD -MP -MF $depbase.Tpo -c -o generic_option.lo generic_option.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT free_string.lo -MD -MP -MF .deps/free_string.Tpo -c free_string.cc  -fPIC -DPIC -o .libs/free_string.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT generic_option.lo -MD -MP -MF .deps/generic_option.Tpo -c generic_option.cc  -fPIC -DPIC -o .libs/generic_option.o
+depbase=`echo given_field.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT given_field.lo -MD -MP -MF $depbase.Tpo -c -o given_field.lo given_field.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo group_counter.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT group_counter.lo -MD -MP -MF $depbase.Tpo -c -o group_counter.lo group_counter.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT given_field.lo -MD -MP -MF .deps/given_field.Tpo -c given_field.cc  -fPIC -DPIC -o .libs/given_field.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT group_counter.lo -MD -MP -MF .deps/group_counter.Tpo -c group_counter.cc  -fPIC -DPIC -o .libs/group_counter.o
+depbase=`echo group_option.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT group_option.lo -MD -MP -MF $depbase.Tpo -c -o group_option.lo group_option.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT group_option.lo -MD -MP -MF .deps/group_option.Tpo -c group_option.cc  -fPIC -DPIC -o .libs/group_option.o
+depbase=`echo handle_help.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT handle_help.lo -MD -MP -MF $depbase.Tpo -c -o handle_help.lo handle_help.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo handle_version.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT handle_version.lo -MD -MP -MF $depbase.Tpo -c -o handle_version.lo handle_version.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT handle_help.lo -MD -MP -MF .deps/handle_help.Tpo -c handle_help.cc  -fPIC -DPIC -o .libs/handle_help.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT handle_version.lo -MD -MP -MF .deps/handle_version.Tpo -c handle_version.cc  -fPIC -DPIC -o .libs/handle_version.o
+depbase=`echo header.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT header.lo -MD -MP -MF $depbase.Tpo -c -o header.lo header.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT header.lo -MD -MP -MF .deps/header.Tpo -c header.cc  -fPIC -DPIC -o .libs/header.o
+depbase=`echo init_args_info.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT init_args_info.lo -MD -MP -MF $depbase.Tpo -c -o init_args_info.lo init_args_info.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo multiple_fill_array.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT multiple_fill_array.lo -MD -MP -MF $depbase.Tpo -c -o multiple_fill_array.lo multiple_fill_array.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT init_args_info.lo -MD -MP -MF .deps/init_args_info.Tpo -c init_args_info.cc  -fPIC -DPIC -o .libs/init_args_info.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT multiple_fill_array.lo -MD -MP -MF .deps/multiple_fill_array.Tpo -c multiple_fill_array.cc  -fPIC -DPIC -o .libs/multiple_fill_array.o
+depbase=`echo multiple_opt_list.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT multiple_opt_list.lo -MD -MP -MF $depbase.Tpo -c -o multiple_opt_list.lo multiple_opt_list.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo option_arg.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT option_arg.lo -MD -MP -MF $depbase.Tpo -c -o option_arg.lo option_arg.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT multiple_opt_list.lo -MD -MP -MF .deps/multiple_opt_list.Tpo -c multiple_opt_list.cc  -fPIC -DPIC -o .libs/multiple_opt_list.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT option_arg.lo -MD -MP -MF .deps/option_arg.Tpo -c option_arg.cc  -fPIC -DPIC -o .libs/option_arg.o
+depbase=`echo print_help_string.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT print_help_string.lo -MD -MP -MF $depbase.Tpo -c -o print_help_string.lo print_help_string.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT print_help_string.lo -MD -MP -MF .deps/print_help_string.Tpo -c print_help_string.cc  -fPIC -DPIC -o .libs/print_help_string.o
+depbase=`echo required_option.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT required_option.lo -MD -MP -MF $depbase.Tpo -c -o required_option.lo required_option.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT required_option.lo -MD -MP -MF .deps/required_option.Tpo -c required_option.cc  -fPIC -DPIC -o .libs/required_option.o
+depbase=`echo reset_group.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT reset_group.lo -MD -MP -MF $depbase.Tpo -c -o reset_group.lo reset_group.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT reset_group.lo -MD -MP -MF .deps/reset_group.Tpo -c reset_group.cc  -fPIC -DPIC -o .libs/reset_group.o
+depbase=`echo update_given.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../..     -O2 -pipe -MT update_given.lo -MD -MP -MF $depbase.Tpo -c -o update_given.lo update_given.cc &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I../.. -O2 -pipe -MT update_given.lo -MD -MP -MF .deps/update_given.Tpo -c update_given.cc  -fPIC -DPIC -o .libs/update_given.o
+/bin/sh ../../libtool  --tag=CXX   --mode=link g++ -std=gnu++11  -O2 -pipe   -o libgen.la   c_source.lo check_modes.lo clear_arg.lo clear_given.lo copyright.lo custom_getopt_gen.lo dependant_option.lo enum_decl.lo exit_failure.lo file_save.lo file_save_multiple.lo free_list.lo free_multiple.lo free_string.lo generic_option.lo given_field.lo group_counter.lo group_option.lo handle_help.lo handle_ve
+libtool: link: ar cr .libs/libgen.a .libs/c_source.o .libs/check_modes.o .libs/clear_arg.o .libs/clear_given.o .libs/copyright.o .libs/custom_getopt_gen.o .libs/dependant_option.o .libs/enum_decl.o .libs/exit_failure.o .libs/file_save.o .libs/file_save_multiple.o .libs/free_list.o .libs/free_multiple.o .libs/free_string.o .libs/generic_option.o .libs/given_field.o .libs/group_counter.o .libs/group
+libtool: link: ranlib .libs/libgen.a
+libtool: link: ( cd ".libs" && rm -f "libgen.la" && ln -s "../libgen.la" "libgen.la" )
+make[5]: Leaving directory '/build/work/gengetopt/build/src/skels'
+make[4]: Leaving directory '/build/work/gengetopt/build/src/skels'
+Making all in tests
+make[4]: Entering directory '/build/work/gengetopt/build/src/tests'
+make[4]: Nothing to be done for 'all'.
+make[4]: Leaving directory '/build/work/gengetopt/build/src/tests'
+make[4]: Entering directory '/build/work/gengetopt/build/src'
+depbase=`echo gengetopt.o | sed 's|[^/]*$|.deps/&|;s|\.o$||'`;\
+g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -MT gengetopt.o -MD -MP -MF $depbase.Tpo -c -o gengetopt.o gengetopt.cc &&\
+mv -f $depbase.Tpo $depbase.Po
+depbase=`echo acceptedvalues.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -MT acceptedvalues.lo -MD -MP -MF $depbase.Tpo -c -o acceptedvalues.lo acceptedvalues.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo argsdef.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -std=gnu17 -MT argsdef.lo -MD -MP -MF $depbase.Tpo -c -o argsdef.lo argsdef.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+depbase=`echo cmdline.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CC   --mode=compile gcc -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -std=gnu17 -MT cmdline.lo -MD -MP -MF $depbase.Tpo -c -o cmdline.lo cmdline.c &&\
+mv -f $depbase.Tpo $depbase.Plo
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -I../gl -I../gl -O2 -pipe -std=gnu17 -MT cmdline.lo -MD -MP -MF .deps/cmdline.Tpo -c cmdline.c  -fPIC -DPIC -o .libs/cmdline.o
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -I../gl -I../gl -O2 -pipe -MT acceptedvalues.lo -MD -MP -MF .deps/acceptedvalues.Tpo -c acceptedvalues.cpp  -fPIC -DPIC -o .libs/acceptedvalues.o
+libtool: compile:  gcc -DHAVE_CONFIG_H -I. -I.. -I../gl -I../gl -O2 -pipe -std=gnu17 -MT argsdef.lo -MD -MP -MF .deps/argsdef.Tpo -c argsdef.c  -fPIC -DPIC -o .libs/argsdef.o
+depbase=`echo fileutils.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+/bin/sh ../libtool  --tag=CXX   --mode=compile g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I..  -I../gl -I../gl   -O2 -pipe -MT fileutils.lo -MD -MP -MF $depbase.Tpo -c -o fileutils.lo fileutils.cpp &&\
+mv -f $depbase.Tpo $depbase.Plo
 In file included from /usr/include/features.h:540,
                  from /usr/include/bits/libc-header-start.h:33,
-                 from /usr/include/stdlib.h:26,
-                 from ./stdlib.h:51,
-                 from stdlib.c:21:
-./stdlib.h:820:20: error: expected identifier or '(' before '_Generic'
-  820 | _GL_EXTERN_C void *bsearch (const void *__key,
-      |                    ^~~~~~~
-make[4]: *** [Makefile:1184: libgnu_la-stdlib.lo] Error 1
+                 from /usr/include/stdio.h:28,
+                 from cmdline.c:16:
+../gl/string.h:801:20: error: expected identifier or '(' before '_Generic'
+  801 | _GL_EXTERN_C void *memchr (const void *__s, int __c, size_t __n)
+      |                    ^~~~~~
+make[4]: *** [Makefile:1197: cmdline.lo] Error 1
 make[4]: *** Waiting for unfinished jobs....
-mv -f .deps/libgnu_la-unistd.Tpo .deps/libgnu_la-unistd.Plo
-make[4]: Leaving directory '/build/work/gengetopt/build/gl'
-make[3]: *** [Makefile:1245: all-recursive] Error 1
-make[3]: Leaving directory '/build/work/gengetopt/build/gl'
-make[2]: *** [Makefile:1077: all] Error 2
-make[2]: Leaving directory '/build/work/gengetopt/build/gl'
+libtool: compile:  g++ -std=gnu++11 -DHAVE_CONFIG_H -I. -I.. -I../gl -I../gl -O2 -pipe -MT fileutils.lo -MD -MP -MF .deps/fileutils.Tpo -c fileutils.cpp  -fPIC -DPIC -o .libs/fileutils.o
+make[4]: Leaving directory '/build/work/gengetopt/build/src'
+make[3]: *** [Makefile:1286: all-recursive] Error 1
+make[3]: Leaving directory '/build/work/gengetopt/build/src'
+make[2]: *** [Makefile:1061: all] Error 2
+make[2]: Leaving directory '/build/work/gengetopt/build/src'
 make[1]: *** [Makefile:1056: all-recursive] Error 1
 make[1]: Leaving directory '/build/work/gengetopt/build'
 make: *** [Makefile:967: all] Error 2
