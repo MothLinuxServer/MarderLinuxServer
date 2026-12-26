@@ -1,0 +1,5 @@
+status: ok
+version: 2.21-1
+package: radvd-2.21-1-x86_64.emperor.tar.zst, 69430 bytes, 6 files
+program: /usr/bin/radvd --version gives 1: Version: 2.21
+program: /usr/bin/radvdump --version gives 255: Version: 2.21

@@ -1,124 +1,124 @@
 status: failed
-version: 4.15.4-1
+version: 4.15.4-2
 failed at: build
 
-checking for working vfork... (cached) yes
-checking for GNU libc compatible malloc... yes
-checking for declarations of fseeko and ftello... yes
-checking for -I. option for large files... none needed
-checking size of void*... 8
-checking size of off_t... 8
-checking for getrandom... yes
-checking for arc4random... yes
-checking for arc4random_uniform... yes
-checking for library containing setusercontext... no
-checking for tzset... yes
-checking for alarm... yes
-checking for chroot... yes
-checking for dup2... yes
-checking for endpwent... yes
-checking for gethostname... yes
-checking for memset... yes
-checking for memcpy... yes
-checking for pwrite... yes
-checking for socket... yes
-checking for strcasecmp... yes
-checking for strchr... yes
-checking for strdup... yes
-checking for strerror... yes
-checking for strncasecmp... yes
-checking for strtol... yes
-checking for writev... yes
-checking for getaddrinfo... yes
-checking for getnameinfo... yes
-checking for freeaddrinfo... yes
-checking for gai_strerror... yes
-checking for sigaction... yes
-checking for sigprocmask... yes
-checking for strptime... yes
-checking for strftime... yes
-checking for localtime_r... yes
-checking for setusercontext... no
-checking for glob... yes
-checking for initgroups... yes
-checking for setresuid... yes
-checking for setreuid... yes
-checking for setresgid... yes
-checking for setregid... yes
-checking for getpwnam... yes
-checking for mmap... yes
-checking for ppoll... yes
-checking for clock_gettime... yes
-checking for accept4... yes
-checking for getifaddrs... yes
-checking for struct mmsghdr... yes
-checking for sched.h... yes
-checking for sys/cpuset.h... no
-checking for cpu_set_t... yes
-checking for cpuset_t... no
-checking for cpuid_t... no
-checking for cpuset_create... no
-checking for cpuset_destroy... no
-checking for cpuset_zero... no
-checking for cpuset_set... no
-checking for cpuset_clr... no
-checking for cpuset_isset... no
-checking for cpuset_size... no
-checking for sysconf... yes
-checking whether CPU_OR works with three arguments... yes
-checking for sched_setaffinity... yes
-checking for basename... yes
-checking for inet_aton... yes
-checking for inet_pton... yes
-checking for inet_ntop... yes
-checking for snprintf... yes
-checking for strlcat... yes
-checking for strlcpy... yes
-checking for strptime... (cached) yes
-checking for b64_pton... no
-checking for b64_ntop... no
-checking for pselect... yes
-checking for memmove... yes
-checking for setproctitle... no
-checking for explicit_bzero... yes
-checking for reallocarray... yes
-checking whether reallocarray is declared... yes
-checking for pselect prototype in sys/select.h... yes
-checking for ctime_r prototype in time.h... yes
-checking for struct timespec... yes
-checking for SSL... found in /usr
-checking if libssl needs libdl... no
-checking for EVP_sha256 in -lcrypto... yes
-checking for openssl/ssl.h... yes
-checking for openssl/err.h... yes
-checking for openssl/rand.h... yes
-checking for openssl/ocsp.h... yes
-checking for openssl/core_names.h... yes
-checking for openssl/x509v3.h... yes
-checking for HMAC_CTX_reset... yes
-checking for HMAC_CTX_new... yes
-checking for EVP_cleanup... no
-checking for ERR_load_crypto_strings... no
-checking for OPENSSL_init_crypto... yes
-checking for CRYPTO_memcmp... yes
-checking for EC_KEY_new_by_curve_name... yes
-checking for EVP_MAC_CTX_new... yes
-checking for EVP_MAC_CTX_set_params... yes
-checking for EVP_MAC_CTX_get_mac_size... yes
-checking for SHA1_Init... yes
-checking for ASN1_STRING_get0_data... yes
-checking for EVP_PKEY_get0_type_name... yes
-checking if SHA1_Init is deprecated... yes
-checking whether SSL_CTX_set_ecdh_auto is declared... yes
-checking whether SSL_CTX_set_tmp_ecdh is declared... yes
-checking whether TLS1_3_VERSION is declared... yes
-checking for OPENSSL_init_ssl... yes
-checking for SSL_get1_peer_certificate... yes
-checking for SSL_CTX_set_security_level... yes
-checking for ERR_load_SSL_strings... yes
-checking for SSL_CTX_set_session_id_context... yes
-checking if ERR_load_SSL_strings is deprecated... yes
-checking for protoc... no
-checking for protoc-c... no
-configure: error: The protoc or protoc-c program was not found. It is needed for dnstap, use --disable-dnstap, or install protobuf-c to provide protoc or protoc-c
-emperor-build: nsd: build failed
+checking whether C compiler accepts -MMD... yes
+checking whether C compiler accepts -xMMD... no
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... x86_64-pc-linux-gnu
+checking target system type... x86_64-pc-linux-gnu
+checking for immintrin.h... yes
+checking whether C compiler accepts -march=westmere... yes
+checking whether C compiler accepts -march=haswell... yes
+checking whether -march=westmere works... yes
+checking whether -march=haswell works... yes
+checking for realpath... yes
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating config.h
+make -C simdzone
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c answer.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c axfr.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c ixfrcreate.c
+make[1]: Entering directory '/build/work/nsd/build/simdzone'
+gcc -MMD -MP -Iinclude -I./include -I./src -I. -O2 -pipe -o src/zone.o -c ./src/zone.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c buffer.c
+gcc -MMD -MP -Iinclude -I./include -I./src -I. -O2 -pipe -o src/fallback/parser.o -c ./src/fallback/parser.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c configlexer.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c configparser.c
+gcc -MMD -MP -Iinclude -I./include -I./src -I. -O2 -pipe -march=westmere -o src/westmere/parser.o -c ./src/westmere/parser.c
+gcc -MMD -MP -Iinclude -I./include -I./src -I. -O2 -pipe -march=haswell -o src/haswell/parser.o -c ./src/haswell/parser.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c dname.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c dns.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c edns.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c iterated_hash.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c lookup3.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c namedb.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c nsec3.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c options.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c packet.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c query.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c rbtree.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c radtree.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c rdata.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c region-allocator.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c rrl.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c siphash.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c tsig.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c tsig-openssl.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c udb.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c util.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c bitset.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c popen3.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c util/proxy_protocol.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c xfrd-catalog-zones.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c xfrd-disk.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c xfrd-notify.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c xfrd-tcp.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c xfrd.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c remote.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c metrics.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c xdp-server.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c xdp-util.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c difffile.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c ipc.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c mini_event.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c netio.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c nsd.c
+ar rcs libzone.a src/zone.o src/fallback/parser.o src/westmere/parser.o src/haswell/parser.o
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c server.c
+make[1]: Leaving directory '/build/work/nsd/build/simdzone'
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c dbaccess.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c dbcreate.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c verify.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c ./compat/cpuset.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c ./compat/b64_pton.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c ./compat/b64_ntop.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c ./compat/setproctitle.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c nsd-checkconf.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c nsd-checkzone.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c nsd-control.c
+rm -f nsd.conf.sample
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+rm -f nsd-control-setup.sh
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+chmod +x nsd-control-setup.sh
+mkdir -p contrib
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+mkdir -p contrib
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+/usr/bin/sed -e 's,@prefix\@,/usr,g' -e 's,@exec_prefix\@,/usr,g' -e 's,@sbindir\@,/usr/bin,g' -e 's,@configdir\@,/etc/nsd,g' -e 's,@zonesdir\@,/etc/nsd,g' -e 's,@chrootdir\@,,g' -e 's,@runstatedir\@,/run,g' -e 's,@pidfile\@,/var/run/nsd.pid,g' -e 's,@logfile\@,/var/log/nsd.log,g' -e 's,@xfrdir\@,/tmp,g' -e 's,@xfrdfile\@,/var/db/nsd/xfrd.state,g' -e 's,@zonelistfile\@,/var/db/nsd/zone.list,g' -e 
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c ixfr.c
+gcc -I. -Isimdzone/include -I./simdzone/include -O2 -pipe -c zonec.c
+gcc -O2 -pipe  -o nsd answer.o axfr.o ixfr.o ixfrcreate.o buffer.o configlexer.o configparser.o dname.o dns.o edns.o iterated_hash.o lookup3.o namedb.o nsec3.o options.o packet.o query.o rbtree.o radtree.o rdata.o region-allocator.o rrl.o siphash.o tsig.o tsig-openssl.o udb.o util.o bitset.o popen3.o proxy_protocol.o xfrd-catalog-zones.o xfrd-disk.o xfrd-notify.o xfrd-tcp.o xfrd.o remote.o metrics
+gcc -O2 -pipe  -o nsd-checkconf answer.o axfr.o ixfr.o ixfrcreate.o buffer.o configlexer.o configparser.o dname.o dns.o edns.o iterated_hash.o lookup3.o namedb.o nsec3.o options.o packet.o query.o rbtree.o radtree.o rdata.o region-allocator.o rrl.o siphash.o tsig.o tsig-openssl.o udb.o util.o bitset.o popen3.o proxy_protocol.o nsd-checkconf.o simdzone/libzone.a cpuset.o b64_pton.o b64_ntop.o setpr
+gcc -O2 -pipe  -o nsd-checkzone answer.o axfr.o ixfr.o ixfrcreate.o buffer.o configlexer.o configparser.o dname.o dns.o edns.o iterated_hash.o lookup3.o namedb.o nsec3.o options.o packet.o query.o rbtree.o radtree.o rdata.o region-allocator.o rrl.o siphash.o tsig.o tsig-openssl.o udb.o util.o bitset.o popen3.o proxy_protocol.o xfrd-catalog-zones.o xfrd-disk.o xfrd-notify.o xfrd-tcp.o xfrd.o remote
+gcc -O2 -pipe  -o nsd-control answer.o axfr.o ixfr.o ixfrcreate.o buffer.o configlexer.o configparser.o dname.o dns.o edns.o iterated_hash.o lookup3.o namedb.o nsec3.o options.o packet.o query.o rbtree.o radtree.o rdata.o region-allocator.o rrl.o siphash.o tsig.o tsig-openssl.o udb.o util.o bitset.o popen3.o proxy_protocol.o nsd-control.o cpuset.o b64_pton.o b64_ntop.o setproctitle.o simdzone/libz
+./install-sh -c -d /build/work/nsd/stage/usr/bin
+./install-sh -c -d /build/work/nsd/stage/etc/nsd
+if test -n "/var/run"; then ./install-sh -c -d /build/work/nsd/stage/var/run; fi
+./install-sh -c -d /build/work/nsd/stage/tmp
+./install-sh -c -d `dirname /build/work/nsd/stage/var/db/nsd/xfrd.state`
+./install-sh -c -d `dirname /build/work/nsd/stage/var/db/nsd/zone.list`
+./install-sh -c -d `dirname /build/work/nsd/stage/var/db/nsd/cookiesecrets.txt`
+./install-sh -c -d /build/work/nsd/stage/usr/share/man
+./install-sh -c -d /build/work/nsd/stage/usr/share/man/man8
+./install-sh -c -d /build/work/nsd/stage/usr/share/man/man5
+./install-sh -c nsd /build/work/nsd/stage/usr/bin/nsd
+./install-sh -c nsd-control-setup.sh /build/work/nsd/stage/usr/bin/nsd-control-setup
+./install-sh -c nsd-checkconf /build/work/nsd/stage/usr/bin/nsd-checkconf
+./install-sh -c nsd-checkzone /build/work/nsd/stage/usr/bin/nsd-checkzone
+./install-sh -c nsd-control /build/work/nsd/stage/usr/bin/nsd-control
+./install-sh -c -m 644 nsd.8 /build/work/nsd/stage/usr/share/man/man8
+./install-sh -c -m 644 nsd-checkconf.8 /build/work/nsd/stage/usr/share/man/man8/nsd-checkconf.8
+./install-sh -c -m 644 nsd-checkzone.8 /build/work/nsd/stage/usr/share/man/man8/nsd-checkzone.8
+./install-sh -c -m 644 nsd-control.8 /build/work/nsd/stage/usr/share/man/man8/nsd-control.8
+./install-sh -c -m 644 nsd.conf.5 /build/work/nsd/stage/usr/share/man/man5/nsd.conf.5
+./install-sh -c -m 644 nsd.conf.sample /build/work/nsd/stage/etc/nsd/nsd.conf.sample
+if test -n ""; then ./install-sh -c -m 644 xdp-dns-redirect_kern.o /build/work/nsd/stage/usr/share/nsd/xdp-dns-redirect_kern.o; fi
+if test -n ""; then ./install-sh -c -m 644 xdp-dns-redirect_kern_pinned.o /build/work/nsd/stage/usr/share/nsd/xdp-dns-redirect_kern_pinned.o; fi
+emperor-build: nsd: files in /var/run are not allowed

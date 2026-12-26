@@ -1,18 +1,7 @@
 status: failed
-version: 10.5.3-1
-failed at: build
+version: 10.5.3-2
+failed at: test in a clean system
 
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c sa.c -o sa.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c route.c -o route.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c dhcp-common.c -o dhcp-common.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c script.c -o script.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c auth.c -o auth.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c if-linux.c -o if-linux.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c dhcp.c -o dhcp.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c ipv4.c -o ipv4.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c bpf.c -o bpf.o
-cc -O2 -pipe -std=c99 -DHAVE_CONFIG_H -DNDEBUG -D_GNU_SOURCE -D_FILE_OFFSET_BITS=64 -D_LARGEFILE_SOURCE -D_LARGEFILE64_SOURCE -DINET -DARP -DARPING -DIPV4LL -DINET6 -DDHCP6 -DAUTH -DPRIVSEP -DPIDFILE_LOCAL -DPLUGIN_DEV -I.. -I../src -I./crypt -I../vendor -c bpf-linux.c -o bpf-linux.o
-bpf-linux.c: In function 'bpf_setwfilter':
 bpf-linux.c:189:2: warning: #warning A compromised PF_PACKET socket can be used as a raw socket [-Wcpp]
   189 | #warning A compromised PF_PACKET socket can be used as a raw socket
       |  ^~~~~~~
@@ -86,10 +75,10 @@ sed -e 's:@RUNDIR@:/var/run/dhcpcd:g' -e 's:@DBDIR@:/var/db/dhcpcd:g' -e 's:@LIB
 make[1]: Leaving directory '/build/work/dhcpcd/build/hooks'
 for x in src hooks; do make -C $x install || exit $?; done
 make[1]: Entering directory '/build/work/dhcpcd/build/src'
-install -d /build/work/dhcpcd/stage/usr/sbin
+install -d /build/work/dhcpcd/stage/usr/bin
 install -d /build/work/dhcpcd/stage/usr/share/man/man5
 install -d /build/work/dhcpcd/stage/etc
-install -m 0555 dhcpcd /build/work/dhcpcd/stage/usr/sbin
+install -m 0555 dhcpcd /build/work/dhcpcd/stage/usr/bin
 install -m 0444 dhcpcd.conf.5 /build/work/dhcpcd/stage/usr/share/man/man5
 # Install a new default config if not present
 install -d /build/work/dhcpcd/stage/usr/share/man/man8
@@ -121,4 +110,15 @@ install -m 0444 01-test 20-resolv.conf 30-hostname  /build/work/dhcpcd/stage/usr
 # We need to remove the old MTU change script if we at all can.
 rm -f /build/work/dhcpcd/stage/usr/lib/dhcpcd/dhcpcd-hooks/10-mtu
 make[1]: Leaving directory '/build/work/dhcpcd/build/hooks'
-emperor-build: dhcpcd: files in /usr/sbin are not allowed
+/build/output/dhcpcd-10.5.3-2-x86_64.emperor.tar.zst
+== test in a clean system
+  dhcpcd 10.5.3-2
+1 packages, 0.0 MB to fetch at most
+Installing dhcpcd 10.5.3-2
+Installed without conflicts.
+missing library: /usr/bin/dhcpcd
+/usr/bin/dhcpcd: error while loading shared libraries: libcrypto.so.3: cannot open shared object file: No such file or directory
+missing library: /usr/lib/dhcpcd/dev/udev.so
+/usr/lib/dhcpcd/dev/udev.so: error while loading shared libraries: libudev.so.1: cannot open shared object file: No such file or directory
+missing program: /usr/lib/dhcpcd/dhcpcd-run-hooks needs /bin/sh
+Add the packages with these files to depends.

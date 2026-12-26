@@ -1,9 +1,10 @@
-commit 765c315625357de0d55ea5a2ed1776c98bafda5e
-ok 98, failed 3
+commit 1277eaf01ee6111f9156bba3d953e21808c1a0d9
+ok 99, failed 4
 
-failed dhcpcd 10.5.3-1 failed at: build
-failed lighttpd 1.4.85-1 failed at: build
-failed nsd 4.15.4-1 failed at: build
+failed dhcpcd 10.5.3-2 failed at: test in a clean system
+failed lighttpd 1.4.85-2 failed at: test in a clean system
+failed nsd 4.15.4-2 failed at: build
+failed unbound 1.26.3-1 failed at: test in a clean system
 ok acme.sh 3.1.8-1 
 ok acpica 20250807-1 
 ok apparmor 4.1.8-2 
@@ -88,6 +89,7 @@ ok python-setuptools-scm 9.2.2-1
 ok python-urllib3 2.8.1-1 
 ok python-wheel 0.48.0-3 
 ok qemu 11.1.4-2 
+ok radvd 2.21-1 
 ok rsnapshot 1.5.1-1 
 ok runc 1.6.1-1 
 ok seabios 1.17.0-1 
