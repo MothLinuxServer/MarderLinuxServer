@@ -1,0 +1,14 @@
+glibc
+gcc-libs
+glib
+gtk3
+cairo
+pango
+pcre2
+lz4
+simdutf
+fmt
+fast-float
+gnutls
+fribidi
+icu

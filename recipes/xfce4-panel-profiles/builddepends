@@ -1,3 +1,5 @@
 meson
 ninja
 pkgconf
+python-pygobject
+python-psutil
