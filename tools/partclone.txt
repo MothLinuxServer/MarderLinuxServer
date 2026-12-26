@@ -1,0 +1,124 @@
+status: failed
+version: 0.3.56-1
+failed at: build
+
+/bin/sh: line 1: xsltproc: command not found
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.info.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.chkimg.8] Error 127 (ignored)
+make[2]: [Makefile:629: partclone.dd.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.restore.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.ntfsfixboot.8] Error 127 (ignored)
+make[2]: Leaving directory '/build/work/partclone/build/docs'
+Making all in tests
+make[2]: Entering directory '/build/work/partclone/build/tests'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/build/work/partclone/build/tests'
+make[2]: Entering directory '/build/work/partclone/build'
+make[2]: Leaving directory '/build/work/partclone/build'
+make[1]: Leaving directory '/build/work/partclone/build'
+Making install in po
+make[1]: Entering directory '/build/work/partclone/build/po'
+installing de.gmo as /build/work/partclone/stage/usr/share/locale/de/LC_MESSAGES/partclone.mo
+installing fr_FR.gmo as /build/work/partclone/stage/usr/share/locale/fr_FR/LC_MESSAGES/partclone.mo
+installing ka.gmo as /build/work/partclone/stage/usr/share/locale/ka/LC_MESSAGES/partclone.mo
+installing pt_BR.gmo as /build/work/partclone/stage/usr/share/locale/pt_BR/LC_MESSAGES/partclone.mo
+installing ru.gmo as /build/work/partclone/stage/usr/share/locale/ru/LC_MESSAGES/partclone.mo
+installing vi.gmo as /build/work/partclone/stage/usr/share/locale/vi/LC_MESSAGES/partclone.mo
+installing zh_CN.gmo as /build/work/partclone/stage/usr/share/locale/zh_CN/LC_MESSAGES/partclone.mo
+installing zh_TW.gmo as /build/work/partclone/stage/usr/share/locale/zh_TW/LC_MESSAGES/partclone.mo
+if test "partclone" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /build/work/partclone/stage/usr/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /build/work/partclone/stage/usr/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /build/work/partclone/stage/usr/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/build/work/partclone/build/po'
+Making install in src
+make[1]: Entering directory '/build/work/partclone/build/src'
+make[2]: Entering directory '/build/work/partclone/build/src'
+ /usr/bin/mkdir -p '/build/work/partclone/stage/usr/bin'
+ /usr/bin/mkdir -p '/build/work/partclone/stage/usr/share/bash-completion/completions'
+ /usr/bin/install -c -m 644 partclone-completion '/build/work/partclone/stage/usr/share/bash-completion/completions'
+  /bin/sh ../libtool   --mode=install /usr/bin/install -c partclone.info partclone.dd partclone.restore partclone.chkimg partclone.imager partclone.extfs partclone.exfat partclone.fat partclone.ntfsfixboot partclone.ntfs '/build/work/partclone/stage/usr/bin'
+make  install-data-hook
+make[3]: Entering directory '/build/work/partclone/build/src'
+mv /build/work/partclone/stage/usr/share/bash-completion/completions/partclone-completion /build/work/partclone/stage/usr/share/bash-completion/completions/partclone
+make[3]: Leaving directory '/build/work/partclone/build/src'
+libtool: install: /usr/bin/install -c partclone.info /build/work/partclone/stage/usr/bin/partclone.info
+libtool: install: /usr/bin/install -c partclone.dd /build/work/partclone/stage/usr/bin/partclone.dd
+libtool: install: /usr/bin/install -c partclone.restore /build/work/partclone/stage/usr/bin/partclone.restore
+libtool: install: /usr/bin/install -c partclone.chkimg /build/work/partclone/stage/usr/bin/partclone.chkimg
+libtool: install: /usr/bin/install -c partclone.imager /build/work/partclone/stage/usr/bin/partclone.imager
+libtool: install: /usr/bin/install -c partclone.extfs /build/work/partclone/stage/usr/bin/partclone.extfs
+libtool: install: /usr/bin/install -c partclone.exfat /build/work/partclone/stage/usr/bin/partclone.exfat
+libtool: install: /usr/bin/install -c partclone.fat /build/work/partclone/stage/usr/bin/partclone.fat
+libtool: install: /usr/bin/install -c partclone.ntfsfixboot /build/work/partclone/stage/usr/bin/partclone.ntfsfixboot
+libtool: install: /usr/bin/install -c partclone.ntfs /build/work/partclone/stage/usr/bin/partclone.ntfs
+make  install-exec-hook
+make[3]: Entering directory '/build/work/partclone/build/src'
+ln -s -f partclone.extfs /build/work/partclone/stage/usr/bin/partclone.ext2
+ln -s -f partclone.extfs /build/work/partclone/stage/usr/bin/partclone.ext3
+ln -s -f partclone.extfs /build/work/partclone/stage/usr/bin/partclone.ext4
+ln -s -f partclone.extfs /build/work/partclone/stage/usr/bin/partclone.ext4dev
+ln -s -f partclone.ntfsfixboot /build/work/partclone/stage/usr/bin/partclone.ntfsreloc
+ln -s -f partclone.fat /build/work/partclone/stage/usr/bin/partclone.fat12
+ln -s -f partclone.fat /build/work/partclone/stage/usr/bin/partclone.fat16
+ln -s -f partclone.fat /build/work/partclone/stage/usr/bin/partclone.fat32
+ln -s -f partclone.fat /build/work/partclone/stage/usr/bin/partclone.vfat
+make[3]: Leaving directory '/build/work/partclone/build/src'
+make[2]: Leaving directory '/build/work/partclone/build/src'
+make[1]: Leaving directory '/build/work/partclone/build/src'
+Making install in docs
+make[1]: Entering directory '/build/work/partclone/build/docs'
+/bin/sh: line 1: xsltproc: command not found
+/bin/sh: line 1: xsltproc: command not found
+make[1]: [Makefile:629: partclone.info.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+/bin/sh: line 1: xsltproc: command not found
+make[1]: [Makefile:629: partclone.chkimg.8] Error 127 (ignored)
+make[1]: [Makefile:629: partclone.dd.8] Error 127 (ignored)
+make[1]: [Makefile:629: partclone.restore.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+make[1]: [Makefile:629: partclone.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+make[1]: [Makefile:629: partclone.ntfsfixboot.8] Error 127 (ignored)
+make[2]: Entering directory '/build/work/partclone/build/docs'
+make[2]: Nothing to be done for 'install-exec-am'.
+/bin/sh: line 1: xsltproc: command not found
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.info.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.chkimg.8] Error 127 (ignored)
+make[2]: [Makefile:629: partclone.dd.8] Error 127 (ignored)
+make[2]: [Makefile:629: partclone.restore.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.8] Error 127 (ignored)
+/bin/sh: line 1: xsltproc: command not found
+make[2]: [Makefile:629: partclone.ntfsfixboot.8] Error 127 (ignored)
+ /usr/bin/mkdir -p '/build/work/partclone/stage/usr/share/man/man8'
+ /usr/bin/install -c -m 644 ./partclone.info.8 ./partclone.chkimg.8 ./partclone.dd.8 ./partclone.restore.8 ./partclone.8 partclone.imager.8 partclone.extfs.8 partclone.ext2.8 partclone.ext3.8 partclone.ext4.8 partclone.ext4dev.8 partclone.exfat.8 partclone.fat.8 partclone.vfat.8 partclone.fat12.8 partclone.fat16.8 partclone.fat32.8 partclone.ntfs.8 ./partclone.ntfsfixboot.8 partclone.ntfsreloc.8 '
+install: cannot stat './partclone.info.8': No such file or directory
+install: cannot stat './partclone.chkimg.8': No such file or directory
+install: cannot stat './partclone.dd.8': No such file or directory
+install: cannot stat './partclone.restore.8': No such file or directory
+install: cannot stat './partclone.8': No such file or directory
+install: cannot stat './partclone.ntfsfixboot.8': No such file or directory
+make[2]: *** [Makefile:422: install-man8] Error 1
+make[2]: Leaving directory '/build/work/partclone/build/docs'
+make[1]: *** [Makefile:516: install-am] Error 2
+make[1]: Leaving directory '/build/work/partclone/build/docs'
+make: *** [Makefile:488: install-recursive] Error 1
+emperor-build: partclone: build failed

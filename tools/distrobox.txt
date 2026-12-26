@@ -1,0 +1,15 @@
+status: ok
+version: 1.8.2.6-1
+package: distrobox-1.8.2.6-1-any.emperor.tar.zst, 82845 bytes, 54 files
+program: /usr/bin/distrobox --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-assemble --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-create --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-enter --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-ephemeral --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-export --version gives 0: grep: /run/.containerenv: No such file or directory
+program: /usr/bin/distrobox-generate-entry --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-host-exec --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-init --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-list --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-rm --version gives 0: distrobox: 1.8.2.5
+program: /usr/bin/distrobox-stop --version gives 0: distrobox: 1.8.2.5

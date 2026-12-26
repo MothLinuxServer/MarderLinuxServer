@@ -1,0 +1,6 @@
+status: ok
+version: 7.2-1
+package: testdisk-7.2-1-x86_64.emperor.tar.zst, 515009 bytes, 16 files
+program: /usr/bin/fidentify --version gives 0: fidentify 7.2, Data Recovery Utility, February 2024
+program: /usr/bin/photorec --version gives 0: PhotoRec 7.2, Data Recovery Utility, February 2024
+program: /usr/bin/testdisk --version gives 0: TestDisk 7.2, Data Recovery Utility, February 2024
