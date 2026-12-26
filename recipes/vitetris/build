@@ -1,3 +1,4 @@
+export CFLAGS="$CFLAGS -include time.h -Wno-error=implicit-int -Wno-error=implicit-function-declaration"
 ./configure --prefix=/usr
 make -j "$JOBS"
 make DESTDIR="$1" install

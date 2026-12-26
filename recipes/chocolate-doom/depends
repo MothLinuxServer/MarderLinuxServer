@@ -1,5 +1,5 @@
 glibc
-sdl2
+sdl2-compat
 sdl2-mixer
 sdl2-net
 libpng
