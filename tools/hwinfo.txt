@@ -1,7 +1,55 @@
 status: failed
-version: 26.0-1
-failed at: packages for building
+version: 26.0-2
+failed at: build
 
 == check of the recipe
 == packages for building
-libx86emu is not installed
+Already installed.
+== sources
+== build
+no git repo
+cat: VERSION: No such file or directory
+cat: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+no git repo
+cat: VERSION: No such file or directory
+cat: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+make SHARED_FLAGS= LIBS="-lhd -luuid -lx86emu"
+make[1]: Entering directory '/build/work/hwinfo/build'
+no git repo
+cat: VERSION: No such file or directory
+cat: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+cut: /build/work/hwinfo/build/VERSION: No such file or directory
+make[2]: Entering directory '/build/work/hwinfo/build/src'
+cat: ../VERSION: No such file or directory
+cut: ../VERSION: No such file or directory
+cut: ../VERSION: No such file or directory
+make[3]: Entering directory '/build/work/hwinfo/build/src/hd'
+cat: ../../VERSION: No such file or directory
+cut: ../../VERSION: No such file or directory
+cut: ../../VERSION: No such file or directory
+cat: ../../VERSION: No such file or directory
+cut: ../../VERSION: No such file or directory
+cut: ../../VERSION: No such file or directory
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc bios.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc block.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc braille.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc cpu.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc drm.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc dvd.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc edd.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc fb.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc floppy.c
+cc -c -O2 -pipe -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I/build/work/hwinfo/build/src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../src/hd -O2 -Wall -Wno-pointer-sign -pipe -g   -I../../src/hd  -Lsrc hal.c
+make[3]: *** No rule to make target '../../VERSION', needed by 'version.h'.  Stop.
+make[3]: Leaving directory '/build/work/hwinfo/build/src/hd'
+make[2]: *** [../Makefile.common:52: subdirs] Error 2
+make[2]: Leaving directory '/build/work/hwinfo/build/src'
+make[1]: *** [Makefile.common:52: subdirs] Error 2
+make[1]: Leaving directory '/build/work/hwinfo/build'
+make: *** [Makefile:101: static] Error 2
+emperor-build: hwinfo: build failed

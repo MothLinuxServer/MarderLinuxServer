@@ -1,0 +1,4 @@
+status: ok
+version: 1.27.0-2
+package: starship-1.27.0-2-x86_64.emperor.tar.zst, 4360801 bytes, 5 files
+program: /usr/bin/starship --version gives 0: starship 1.27.0

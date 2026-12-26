@@ -1,4 +1,4 @@
 status: ok
-version: 0.23.5-1
-package: eza-0.23.5-1-x86_64.emperor.tar.zst, 1100792 bytes, 5 files
+version: 0.23.5-2
+package: eza-0.23.5-2-x86_64.emperor.tar.zst, 1104782 bytes, 8 files
 program: /usr/bin/eza --version gives 0: eza eza - A modern, maintained replacement for ls

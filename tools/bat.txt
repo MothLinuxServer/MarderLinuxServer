@@ -1,4 +1,4 @@
 status: ok
-version: 0.27.0-2
-package: bat-0.27.0-2-x86_64.emperor.tar.zst, 3369761 bytes, 4 files
+version: 0.27.0-3
+package: bat-0.27.0-3-x86_64.emperor.tar.zst, 3376191 bytes, 7 files
 program: /usr/bin/bat --version gives 0: bat 0.27.0

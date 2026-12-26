@@ -1,4 +1,4 @@
 status: ok
-version: 0.9.9-1
-package: zoxide-0.9.9-1-x86_64.emperor.tar.zst, 463209 bytes, 2 files
+version: 0.9.9-2
+package: zoxide-0.9.9-2-x86_64.emperor.tar.zst, 468104 bytes, 6 files
 program: /usr/bin/zoxide --version gives 0: zoxide 0.9.9
