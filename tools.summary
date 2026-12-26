@@ -1,7 +1,6 @@
-commit f9e7f815c180230e7770ee3417ee02ebb4534f0b
-ok 146, failed 1
+commit 7cc799b90f417ab9ca79109ea1fde7c6b9efb2d8
+ok 147, failed 0
 
-failed snapper 0.13.1-2 failed at: test in a clean system
 ok abduco 0.6-1 
 ok ack 3.10.0-1 
 ok acpi 1.8-1 
@@ -119,6 +118,7 @@ ok sdcv 0.5.5-3
 ok shfmt 3.14.1-1 
 ok sl 5.02-1 
 ok slang 2.3.3-1 
+ok snapper 0.13.1-3 
 ok speedtest-cli 2.1.3-2 
 ok starship 1.27.0-2 
 ok stow 2.4.1-1 
