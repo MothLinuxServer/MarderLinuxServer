@@ -1,2 +1,8 @@
 make -j "$JOBS" PREFIX=/usr
 make DESTDIR="$1" PREFIX=/usr install
+
+if [ -d "$1/sbin" ]; then
+  mkdir -p "$1/usr/bin"
+  for f in "$1"/sbin/*; do [ -e "$f" ] || continue; mv "$f" "$1/usr/bin/"; done
+  rmdir "$1/sbin"
+fi

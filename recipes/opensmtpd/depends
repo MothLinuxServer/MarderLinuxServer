@@ -2,3 +2,4 @@ glibc
 openssl
 libevent
 zlib
+libxcrypt

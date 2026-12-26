@@ -1,0 +1,4 @@
+./configure $options
+make -j "$JOBS"
+make DESTDIR="$1" install
+if [ -f "$1/etc/tinyproxy/tinyproxy.conf" ]; then printf "\nListen 127.0.0.1\n" >> "$1/etc/tinyproxy/tinyproxy.conf"; fi
