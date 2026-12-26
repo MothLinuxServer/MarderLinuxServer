@@ -1,0 +1,4 @@
+status: ok
+version: 2.38.2-1
+package: direnv-2.38.2-1-x86_64.emperor.tar.zst, 3520215 bytes, 2 files
+program: /usr/bin/direnv --version gives 0: 2.38.2

@@ -1,0 +1,4 @@
+status: ok
+version: 3.8.1-1
+package: git-lfs-3.8.1-1-x86_64.emperor.tar.zst, 5028940 bytes, 2 files
+program: /usr/bin/git-lfs --version gives 0: git-lfs/3.8.1 (GitHub; linux amd64; go 1.27.5)

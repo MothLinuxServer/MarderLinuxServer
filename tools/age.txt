@@ -1,0 +1,5 @@
+status: ok
+version: 1.4.0-1
+package: age-1.4.0-1-x86_64.emperor.tar.zst, 2466235 bytes, 3 files
+program: /usr/bin/age --version gives 0: (devel)
+program: /usr/bin/age-keygen --version gives 0: (devel)

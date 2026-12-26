@@ -1,0 +1,4 @@
+status: ok
+version: 0.76.0-1
+package: fzf-0.76.0-1-x86_64.emperor.tar.zst, 2177663 bytes, 8 files
+program: /usr/bin/fzf --version gives 0: 0.76 (devel)

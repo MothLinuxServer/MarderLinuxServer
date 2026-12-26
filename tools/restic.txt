@@ -1,0 +1,4 @@
+status: ok
+version: 0.20.0-1
+package: restic-0.20.0-1-x86_64.emperor.tar.zst, 14290309 bytes, 2 files
+program: /usr/bin/restic --version gives 1: unknown flag: --version
