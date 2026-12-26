@@ -1,0 +1,2 @@
+make -j "$JOBS" PREFIX=/usr curl=0 exif=0 xinerama=0 magic=0
+make DESTDIR="$1" PREFIX=/usr curl=0 exif=0 xinerama=0 magic=0 install

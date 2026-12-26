@@ -1,0 +1,3 @@
+./configure $options --with-x --with-jpeg --with-png --without-heif --without-id3 --without-webp --without-tiff --without-gif
+make -j "$JOBS"
+make DESTDIR="$1" install

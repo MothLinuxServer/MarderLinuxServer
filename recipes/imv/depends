@@ -1,0 +1,12 @@
+glibc
+glib
+cairo
+pango
+libxkbcommon
+wayland
+libx11
+libxcb
+libglvnd
+inih
+libpng
+libjpeg-turbo

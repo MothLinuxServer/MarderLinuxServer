@@ -7,7 +7,7 @@ freetype
 fontconfig
 lcms2
 jbig2dec
-openjpeg
+openjpeg2
 libpaper
 libidn2
 dbus

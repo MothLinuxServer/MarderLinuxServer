@@ -1,0 +1,7 @@
+glibc
+libx11
+libxext
+libjpeg-turbo
+libpng
+zlib
+freetype
